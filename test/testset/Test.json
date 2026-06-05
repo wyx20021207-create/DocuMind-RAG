@@ -1,0 +1,2414 @@
+[
+    {
+        "query": "数域 $K$ 上一元多项式的定义",
+        "baseline_chunks": [
+            "3"
+        ],
+        "expected_block_id": "group_0",
+        "expected_chunks": [
+            "4"
+        ],
+        "answer_text": "定义1 数域 $\\pmb{K}$ 上的一元多项式是指形如下述的表达式：\n$$\na _ {n} x ^ {n} + a _ {n - 1} x ^ {n - 1} + \\dots + a _ {1} x + a _ {0}, \\tag {1}\n$$\n其中 $x$ 是一个符号（它不属于 $K$ ）；\n$n$ 是非负整数；\n$a_{i} \\in K (i = 0,1,\\dots,n)$ ，称为系数；\n$a_{i} x^{i}$ 称为 $i$ 次项 $(i = 1,2,\\dots,n)$ ；\n规定 $x^{0} = 1$ ， $a_{0}$ 称为零次项或常数项。"
+    },
+    {
+        "query": "请帮我证明下述命题：设 $f(x), g(x) \\in K[x]$ ，则\n$$\n\\deg (f (x) \\pm g (x)) \\leqslant \\max  \\left\\{\\deg f (x), \\deg g (x) \\right\\}, \\tag {5}\n$$\n$$\n\\deg (f (x) g (x)) = \\deg f (x) + \\deg g (x) 。 \\tag {6}\n$$",
+        "baseline_chunks": [
+            "6",
+            "7"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "7"
+        ],
+        "answer_text": "证明 不妨设 $\\deg f(x) \\geqslant \\deg g(x)$ 。\n情形1 $g(x)\\neq 0$ ，则 $f(x)\\neq 0$\n设 $f(x)$ 的首项为 $a_{n}x^{n}$ , $g(x)$ 的首项为 $b_{m}x^{m}$ , 则 $f(x)$ , $g(x)$ 的次数分别为 $n, m$ 。\n当 $n > m$ 时， $f(x) \\pm g(x)$ 的首项为 $a_{n}x^{n}$ ，从而 $f(x) \\pm g(x)$ 的次数为 $n$ ；当 $n = m$ 时， $f(x) \\pm g(x)$ 的首项为 $(a_{n} \\pm b_{n})x^{n}$ ，从而 $\\deg [f(x) \\pm g(x)] \\leqslant n$ 。因此\n$$\n\\deg [ f (x) \\pm g (x) ] \\leqslant \\max  \\left\\{\\deg f (x), \\deg g (x) \\right\\} 。\n$$\n$f(x)g(x)$ 的首项为 $a_{n}b_{m}x^{n + m}$ ，因此\n$$\n\\deg [ f (x) g (x) ] = n + m = \\deg f (x) + \\deg g (x) 。\n$$\n情形2 $g(x) = 0$ ，则 $\\deg g(x) = -\\infty$ ，从而\n$$\n\\begin{array}{l} \\deg [ f (x) \\pm g (x) ] = \\deg f (x) = \\max  \\left\\{\\deg f (x), \\deg g (x) \\right\\}, \\\\ \\deg [ f (x) g (x) ] = \\deg 0 = - \\infty = (- \\infty) + \\deg f (x) = \\deg g (x) + \\deg f (x) 。 \\\\ \\end{array}\n$$"
+    },
+    {
+        "query": "环的定义是什么",
+        "baseline_chunks": [
+            "8",
+            "9"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "12"
+        ],
+        "answer_text": "定义2 设 $R$ 是一个非空集合，如果它有两个代数运算，一个叫作加法，记作 $a + b$ ，另\n一个叫作乘法，记作 $ab$ ；\n并且这两个运算满足下列6条运算法则 $(\\forall a, b, c \\in R)$ ：\n$1^{\\circ}$ 加法结合律，即 $(a + b) + c = a + (b + c)$\n$2^{\\circ}$ 加法交换律，即 $a + b = b + a$\n$3^{\\circ}$ 在 $R$ 中有元素0，使得 $a + 0 = a$ ，称0是 $R$ 的零元；\n$4^{\\circ}$ 对于 $a$ ，在 $R$ 中有元素 $d$ ，使得 $a + d = 0$ ，称 $d$ 是 $a$ 的负元，记作 $-a$\n$5^{\\circ}$ 乘法结合律，即 $(ab)c = a(bc)$\n$6^{\\circ}$ 乘法对于加法的左、右分配律，即\n$$\na (b + c) = a b + a c,\n$$\n$$\n(b + c) a = b a + c a,\n$$\n那么称 $R$ 是一个环。"
+    },
+    {
+        "query": "全体偶数组成的集合 $2\\mathbf{Z}$ ，对于整数的加法和乘法也构成一个环吗？",
+        "baseline_chunks": [
+            "10"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "13"
+        ],
+        "answer_text": "在整数环 $\\mathbf{Z}$ 中，全体偶数组成的集合 $2\\mathbf{Z}$ ，对于整数的加法和乘法也成为一个环。"
+    },
+    {
+        "query": "请帮我证明下述命题：环 $R$ 的一个非空子集 $R_{1}$ 为一个子环的充分必要条件是 $R_{1}$ 对于 $R$ 的减法与乘法都封闭，即\n$$\na, b \\in R _ {1} \\quad \\Longrightarrow \\quad a - b \\in R _ {1}, a b \\in R _ {1} 。\n$$",
+        "baseline_chunks": [
+            "11",
+            "12",
+            "13"
+        ],
+        "expected_block_id": "group_2",
+        "expected_chunks": [
+            "16",
+            "17"
+        ],
+        "answer_text": "证明：必要性。\n由于 $R_{1}$ 是环 $R$ 的子环，因此 $R_{1}$ 对于 $R$ 的加法和乘法都封闭，且 $R_{1}$ 有零元 $0_{1}$ 。\n于是 $0_{1} + 0_{1} = 0_{1}$ 。\n两边加上 $0_{1}$ 在 $R$ 中的负元 $-0_{1}$ 得， $(0_{1} + 0_{1}) + (-0_{1}) = 0_{1} + (-0_{1})$ ，从而 $0_{1} + 0 = 0$ 。\n又有 $0_{1} + 0 = 0_{1}$ ，因此 $0_{1} = 0$ ，即环 $R$ 的零元 $0$ 是子环 $R_{1}$ 的零元。\n任给 $a, b \\in R_{1}$ ，设 $b$ 在 $R_{1}$ 中的负元为 $b_{1}$ ，则 $b + b_{1} = 0$ 。\n又有 $b + (-b) = 0$ ，因此 $b_{1} = -b$ ，即 $b$ 在 $R_{1}$ 中的负元是 $b$ 在 $R$ 中的负元 $-b$ ，从而 $-b \\in R_{1}$ 。\n于是\n$$\na - b = a + (- b) \\in R _ {1},\n$$\n即 $R_{1}$ 对于 $R$ 的减法封闭。\n充分性。由于 $R_{1}$ 非空集，因此存在 $c \\in R_{1}$ 。由已知条件得， $c - c \\in R_{1}$ ，于是 $0 \\in R_{1}$ 。\n任给 $b \\in R_1$ ，由已知条件得， $0 - b \\in R_1$ ，于是 $-b \\in R_1$ 。\n任给 $a, b \\in R_1$ ，则 $-b \\in R_1$ ，由已知条件得\n$$\na + b = a - (- b) \\in R _ {1}, a b \\in R _ {1} 。\n$$\n因此 $R$ 的加法和乘法限制到 $R_{1}$ 上是 $R_{1}$ 的加法和乘法，于是 $R_{1}$ 的加法满足交换律、结合律，上面已证 $0 \\in R_{1}$ ；\n对于任意 $b \\in R_{1}$ ，有 $-b \\in R_{1}$ ，因此 $b$ 在 $R_{1}$ 中有负元 $-b$ 。\n显然 $R_{1}$ 的乘法满足结合律，以及对于加法的左、右分配律，所以 $R_{1}$ 成为一个环，从而 $R_{1}$ 是 $R$ 的一个子环。"
+    },
+    {
+        "query": "扩环的定义是什么？书本中是怎么引出来的？",
+        "baseline_chunks": [
+            "13",
+            "14",
+            "15"
+        ],
+        "expected_block_id": "group_2",
+        "expected_chunks": [
+            "17",
+            "18"
+        ],
+        "answer_text": "$K[x]$ 中所有零次多项式添上零多项式组成的集合 $S$ ，对于一元多项式的减法与乘法封闭，因此 $S$ 是 $K[x]$ 的一个子环。\n显然 $K[x]$ 中的单位元 $1 \\in S$ 。\n数域 $K$ 到 $S$ 有一个对应法则 $\\tau$ ：非零数 $a$ 对应到零次多项式 $a$ ，数0对应到零多项式0。\n显然 $\\tau$ 是双射，且 $\\tau$ 保持加法与乘法运算，即\n$$\n\\tau (a + b) = \\tau (a) + \\tau (b), \\quad \\forall a, b \\in K;\n$$\n$$\n\\tau (a b) = \\tau (a) \\tau (b), \\quad \\forall a, b \\in K _ {\\circ}\n$$\n给定 $A \\in M_n(K)$ , 形如下述的表达式称为数域 $K$ 上矩阵 $\\mathbf{A}$ 的多项式:\n$$\na _ {m} \\boldsymbol {A} ^ {m} + a _ {m - 1} \\boldsymbol {A} ^ {m - 1} + \\dots + a _ {1} \\boldsymbol {A} + a _ {0} \\boldsymbol {I},\n$$\n其中 $m \\in \\mathbf{N}, a_i \\in K, i = 0,1,\\dots,m$ 。\n把数域 $K$ 上矩阵 $\\mathbf{A}$ 的所有多项式组成的集合记作 $K[A]$ 。\n易证 $K[A]$ 对于矩阵的减法和乘法封闭，因此 $K[A]$ 是 $M_{n}(K)$ 的一个子环，显然 $I \\in K[A]$ ，易看出 $K[A]$ 是交换环。\n$K[A]$ 中所有数量矩阵组成的集合 $W$ ，对于矩阵的减法和乘法封闭，因此 $W$ 是 $K[A]$ 的一个子环。\n显然 $I \\in W$ 。\n数域 $K$ 到 $W$ 有一个对应法则 $\\tau: a \\longmapsto aI$ ，显然 $\\tau$ 是双射，且 $\\tau$ 保持加法与乘法运算。\n由上面的例子抽象出下述概念：\n设 $R$ 是有单位元 $1^{\\prime}$ 的交换环，如果 $R$ 有一个子环 $R_{1}$ 满足下列条件：\n$$\n1 ^ {\\circ} 1 ^ {\\prime} \\in R _ {1};\n$$\n$2^{\\circ}$ 数域 $K$ 到 $R_{1}$ 有一个双射 $\\tau$ ，且 $\\tau$ 保持加法与乘法运算；\n那么 $R$ 可看成是 $\\pmb{K}$ 的一个扩环。"
+    },
+    {
+        "query": "下述题目怎么做。证明：在 $K[x]$ 中，如果 $f(x) = c g(x), c \\in K^{*}$ ，那么\n$$\n\\deg f (x) = \\deg g (x) 。\n$$",
+        "baseline_chunks": [
+            "21"
+        ],
+        "expected_block_id": "group_42",
+        "expected_chunks": [
+            "26"
+        ],
+        "answer_text": "证明 若 $g(x) = 0$ ，则 $f(x) = c\\cdot 0 = 0$ ，从而\n$$\n\\deg f (x) = \\deg g (x),\n$$\n下设 $g(x)\\neq 0$ ，由于 $f(x) = c g(x),c\\in K^{*}$ ，因此 $f(x)\\neq 0$ ，并且\n$$\n\\deg f (x) = \\deg c + \\deg g (x) = \\deg g (x) 。\n$$"
+    },
+    {
+        "query": "帮我做一下下述习题，我想要详细步骤：设数域 $K$ 上的 $n$ 级矩阵 $\\mathbf{A}$ 为\n$$\n\\mathbf {A} = \\left( \\begin{array}{c c c c c c c} k & c & 0 & 0 & \\dots & 0 & 0 \\\\ 0 & k & c & 0 & \\dots & 0 & 0 \\\\ \\vdots & \\vdots & \\vdots & \\vdots & & \\vdots & \\vdots \\\\ 0 & 0 & 0 & 0 & \\dots & k & c \\\\ 0 & 0 & 0 & 0 & \\dots & 0 & k \\end{array} \\right),\n$$\n其中 $k, c \\in K^{*}$ , 说明 $\\mathbf{A}$ 可逆, 并且求 $\\mathbf{A}^{-1}$ 。",
+        "baseline_chunks": [
+            "26",
+            "27",
+            "28"
+        ],
+        "expected_block_id": "group_4",
+        "expected_chunks": [
+            "44",
+            "45"
+        ],
+        "answer_text": "解 令\n$$\n\\boldsymbol {H} = \\left( \\begin{array}{c c c c c c c} 0 & 1 & 0 & \\dots & 0 & 0 & 0 \\\\ 0 & 0 & 1 & \\dots & 0 & 0 & 0 \\\\ \\vdots & \\vdots & \\vdots & & \\vdots & \\vdots & \\vdots \\\\ 0 & 0 & 0 & \\dots & 0 & 1 & 0 \\\\ 0 & 0 & 0 & \\dots & 0 & 0 & 1 \\\\ 0 & 0 & 0 & \\dots & 0 & 0 & 0 \\end{array} \\right),\n$$\n则 $\\mathbf{A} = k\\mathbf{I} + c\\mathbf{H}$ 。我们知道 $\\pmb{H}^{n} = \\pmb{0}$\n在 $K[x]$ 中直接计算可得\n$$\n(1 - x) (1 + x + \\dots + x ^ {n - 1}) = 1 - x ^ {n} 。 \\tag {9}\n$$\n$K[\\pmb{H}]$ 可看成是 $K$ 的一个扩环。于是 $x$ 用 $-\\frac{c}{k}\\pmb{H}$ 代入，从(9)式得\n$$\n\\left[ \\boldsymbol {I} - \\left(- \\frac {c}{k} \\boldsymbol {H}\\right) \\right] \\left[ \\boldsymbol {I} + \\left(- \\frac {c}{k} \\boldsymbol {H}\\right) + \\left(- \\frac {c}{k} \\boldsymbol {H}\\right) ^ {2} + \\dots + \\left(- \\frac {c}{k} \\boldsymbol {H}\\right) ^ {n - 1} \\right] = \\boldsymbol {I} - \\left(- \\frac {c}{k} \\boldsymbol {H}\\right) ^ {n}. \\tag {10}\n$$\n由于 $H^n = 0$ ，因此（10）式成为\n$$\n\\left(\\boldsymbol {I} + \\frac {c}{k} \\boldsymbol {H}\\right) \\left(\\boldsymbol {I} - \\frac {c}{k} \\boldsymbol {H} + \\frac {c ^ {2}}{k ^ {2}} \\boldsymbol {H} ^ {2} + \\dots + (- 1) ^ {n - 1} \\frac {c ^ {n - 1}}{k ^ {n - 1}} \\boldsymbol {H} ^ {n - 1}\\right) = \\boldsymbol {I},\n从而\n$$\n(k \\boldsymbol {I} + c \\boldsymbol {H}) \\left(\\frac {1}{k} \\boldsymbol {I} - \\frac {c}{k ^ {2}} \\boldsymbol {H} + \\frac {c ^ {2}}{k ^ {3}} \\boldsymbol {H} ^ {2} + \\dots + (- 1) ^ {n - 1} \\frac {c ^ {n - 1}}{k ^ {n}} \\boldsymbol {H} ^ {n - 1}\\right) = \\boldsymbol {I},\n$$\n这表明 $\\mathbf{A} = k\\mathbf{I} + c\\mathbf{H}$ 是可逆矩阵，并且\n$$\n\\boldsymbol {A} ^ {- 1} = \\frac {1}{k} \\boldsymbol {I} - \\frac {c}{k ^ {2}} \\boldsymbol {H} + \\frac {c ^ {2}}{k ^ {3}} \\boldsymbol {H} ^ {2} + \\dots + (- 1) ^ {n - 1} \\frac {c ^ {n - 1}}{k ^ {n}} \\boldsymbol {H} ^ {n - 1} 。\n$$"
+    },
+    {
+        "query": "习题10.1的第10题问的是判断两个斜对称矩阵是否合同，具体是哪两个矩阵？",
+        "baseline_chunks": [
+            "1702"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2435"
+        ],
+        "answer_text": "$$\n\\mathbf {A} = \\left( \\begin{array}{r r r r} 0 & 2 & 1 & - 3 \\\\ - 2 & 0 & 4 & 5 \\\\ - 1 & - 4 & 0 & - 1 \\\\ 3 & - 5 & 1 & 0 \\end{array} \\right),\n$$\n$$\n\\boldsymbol {B} = \\left( \\begin{array}{c c c c} 0 & 1 & - 4 & - 1 \\\\ - 1 & 0 & 3 & - 2 \\\\ 4 & - 3 & 0 & 1 1 \\\\ 1 & 2 & - 1 1 & 0 \\end{array} \\right) 。\n$$"
+    },
+    {
+        "query": "第11题要求判断两个4级实对称矩阵能否正交相似于主对角元全为0的矩阵，矩阵A和B分别是什么？",
+        "baseline_chunks": [
+            "1702",
+            "1703"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2436"
+        ],
+        "answer_text": "$$\n\\mathbf {A} = \\left( \\begin{array}{c c c c} 1 & 0 & 4 & 5 \\\\ 0 & - 2 & 6 & - 3 \\\\ 4 & 6 & 3 & - 7 \\\\ 5 & - 3 & - 7 & - 1 \\end{array} \\right),\n$$\n$$\n\\boldsymbol {B} = \\left( \\begin{array}{c c c c} 3 & 1 & 0 & 2 \\\\ 1 & - 5 & 3 & 6 \\\\ 0 & 3 & 4 & 8 \\\\ 2 & 6 & 8 & - 2 \\end{array} \\right) 。"
+    },
+    {
+        "query": "第13题要证明秩为1的两个2级实对称矩阵一定可以一齐合同对角化，这是哪个习题的内容？",
+        "baseline_chunks": [
+            [
+                "1698",
+                "1703"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2437"
+        ],
+        "answer_text": "[第10章 具有度量的线性空间 > 习题 10.1]"
+    },
+    {
+        "query": "如果线性变换有不变子空间，那么它的特征多项式与限制在不变子空间上的变换以及商空间上的诱导变换的特征多项式之间有什么关系？",
+        "baseline_chunks": [
+            "1008",
+            "1009"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1553"
+        ],
+        "answer_text": "线性变换的特征多项式等于它在不变子空间上的限制的特征多项式与在商空间上的诱导变换的特征多项式的乘积。"
+    },
+    {
+        "query": "如果k\\alpha等于零向量，那么k和\\alpha之间有什么关系？",
+        "baseline_chunks": [
+            "512"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "821"
+        ],
+        "answer_text": "性质5 如果 $k\\alpha = 0$ ，那么 $k = 0$ 或 $\\alpha = 0$ 。"
+    },
+    {
+        "query": "性质5 如果 $k\\alpha = 0$ ，那么 $k = 0$ 或 $\\alpha = 0$ 。性质5的证明过程是怎样的？能详细说明一下吗？",
+        "baseline_chunks": [
+            "512"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "822"
+        ],
+        "answer_text": "证明 假设 $k \\neq 0$ ，则\n$$\n\\alpha = 1 \\alpha = (k ^ {- 1} k) \\alpha = k ^ {- 1} (k \\alpha) = k ^ {- 1} 0 = 0 。\n$$"
+    },
+    {
+        "query": "如果P是可逆矩阵，那么e^(P^{-1}AP)等于什么？",
+        "baseline_chunks": [
+            "1554"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2254"
+        ],
+        "answer_text": "5. 设 $A, P$ 都是 $n$ 级复矩阵，且 $P$ 可逆，证明：\n$$\n\\mathrm {e} ^ {\\boldsymbol {P} ^ {- 1} \\boldsymbol {A} \\boldsymbol {P}} = \\boldsymbol {P} ^ {- 1} \\mathrm {e} ^ {\\boldsymbol {A}} \\boldsymbol {P} 。 \\tag {16}\n$$"
+    },
+    {
+        "query": "矩阵A的特征值和e^A的特征值之间有什么关系？",
+        "baseline_chunks": [
+            "1554"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2256"
+        ],
+        "answer_text": "7. 设 $\\mathbf{A}$ 是 $n$ 级复矩阵，其全部特征值是 $\\lambda_1, \\lambda_2, \\dots, \\lambda_n$ 。证明： $\\mathrm{e}^{\\mathbf{A}}$ 的全部特征是 $\\mathrm{e}^{\\lambda_1}$ ， $\\mathrm{e}^{\\lambda_2}, \\dots, \\mathrm{e}^{\\lambda_n}$ 。"
+    },
+    {
+        "query": "如何证明所有n级上三角幂零矩阵组成的集合U是M_n(K)的子空间？",
+        "baseline_chunks": [
+            "647",
+            "648"
+        ],
+        "expected_block_id": "group_112",
+        "expected_chunks": [
+            "1034"
+        ],
+        "answer_text": "（1）证明： $U$ 是 $M_{n}(K)$ 的一个子空间；\n（2）求 $U$ 的一个基和维数。\n（1）证明 显然， $0 \\in U$ ，任取 $A, B \\in U$ ，根据本套教材上册4.2节例9的结论，上三角矩阵是幂零矩阵当且仅当它的主对角元全为0，于是 $A, B$ 是主对角元全为0的上三角矩阵，从而 $A + B$ 也是主对角元全为0的上三角矩阵，因此 $A + B$ 是幂零矩阵。\n由此得出， $A + B \\in U$ 。\n设 $A$ 的幂零指数为 $l$ ，则对任意 $k \\in K$ 有 $(kA)^{l} = k^{l}A^{l} = 0$ 。\n因此 $kA$ 也是幂零矩阵，且显然 $kA$ 是上三角矩阵，由此得出， $kA \\in U$ 。\n所以 $U$ 是 $M_{n}(K)$ 的一个子空间。\n（2）解 根据上面指出的结论知道， $U$ 中任一矩阵 $\\mathbf{A}$ 可以写成\n$$\n\\begin{array}{l} \\mathbf {A} = \\left( \\begin{array}{c c c c c c} 0 & a _ {1 2} & a _ {1 3} & \\dots & a _ {1, n - 1} & a _ {1 n} \\\\ 0 & 0 & a _ {2 3} & \\dots & a _ {2, n - 1} & a _ {2 n} \\\\ \\vdots & \\vdots & \\vdots & & \\vdots & \\vdots \\\\ 0 & 0 & 0 & \\dots & 0 & a _ {n - 1, n} \\\\ 0 & 0 & 0 & \\dots & 0 & 0 \\end{array} \\right) \\\\ = a _ {1 2} \\mathbf {E} _ {1 2} + a _ {1 3} \\mathbf {E} _ {1 3} + \\dots + a _ {1 n} \\mathbf {E} _ {1 n} + a _ {2 3} \\mathbf {E} _ {2 3} + \\dots + a _ {2 n} \\mathbf {E} _ {2 n} + \\dots + a _ {n - 1, n} \\mathbf {E} _ {n - 1, n} 。 \\\\ \\end{array}\n$$\n显然， $E_{12},E_{13},\\dots ,E_{1n},E_{23},\\dots ,E_{2n},\\dots ,E_{n - 1,n}$ 线性无关，因此它们就是 $U$ 的一个基，从而$$\n\\dim U = (n - 1) + (n - 2) + \\dots + 1 = \\frac {n (n - 1)}{2} 。\n$$"
+    },
+    {
+        "query": "两个真子空间的并集为什么不可能等于整个线性空间？",
+        "baseline_chunks": [
+            "649",
+            "650"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1036",
+            "1037"
+        ],
+        "answer_text": "例9设 $V_{1}, V_{2}$ 是域 $F$ 上线性空间 $V$ 的两个真子空间（即 $V_{i} \\neq V, i = 1, 2$ ），证明： $V_{1} \\cup V_{2} \\neq V$ 。证明 由于 $V_{1} \\neq V$ ，因此存在 $\\alpha \\notin V_{1}$ 。若 $\\alpha \\notin V_{2}$ ，则 $\\alpha \\notin V_{1} \\cup V_{2}$ 。接下来设 $\\alpha \\in V_{2}$ 。由于 $V_{2} \\neq V$ ，因此存在 $\\beta \\notin V_{2}$ 。若 $\\beta \\notin V_{1}$ ，则 $\\beta \\notin V_{1} \\cup V_{2}$ 。接下来设 $\\beta \\in V_{1}$ ，则我们断言 $\\alpha + \\beta \\notin V_{1} \\cup V_{2}$ 。这是因为假如 $\\alpha + \\beta \\in V_{1} \\cup V_{2}$ ，当 $\\alpha + \\beta \\in V_{1}$ 时，有 $(\\alpha + \\beta) - \\beta \\in V_{1}$ ，即 $\\alpha \\in V_{1}$ ，矛盾；当 $\\alpha + \\beta \\in V_{2}$ 时，有 $(\\alpha + \\beta) - \\alpha \\in V_{2}$ ，即 $\\beta \\in V_{2}$ ，矛盾。所以 $\\alpha + \\beta \\notin V_{1} \\cup V_{2}$ ，于是 $V_{1} \\cup V_{2} \\neq V$ 。"
+    },
+    {
+        "query": "如果域的特征为0，有限个真子空间的并集能等于整个空间吗？如果域的特征为0，有限个真子空间的并集能等于整个空间吗？",
+        "baseline_chunks": [
+            "650",
+            "651",
+            "652",
+            "653"
+        ],
+        "expected_block_id": "group_113",
+        "expected_chunks": [
+            "1038",
+            "1039"
+        ],
+        "answer_text": "根据 例10 设 $V_{1}, V_{2}, \\dots, V_{s}$ 都是域 $F$ 上线性空间 $V$ 的真子空间，证明：如果域 $F$ 的特征为0，那么\n$$\nV _ {1} \\cup V _ {2} \\cup \\dots \\cup V _ {s} \\neq V _ {\\circ}\n$$"
+    },
+    {
+        "query": "Sylvester秩不等式在线性映射的核与象的维数公式中是如何证明的？",
+        "baseline_chunks": [
+            "853",
+            "854"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1339"
+        ],
+        "answer_text": "证明 根据线性映射的核与象的维数公式以及例2的公式(14)得\n$$\n\\begin{array}{l} \\operatorname {r a n k} (\\mathcal {B A}) = \\dim (\\operatorname {I m} (\\mathcal {B A})) \\\\ = \\dim V - \\dim (\\operatorname {K e r} (\\mathcal {B A})) \\\\ \\geqslant n - \\left[ \\dim (\\operatorname {K e r} \\mathcal {A}) + \\dim (\\operatorname {K e r} \\mathcal {B}) \\right] \\\\ = n - \\dim (\\operatorname {K e r} \\mathcal {A}) + m - \\dim (\\operatorname {K e r} \\mathcal {B}) - m \\\\ = \\dim (\\operatorname {I m} \\mathcal {A}) + \\dim (\\operatorname {I m} \\mathcal {B}) - m \\\\ = \\operatorname {r a n k} (\\mathcal {A}) + \\operatorname {r a n k} (\\mathcal {B}) - m 。 \\\\ \\end{array}\n$$\n点评：根据9.3节关于线性映射的矩阵表示可知，例3实际上是本套教材上册4.5节例2的Sylvester秩不等式。现在利用线性映射的核与象的维数公式给出了另一种证法，这一证法既直观又简洁。"
+    },
+    {
+        "query": "在酉空间中，由两两正交的非零向量组成的集合有什么性质？",
+        "baseline_chunks": [
+            "1899"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2773"
+        ],
+        "answer_text": "命题1 酉空间 $V$ 中，由两两正交的非零向量组成的集合是线性无关的。"
+    },
+    {
+        "query": "正交规范集是怎么定义的？",
+        "baseline_chunks": [
+            "1899"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2774"
+        ],
+        "answer_text": "酒空间 $V$ 中，两两正交的单位向量组成的子集称为正交规范集。"
+    },
+    {
+        "query": "n维酉空间中，两两正交的非零向量最多能有多少个？",
+        "baseline_chunks": [
+            "1899"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2775"
+        ],
+        "answer_text": "推论4 在 $n$ 维酉空间 $V$ 中，两两正交的非零向量的个数不超过 $n$ 。"
+    },
+    {
+        "query": "正交基和标准正交基有什么区别？",
+        "baseline_chunks": [
+            "1899"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2777"
+        ],
+        "answer_text": "定义6 在 $n$ 维酉空间 $V$ 中，由 $n$ 个两两正交的非零向量组成的基称为 $V$ 的一个正交基；由 $n$ 个两两正交的单位向量组成的基称为 $V$ 的一个标准正交基。"
+    },
+    {
+        "query": "数域K上的两个n级矩阵A和B相似，当且仅当把它们看成什么矩阵后相似？",
+        "baseline_chunks": [
+            "1275"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1918"
+        ],
+        "answer_text": "推论9 数域 $K$ 上 $n$ 级矩阵 $\\mathbf{A}$ 与 $\\mathbf{B}$ 相似当且仅当把它们看成复矩阵后相似。"
+    },
+    {
+        "query": "如果线性变换A在某个基下的矩阵是Jordan形矩阵，那么这个基叫什么？",
+        "baseline_chunks": [
+            "1276"
+        ],
+        "expected_block_id": "group_236",
+        "expected_chunks": [
+            "1920"
+        ],
+        "answer_text": "定义6 设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换，如果 $\\mathcal{A}$ 在 $V$ 的一个基下的矩阵是Jordan形矩阵，那么这个基称为 $\\mathcal{A}$ 的一个Jordan基。"
+    },
+    {
+        "query": "域F上两个n级矩阵A和B相似，与它们的特征矩阵\\lambda I-A和\\lambda I-B之间有什么关系？",
+        "baseline_chunks": [
+            "1268",
+            "1269"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1908"
+        ],
+        "answer_text": "定理8 数域 $K$ 上两个 $n$ 级矩阵 $\\mathbf{A}$ 与 $\\mathbf{B}$ 相似的充分必要条件是它们的特征矩阵 $\\lambda I - A$ 与 $\\lambda I - B$ 相抵。"
+    },
+    {
+        "query": "可逆的\\lambda-矩阵A(\\lambda)为什么可以表示成一些初等λ-矩阵的乘积？",
+        "baseline_chunks": [
+            "1278"
+        ],
+        "expected_block_id": "group_236",
+        "expected_chunks": [
+            "1921"
+        ],
+        "answer_text": "可逆的 $\\lambda-$ 矩阵 $A(\\lambda)$ 可以表示成一些初等 $\\lambda-$ 矩阵的乘积。"
+    },
+    {
+        "query": "不可逆的矩阵在什么条件下可能有平方根？",
+        "baseline_chunks": [
+            "1337"
+        ],
+        "expected_block_id": "group_247",
+        "expected_chunks": [
+            "2002"
+        ],
+        "answer_text": "由此看出，不可逆的 $n$ 级矩阵有可能没有平方根。\n不可逆的 $n$ 级复矩阵 $\\mathbf{A}$ 需要满足什么条件才能有平方根呢？从例21看出，如果 $\\mathbf{A}$ 的Jordan标准形 $\\mathbf{J}$ 中主对角元为0的Jordan块按照 $\\{\\mathbf{J}_r(0),\\mathbf{J}_r(0)\\}$ 或 $\\{\\mathbf{J}_{r + 1}(0),\\mathbf{J}_r(0)\\}$ 成对出现，那么由于 $\\mathbf{J}_{2r}(0)^2\\sim$ diag $\\{\\mathbf{J}_r(0),\\mathbf{J}_r(0)\\} ,\\mathbf{J}_{2r + 1}(0)^2\\sim \\mathrm{diag}\\{\\mathbf{J}_{r + 1}(0),\\mathbf{J}_r(0)\\}$ ，因此 $\\mathbf{A}$ 有平方根。"
+    },
+    {
+        "query": "向量集线性相关的定义是什么？什么时候一个向量集是线性无关的？",
+        "baseline_chunks": [
+            "515",
+            "516"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "829"
+        ],
+        "answer_text": "在域 $F$ 上的线性空间 $V$ 中，元素个数大于1的向量集 $W$ 线性相关当且仅当 $W$ 中至少有一个向量可以由其余向量中的有限多个线性表出，从而 $W$ 线性无关当且仅当 $W$ 中每一个向量都不能由其余向量中的有限多个线性表出。"
+    },
+    {
+        "query": "如果一个向量可以由一个向量集线性表出，那么表法唯一的充分必要条件是什么？",
+        "baseline_chunks": [
+            "516"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "830"
+        ],
+        "answer_text": "命题4在域 $F$ 上的线性空间 $V$ 中，设向量 $\\beta$ 可以由向量集 $W$ 线性表出，则表法唯一的充分必要条件是向量集 $W$ 线性无关。"
+    },
+    {
+        "query": "假设向量\\beta可以由线性无关的向量集W线性表出，如何证明这种表出方式是唯一的？",
+        "baseline_chunks": [
+            "516",
+            "517"
+        ],
+        "expected_block_id": "group_84",
+        "expected_chunks": [
+            "831"
+        ],
+        "answer_text": "命题4在域 $F$ 上的线性空间 $V$ 中，设向量 $\\beta$ 可以由向量集 $W$ 线性表出，则表法唯一的充分必要条件是向量集 $W$ 线性无关。\n证明充分性。设向量集 $W$ 线性无关，由已知条件， $\\beta$ 可以由向量集 $W$ 线性表出。假如有两种表出方式：\n$$\n\\beta = k _ {1} \\alpha_ {1} + \\dots + k _ {r} \\alpha_ {r} + k _ {r + 1} u _ {1} + \\dots + k _ {r + s} u _ {s}, \\tag {1}\n$$\n$$\n\\beta = l _ {1} \\alpha_ {1} + \\dots + l _ {r} \\alpha_ {r} + l _ {r + 1} v _ {1} + \\dots + l _ {r + t} v _ {t}, \\tag {2}\n$$\n其中 $\\alpha_{1},\\dots ,\\alpha_{r},u_{1},\\dots ,u_{s},v_{1},\\dots ,v_{t}\\in W,r\\geqslant 0,s\\geqslant 0,t\\geqslant 0$ 。把(1)式减去(2)式，得\n$$\n0 = \\left(k _ {1} - l _ {1}\\right) \\alpha_ {1} + \\dots + \\left(k _ {r} - l _ {r}\\right) \\alpha_ {r} + k _ {r + 1} u _ {1} + \\dots + k _ {r + s} u _ {s} - l _ {r + 1} v _ {1} - \\dots - l _ {r + t} v _ {t} 。\n$$\n由于向量集 $W$ 线性无关，因此向量组 $\\alpha_{1},\\dots ,\\alpha_{r},u_{1},\\dots ,u_{s},v_{1},\\dots ,v_{t}$ 线性无关，从而由上式得\n$$\nk _ {1} - l _ {1} = 0, \\dots , \\quad k _ {r} - l _ {r} = 0, \\quad k _ {r + 1} = \\dots = k _ {r + s} = l _ {r + 1} = \\dots = l _ {r + t} = 0,\n$$\n于是 $\\beta = k_{1}\\alpha_{1} + \\dots +k_{r}\\alpha_{r}$ 是 $\\beta$ 由向量集 $W$ 线性表出的唯一方式。"
+    },
+    {
+        "query": "在多项式环K[x]中，如果f(x)和h(x)互素，g(x)和h(x)也互素，那么f(x)g(x)和h(x)有什么关系？",
+        "baseline_chunks": [
+            "79"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "143"
+        ],
+        "answer_text": "性质3 在 $K[x]$ 中，如果\n$$\n(f (x), h (x)) = 1, \\quad (g (x), h (x)) = 1,\n$$\n那么 $(f(x)g(x),h(x)) = 1$"
+    },
+    {
+        "query": "多个多项式互素是什么意思？",
+        "baseline_chunks": [
+            "82"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "148"
+        ],
+        "answer_text": "定义3 $K[x]$ 中， $s$ 个多项式 $f_{1}(x), f_{2}(x), \\dots, f_{s}(x)$ 如果满足 $(f_{1}(x), f_{2}(x), \\dots, f_{s}(x)) = 1$ ，那么称 $f_{1}(x), f_{2}(x), \\dots, f_{s}(x)$ 互素。"
+    },
+    {
+        "query": "在酉空间中，什么时候可以说两个向量\\alpha和\\beta是正交的？",
+        "baseline_chunks": [
+            "1897"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2766"
+        ],
+        "answer_text": "定义5 酉空间 $V$ 中，如果 $(\\alpha, \\beta) = 0$ ，那么称 $\\alpha$ 与 $\\beta$ 正交，记作 $\\alpha \\perp \\beta$ 。\n由内积的正定性得， $\\alpha$ 与自己正交当且仅当 $\\alpha = 0$ 。"
+    },
+    {
+        "query": "酉空间中的三角形不等式具体是怎么表述的？",
+        "baseline_chunks": [
+            "1898"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2768"
+        ],
+        "answer_text": "推论1（三角形不等式） 在酉空间 $V$ 中，有\n$$\n\\mid \\alpha + \\beta \\mid \\leqslant \\mid \\alpha \\mid + \\mid \\beta \\mid , \\quad \\forall \\alpha , \\beta \\in V 。 \\tag {11}\n$$"
+    },
+    {
+        "query": "勾股定理在酉空间中能推广到多个两两正交的向量吗？如果能，推广后的公式是什么？",
+        "baseline_chunks": [
+            "1898",
+            "1899"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2770"
+        ],
+        "answer_text": "用数学归纳法可以把勾股定理推广为：如果 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{s}$ 两两正交，那么\n$$\n\\left| \\alpha_ {1} + \\alpha_ {2} + \\dots + \\alpha_ {s} \\right| ^ {2} = \\left| \\alpha_ {1} \\right| ^ {2} + \\left| \\alpha_ {2} \\right| ^ {2} + \\dots + \\left| \\alpha_ {s} \\right| ^ {2} 。 \\tag {13}\n$$"
+    },
+    {
+        "query": "设 $f$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的一个双线性函数。映射L_f和R_f的核与双线性函数的左右根空间有什么关系？",
+        "baseline_chunks": [
+            "1664"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2361"
+        ],
+        "answer_text": "映射 $L_{f}:\\alpha \\longmapsto \\alpha_{L}$ 是 $V$ 到 $V^{*}$ 的一个线性映射；映射 $R_{f}:\\beta \\longmapsto \\beta_{R}$ 是 $V$ 到 $V^{*}$ 的一个线性映射；\n(2) $\\operatorname{Ker} L_f = \\operatorname{rad}_L V, \\operatorname{Ker} R_f = \\operatorname{rad}_R V$"
+    },
+    {
+        "query": "子空间的并集是不是子空间？为什么？",
+        "baseline_chunks": [
+            "608",
+            "609"
+        ],
+        "expected_block_id": "group_104",
+        "expected_chunks": [
+            "979"
+        ],
+        "answer_text": "不是。\n例如，设 $V$ 是几何空间（即以原点为起点的所有向量组成的三维实线性空间）， $V_{1}, V_{2}$ 是过原点的两个不同的平面，从而它们都是 $V$ 的子空间。\n在 $V_{1} \\cup V_{2}$ 中取两个向量 $\\alpha_{1}, \\alpha_{2}$ ，其中 $\\alpha_{1} \\in V_{1}, \\alpha_{1} \\notin V_{2}, \\alpha_{2} \\in V_{2}, \\alpha_{2} \\notin V_{1}$ ，则 $\\alpha_{1} + \\alpha_{2} \\notin V_{1} \\cup V_{2}$ ，如图8-1所示。\n因此 $V_{1} \\cup V_{2}$ 不是 $V$ 的一个子空间。"
+    },
+    {
+        "query": "为什么用掷硬币产生的密钥序列虽然难破译却不实用？",
+        "baseline_chunks": [
+            "479"
+        ],
+        "expected_block_id": "group_77",
+        "expected_chunks": [
+            "781"
+        ],
+        "answer_text": "设明文序列的长度为 $v$ ，我们用掷硬币来产生一个长度为 $v$ 的序列。\n第1次掷一枚硬币，着地时若正面向上，则写1；\n若反面向上，则写0。\n这样依次下去，掷一枚硬币 $v$ 次，便产生出一个长度为 $v$ 的序列 $\\alpha$ 。\n把 $\\alpha$ 作为密钥序列，就很难破译出它。\n因为掷一枚硬币，着地时出现正面向上的概率和出现反面向上的概率都等于 $\\frac{1}{2}$ ，所以猜中这个序列 $\\alpha$ 的概率为 $\\left(\\frac{1}{2}\\right)^{v} = \\frac{1}{2^{v}}$ 。\n当 $v$ 很大时，这个概率很小。\n用掷硬币产生的序列作为密钥序列虽然\n很难被破译，但是每一次通信，发送者都要把掷硬币产生的与明文序列一样长的密钥序列通过秘密渠道传送给接收者，既费力又费钱。\n如果这个秘密渠道真的是安全的，那为何不直接把明文序列通过该渠道传递给接收者呢？"
+    },
+    {
+        "query": "请说明一元多项式和n元多项式在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "3",
+                "276"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "4",
+                "490"
+            ]
+        ],
+        "answer_text": "### 原文依据：一元多项式定义:[定义1 数域 $\\pmb{K}$ 上的一元多项式是指形如下述的表达式：\n$$\na _ {n} x ^ {n} + a _ {n - 1} x ^ {n - 1} + \\dots + a _ {1} x + a _ {0}, \\tag {1}\n$$\n其中 $x$ 是一个符号（它不属于 $K$ ）；\n$n$ 是非负整数；\n$a_{i} \\in K (i = 0,1,\\dots,n)$ ，称为系数；\n$a_{i} x^{i}$ 称为 $i$ 次项 $(i = 1,2,\\dots,n)$ ；]\nn元多项式定义:[定义1 设 $K$ 是一个数域，用不属于 $K$ 的 $n$ 个符号 $x_{1}, x_{2}, \\dots, x_{n}$ 作表达式\n$$\n\\sum_ {i _ {1}, i _ {2}, \\dots , i _ {n}} a _ {i _ {1} i _ {2} \\dots i _ {n}} x _ {1} ^ {i _ {1}} x _ {2} ^ {i _ {2}} \\dots x _ {n} ^ {i _ {n}}, \\tag {3}\n$$\n其中 $a_{i_1i_2\\dots i_n}\\in K,i_1,i_2,\\dots ,i_n$ 是非负整数，(3)式中的每一项称为一个单项式， $a_{i_1i_2\\dots i_n}$ 称为系数。]"
+    },
+    {
+        "query": "请说明整除和相伴这两个概念在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "37",
+                "38"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "61",
+                "62"
+            ]
+        ],
+        "answer_text": "### 原文依据：整除的定义:[定义1设 $f(x),g(x)\\in K[x]$ ，如果存在 $h(x)\\in K[x]$ ，使得 $f(x) = h(x)g(x)$ ，那么称 $g(x)$ 整除 $f(x)$ ，记作 $g(x)|f(x)$ ；否则，称 $g(x)$ 不能整除 $f(x)$ ，记作 $g(x)\\nmid f(x)$ 。]\n相伴的定义：[定义2 在 $K[x]$ 中，如果 $g(x)\\mid f(x)$ 且 $f(x)\\mid g(x)$ ，那么称 $f(x)$ 与 $g(x)$ 相伴，记作 $f(x)\\sim g(x)$ 。]"
+    },
+    {
+        "query": "请说明不可约多项式和素数在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "112",
+                "120"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "199",
+                "208"
+            ]
+        ],
+        "answer_text": "### 原文依据：不可约多项式的定义: [设 $f(x)$ 是 $K[x]$ 中一个次数大于0的多项式，如果 $f(x)$ 在 $K[x]$ 中的因式只有零次多项式（即 $K$ 中的非零数）和 $f(x)$ 的相伴元，那么称 $f(x)$ 是数域 $K$ 上的一个不可约多项式；否则称 $f(x)$ 在 $K$ 上是可约的。]\n素数的定义:[一个大于1的整数 $m$ ，如果其正因数只有1和它自身，那么称 $m$ 是一个素数；否则称 $m$ 是合数。]"
+    },
+    {
+        "query": "请说明一元多项式环中的整除与n元多项式环中的整除在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "37",
+                "296"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "61",
+                "513"
+            ]
+        ],
+        "answer_text": "### 原文依据：一元多项式的整除定义:[定义1设 $f(x),g(x)\\in K[x]$ ，如果存在 $h(x)\\in K[x]$ ，使得 $f(x) = h(x)g(x)$ ，那么称 $g(x)$ 整除 $f(x)$ ，记作 $g(x)|f(x)$ ；否则，称 $g(x)$ 不能整除 $f(x)$ ，记作 $g(x)\\nmid f(x)$ 。]\n n元多项式整除定义:[定义3 在 $K[x_1, x_2, \\dots, x_n]$ 中，对于 $f, g$ ，如果有 $h$ 使得 $f = hg$ ，那么称 $g$ 整除 $f$ ，记作 $g \\mid f$ ；否则称 $g$ 不能整除 $f$ ，记作 $g \\nmid f$ 。]"
+    },
+    {
+        "query": "请说明向量组的极大线性无关组与线性空间的基在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "520",
+                "526"
+            ],
+            [
+                "521",
+                "526"
+            ],
+            [
+                "520",
+                "527"
+            ],
+            [
+                "521",
+                "527"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "835",
+                "851"
+            ]
+        ],
+        "answer_text": "### 原文依据：向量组的极大线性无关组定义:[定义3 在域 $F$ 上的线性空间 $V$ 中，向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 的一个部分组称为一个极大线性无关组，如果这个部分组本身是线性无关的，但是从这个向量组的其余向量（如果还存在）中任取一个添加进去，得到的新的部分组都线性相关。]\n线性空间的基的定义:[定义6 设 $V$ 是域 $F$ 上的线性空间， $V$ 中的向量集 $S$ 如果满足下述两个条件：\n$1^{\\circ}$ 向量集 $S$ 是线性无关的；\n$2^{\\circ}V$ 中每一个向量可以由向量集 $S$ 中有限多个向量线性表出，\n那么称 $S$ 是 $V$ 的一个基。]"
+    },
+    {
+        "query": "请说明Hamming距离与Hamming重量在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "779",
+                "780"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "1227",
+                "1228"
+            ]
+        ],
+        "answer_text": "### 原文依据：Hamming距离定义:[定义1设 $\\alpha ,\\beta \\in \\mathbf{Z}_2^n,\\alpha$ 与 $\\pmb{\\beta}$ 对应分量不同位置的个数称为 $\\pmb{\\alpha}$ 与 $\\pmb{\\beta}$ 的Hamming距离，记作 $d(\\pmb {\\alpha},\\pmb {\\beta})$ 。]\n Hamming重量的定义:[定义2设 $\\pmb {\\alpha}\\in \\mathbf{Z}_{2^n}$ ， $\\pmb{\\alpha}$ 的非零分量的个数称为 $\\pmb{\\alpha}$ 的Hamming重量，记作 $W(\\pmb {\\alpha})$ 。]"
+    },
+    {
+        "query": "请说明线性映射与线性函数在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "787",
+                "1492"
+            ],
+            [
+                "788",
+                "1492"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "1235",
+                "2169"
+            ]
+        ],
+        "answer_text": "### 原文依据：线性映射定义:[定义1 设 $V$ 与 $V'$ 是域 $F$ 上两个线性空间， $V$ 到 $V'$ 的一个映射 $\\mathcal{A}$ 如果保持加法运算和纯量乘法运算，即\n$$\n\\mathcal {A} (\\alpha + \\beta) = \\mathcal {A} (\\alpha) + \\mathcal {A} (\\beta) \\quad \\forall \\alpha , \\beta \\in V; \\tag {1}\n$$\n$$\n\\mathcal {A} (k \\alpha) = k \\mathcal {A} (\\alpha) \\quad \\forall \\alpha \\in V, k \\in F _ {\\circ} \\tag {2}\n$$\n那么称 $\\mathcal{A}$ 是 $V$ 到 $V^{\\prime}$ 的一个线性映射。]\n线性函数的定义:[定义1 设 $V$ 是域 $F$ 上的线性空间， $V$ 到 $F$ 的一个映射 $f$ 如果满足\n$$\nf (\\alpha + \\beta) = f (\\alpha) + f (\\beta), \\quad \\forall \\alpha , \\beta \\in V, \\tag {1}\n$$\n$$\nf (k \\alpha) = k f (\\alpha), \\forall \\alpha \\in V, k \\in F, \\tag {2}\n$$\n那么称 $f$ 是 $V$ 上的一个线性函数。]"
+    },
+    {
+        "query": "请说明幂等变换与对合变换在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "797",
+                "809"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "1251",
+                "1263"
+            ]
+        ],
+        "answer_text": "### 原文依据：幂等变换的定义:[定义2 线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 如果满足 $\\mathcal{A}^2 = \\mathcal{A}$ ，那么称 $\\mathcal{A}$ 是幂等变换。\n（10）式表明：投影 $\\mathcal{P}_U, \\mathcal{P}_W$ 都是幂等变换。]\n对合变换的定义:[定义5 域 $F$ 上线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 若满足 $\\mathcal{A}^2 = I$ , 则称 $\\mathcal{A}$ 是对合变换。\n图9-2\n几何空间中的镜面反射 $\\mathcal{R}_U$ 是一个对合变换。]"
+    },
+    {
+        "query": "请说明线性变换的零化多项式与最小多项式在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "1021",
+                "1087"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "1566",
+                "1660"
+            ]
+        ],
+        "answer_text": "### 原文依据：零化多项式的定义:[定义2 设 $V$ 是域 $F$ 上的线性空间（可以是无限维的）， $\\mathcal{A}$ 是 $V$ 上的一个线性变换。如果 $F$ 上的一元多项式 $f(x)$ 使得 $f(\\mathcal{A}) = O$ ，那么称 $f(x)$ 是 $\\mathcal{A}$ 的一个零化多项式。]\n最小多项式的定义:[定义1 设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 的一个线性变换，在 $\\mathcal{A}$ 的所有非零的零化多项式中，次数最低的首项系数为1的多项式称为 $\\mathcal{A}$ 的最小多项式。]"
+    },
+    {
+        "query": "请说明幂零变换与由向量生成的C-循环子空间在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "811",
+                "1364"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "1265",
+                "2043"
+            ]
+        ],
+        "answer_text": "### 原文依据：幂零变换的定义:[定义6 设 $\\mathcal{B}$ 是域 $F$ 上线性空间 $V$ 上的一个线性变换，如果存在正整数 $l$ 使得 $\\mathcal{B}^l = O$ ，那么称 $\\mathcal{B}$ 是幂零变换；]\n由向量生成的C-循环子空间的定义:[定义2设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换，对于 $\\alpha \\in W$ 且 $\\alpha \\neq 0$ ，如果 $\\alpha ,C_{\\alpha},\\dots ,C^{t - 1}\\alpha$ 线性无关，且 $C^t\\alpha$ 可以由 $\\alpha ,C_{\\alpha},\\dots ,C^{t - 1}\\alpha$ 线性表出，那么称子空间 $\\langle \\alpha ,$ $C_{\\alpha},\\dots ,C^{t - 1}\\alpha \\rangle$ 是由 $\\alpha$ 生成的 $C-$ 循环子空间。]"
+    },
+    {
+        "query": "请说明不变因子与初等因子在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "1262",
+                "1265"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "1896",
+                "1902"
+            ]
+        ],
+        "answer_text": "### 原文依据：不变因子的定义:[定义2 $A(\\lambda)$ 的相抵标准形中主对角线上的非零元 $d_{1}(\\lambda), d_{2}(\\lambda), \\dots, d_{r}(\\lambda)$ 称为 $A(\\lambda)$ 的不变因子。]\n初等因子的定义:[定义5 设 $A(\\lambda)$ 是 $\\mathbf{C}[\\lambda]$ 上的 $n$ 级非零矩阵，把 $A(\\lambda)$ 的每个次数大于0的不变因子分解成互不相同的一次因式方幂的乘积，所有这些一次因式的方幂（相同的必须按出现的次数计算）称为 $A(\\lambda)$ 的初等因子。]"
+    },
+    {
+        "query": "请说明 欧几里得空间中的正交基与标准正交基 和 酉空间中的正交基与标准正交基 在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "1716",
+                "1899"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "2471",
+                "2777"
+            ]
+        ],
+        "answer_text": "### 原文依据：欧几里得空间中的正交基与标准正交基的定义:[定义8 在 $n$ 维欧几里得空间 $V$ 中，由 $n$ 个两两正交的非零向量组成的基称为 $V$ 的一个正交基；由 $n$ 个两两正交的单位向量组成的基称为 $V$ 的一个标准正交基。]\n酉空间中的正交基与标准正交基的定义:[定义6 在 $n$ 维酉空间 $V$ 中，由 $n$ 个两两正交的非零向量组成的基称为 $V$ 的一个正交基；由 $n$ 个两两正交的单位向量组成的基称为 $V$ 的一个标准正交基。]"
+    },
+    {
+        "query": "双线性函数的左根与右根 和 非退化双线性函数 与 正交补 有什么联系与区别？请从定义出发解释。",
+        "baseline_chunks": [
+            [
+                "1577",
+                "1577",
+                "1758"
+            ],
+            [
+                "1577",
+                "1578",
+                "1758"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "2280",
+                "2281",
+                "2542"
+            ]
+        ],
+        "answer_text": "### 原文依据：双线性函数的左根与右根的定义:[定义2 设 $f$ 是域 $F$ 上线性空间 $V$ 上的一个双线性函数， $V$ 的下述子集\n$$\n\\{\\alpha \\in V \\mid f (\\alpha , \\beta) = 0, \\quad \\forall \\beta \\in V \\} \\tag {9}\n$$\n称为 $f$ 在 $V$ 中的左根，记作 $\\mathrm{rad}_LV;V$ 的另一个子集\n$$\n\\{\\beta \\in V \\mid f (\\alpha , \\beta) = 0, \\quad \\forall \\alpha \\in V \\} \\tag {10}\n$$\n称为 $f$ 在 $V$ 中的右根，记作 $\\mathrm{rad}_R V$ 。]\n非退化双线性函数的定义:[定义3 如果 $V$ 上双线性函数 $f$ 的左根和右根都是零子空间，那么称 $f$ 是非退化的。]\n正交补的定义[定义1设 $V$ 是一个实内积空间， $S$ 是 $V$ 的一个非空子集。我们把 $V$ 中与 $S$ 的每一个向量都正交的所有向量组成的集合叫作 $S$ 的正交补，记作 $S^{\\perp}$ ，即\n$$\nS ^ {\\perp} := \\{\\alpha \\in V \\mid (\\alpha , \\beta) = 0, \\forall \\beta \\in S \\}. \\tag {1}\n$$]"
+    },
+    {
+        "query": "对称与斜对称双线性函数 和 辛空间 在定义上有何核心区别？",
+        "baseline_chunks": [
+            [
+                "1579",
+                "2085"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "2285",
+                "3078"
+            ]
+        ],
+        "answer_text": "### 原文依据：对称与斜对称双线性函数的定义:[定义4 设 $f$ 是域 $F$ 上线性空间 $V$ 上的一个双线性函数，如果\n$$\nf (\\alpha , \\beta) = f (\\beta , \\alpha), \\quad \\forall \\alpha , \\beta \\in V, \\tag {11}\n$$\n那么称 $f$ 是对称的；如果\n$$\nf (\\alpha , \\beta) = - f (\\beta , \\alpha), \\quad \\forall \\alpha , \\beta \\in V, \\tag {12}\n$$\n那么称 $f$ 是斜对称的（或反对称的）。]\n辛空间的定义:[定义10 域 $F$ 上的线性空间 $V$ 如果指定了一个斜对称双线性函数 $f$ ，那么称 $f$ 是 $V$ 上的一个内积（或辛内积）。称 $V$ 是一个辛空间，记作 $(V, f)$ 。如果 $f$ 是非退化的，那么 $(V, f)$ 称为正则的；否则称为非正则的。]"
+    },
+    {
+        "query": "实内积空间的同构映射 和 酉空间的同构映射 与 线性空间的同构映射 有什么不同？请从定义出发解释。",
+        "baseline_chunks": [
+            [
+                "1721",
+                "1904",
+                "699"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "2479",
+                "2784",
+                "1110"
+            ]
+        ],
+        "answer_text": "### 原文依据：实内积空间的同构映射:[定义9 设 $V$ 和 $V'$ 都是实内积空间，如果存在 $V$ 到 $V'$ 的一个双射 $\\sigma$ ，使得对于任意 $\\alpha, \\beta \\in V, k \\in \\mathbf{R}$ ，有\n$$\n\\sigma (\\alpha + \\beta) = \\sigma (\\alpha) + \\sigma (\\beta),\n$$\n$$\n\\sigma (k \\alpha) = k \\sigma (\\alpha),\n$$\n$$\n(\\alpha , \\beta) = (\\sigma (\\alpha), \\sigma (\\beta)),\n$$\n那么称 $\\sigma$ 是实内积空间 $V$ 到 $V^{\\prime}$ 的一个同构映射，此时称 $V$ 与 $V^{\\prime}$ 是同构的，记作 $V\\cong V^{\\prime}$ 。]\n酉空间的同构映射的定义:[定义8 设 $V$ 和 $V'$ 都是酉空间，如果存在 $V$ 到 $V'$ 的一个双射 $\\sigma$ ，使得 $\\sigma$ 保持加法和数量乘法运算，且 $\\sigma$ 保持向量的内积不变（即 $(\\sigma(\\alpha), \\sigma(\\beta)) = (\\alpha, \\beta), \\forall \\alpha, \\beta \\in V)$ ，那么称 $\\sigma$ 是酉空间 $V$ 到 $V'$ 的一个同构映射（保距同构）。此时称酉空间 $V$ 与 $V'$ 是同构的，记作 $V \\cong V'$ 。]\n线性空间的同构映射:[定义1 设 $V$ 与 $V'$ 都是域 $F$ 上的线性空间，如果存在 $V$ 到 $V'$ 的一个双射 $\\sigma$ ，并且 $\\sigma$ 保持加法与纯量乘法两种运算，即使得对于任意 $\\alpha, \\beta \\in V, k \\in F$ ，有\n$$\n\\sigma (\\alpha + \\beta) = \\sigma (\\alpha) + \\sigma (\\beta),\n$$\n$$\n\\sigma (k \\alpha) = k \\sigma (\\alpha),\n$$\n那么称 $\\sigma$ 是 $V$ 到 $V^{\\prime}$ 的一个同构映射(简称为同构)；此时称 $V$ 与 $V^{\\prime}$ 是同构的，记作 $V\\cong V^{\\prime}$ 。]"
+    },
+    {
+        "query": "环、域和代数在定义上的核心区别和联系是什么？",
+        "baseline_chunks": [
+            [
+                "8",
+                "418",
+                "801"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "12",
+                "671",
+                "1255"
+            ]
+        ],
+        "answer_text": "### 原文依据：环的定义:[定义2 设 $R$ 是一个非空集合，如果它有两个代数运算，一个叫作加法，记作 $a + b$ ，另\n一个叫作乘法，记作 $ab$ ；\n并且这两个运算满足下列6条运算法则 $(\\forall a, b, c \\in R)$ ：\n$1^{\\circ}$ 加法结合律，即 $(a + b) + c = a + (b + c)$\n$2^{\\circ}$ 加法交换律，即 $a + b = b + a$\n$3^{\\circ}$ 在 $R$ 中有元素0，使得 $a + 0 = a$ ，称0是 $R$ 的零元；\n$4^{\\circ}$ 对于 $a$ ，在 $R$ 中有元素 $d$ ，使得 $a + d = 0$ ，称 $d$ 是 $a$ 的负元，记作 $-a$\n$5^{\\circ}$ 乘法结合律，即 $(ab)c = a(bc)$\n$6^{\\circ}$ 乘法对于加法的左、右分配律，即\n$$\na (b + c) = a b + a c,\n$$\n$$\n(b + c) a = b a + c a,\n$$\n那么称 $R$ 是一个环。]\n域的定义:[定义1 一个有单位元 $1(\\neq 0)$ 的交换环 $F$ ，如果它的每个非零元都可逆，那么称 $F$ 是一个域。]\n代数的定义:[定义4 一个非空集合 $/A$ 如果有加法、乘法运算，以及域 $F$ 与 $/A$ 的纯量乘法运算，并且 $/A$ 对于加法和纯量乘法成为域 $F$ 上的一个线性空间， $/A$ 对于加法和乘法成为一个有单位元的环， $/A$ 的乘法与纯量乘法满足：\n$$\nk (\\alpha \\beta) = (k \\alpha) \\beta = \\alpha (k \\beta), \\forall k \\in F, \\alpha , \\beta \\in / A, \\tag {14}\n$$\n那么称 $/A$ 是域 $F$ 上的一个代数，把线性空间 $/A$ 的维数称为代数 $/A$ 的维数。]"
+    },
+    {
+        "query": "如何区分线性空间、欧几里得空间和酉空间？它们的定义关键点是什么？",
+        "baseline_chunks": [
+            [
+                "506",
+                "1706",
+                "1895"
+            ],
+            [
+                "507",
+                "1706",
+                "1895"
+            ],
+            [
+                "508",
+                "1706",
+                "1895"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "810",
+                "2446",
+                "2760"
+            ]
+        ],
+        "answer_text": "### 原文依据：线性空间的定义:[定义1 设 $V$ 是一个非空集合, $F$ 是一个域。\n如果 $V$ 上有一个运算（即 $V \\times V$ 到 $V$ 的一个映射), 称为加法, 即 $(\\alpha, \\beta) \\longmapsto \\gamma$ , 把 $\\gamma$ 称为 $\\alpha$ 与 $\\beta$ 的和, 记作 $\\alpha + \\beta = \\gamma$ ; $F$ 与 $V$ 有一个运算（即, $F \\times V$ 到 $V$ 的一个映射), 称为纯量乘法, 即 $(k, \\alpha) \\longmapsto \\delta$ , 把 $\\delta$ 称为 $k$ 与 $\\alpha$ 的纯量乘积, 记作 $k\\alpha = \\delta$ , 并且满足下述8条运算法则: $\\forall \\alpha, \\beta, \\gamma \\in V, \\forall k, l \\in F$ , 有:\n$1^{\\circ}\\alpha +\\beta = \\beta +\\alpha$ （加法交换律）；\n$2^{\\circ}(\\alpha +\\beta) + \\gamma = \\alpha +(\\beta +\\gamma)$ （加法结合律）；\n$3^{\\circ} V$ 中有一个元素，记作 0，它使得\n$$\n\\alpha + 0 = \\alpha , \\quad \\forall \\alpha \\in V,\n$$\n具有该性质的元素0称为 $V$ 的零元；\n$4^{\\circ}$ 对于 $\\alpha \\in V$ ，存在 $\\beta \\in V$ ，使得\n$$\n\\alpha + \\beta = 0,\n$$\n具有该性质的元素 $\\beta$ 称为 $\\alpha$ 的负元；\n$5^{\\circ}1\\alpha = \\alpha$ ，其中1是 $F$ 的单位元；\n$$\n6 ^ {\\circ} (k l) \\alpha = k (l \\alpha);\n$$\n$$\n7 ^ {\\circ} (k + l) \\alpha = k \\alpha + l \\alpha ;\n$$\n$$\n8 ^ {\\circ} k (\\alpha + \\beta) = k \\alpha + k \\beta ,\n$$\n那么称 $V$ 是域 $F$ 上的一个线性空间。]\n欧几里得空间的定义:[定义3 设 $V$ 是实数域上的一个线性空间，如果给定了 $V$ 上的一个内积，那么称 $V$ 是一个实内积空间。有限维的实内积空间 $V$ 称为欧几里得空间，并且把线性空间 $V$ 的维数称为欧几里得空间 $V$ 的维数。]\n酉空间的定义:[定义2 复线性空间 $V$ 上如果指定了一个内积，那么称 $V$ 是复内积空间或酉空间。]"
+    },
+    {
+        "query": "请说明线性映射、线性变换、正交变换 和 酉变换 在定义上的核心区别。",
+        "baseline_chunks": [
+            [
+                "787",
+                "788",
+                "1796",
+                "1912"
+            ],
+            [
+                "788",
+                "1796",
+                "1912"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "1235",
+                "1235",
+                "2609",
+                "2803"
+            ]
+        ],
+        "answer_text": "### 原文依据：线性映射的定义:[定义1 设 $V$ 与 $V'$ 是域 $F$ 上两个线性空间， $V$ 到 $V'$ 的一个映射 $\\mathcal{A}$ 如果保持加法运算和纯量乘法运算，即\n$$\n\\mathcal {A} (\\alpha + \\beta) = \\mathcal {A} (\\alpha) + \\mathcal {A} (\\beta) \\quad \\forall \\alpha , \\beta \\in V; \\tag {1}\n$$\n$$\n\\mathcal {A} (k \\alpha) = k \\mathcal {A} (\\alpha) \\quad \\forall \\alpha \\in V, k \\in F _ {\\circ} \\tag {2}\n$$\n那么称 $\\mathcal{A}$ 是 $V$ 到 $V^{\\prime}$ 的一个线性映射。]\n线性变换的定义:[线性空间 $V$ 到自身的线性映射通常称为 $V$ 上的线性变换。]\n正交变换的定义:[定义1 实内积空间 $V$ 到自身的满射 $\\mathcal{A}$ ，如果保持向量的内积不变，即\n$$\n\\left(\\mathcal {A} _ {\\alpha}, \\mathcal {A} _ {\\beta}\\right) = (\\alpha , \\beta), \\quad \\forall \\alpha , \\beta \\in V, \\tag {1}\n$$\n那么称 $\\mathcal{A}$ 是 $V$ 上的一个正交变换。]\n酉变换的定义:[定义9 酉空间 $V$ 到自身的满射 $\\mathcal{A}$ 如果保持向量的内积不变，即\n$$\n\\left(\\mathcal {A} \\alpha , \\mathcal {A} \\beta\\right) = (\\alpha , \\beta), \\quad \\forall \\alpha , \\beta \\in V, \\tag {25}\n$$\n那么称 $\\mathcal{A}$ 是 $V$ 上的一个酉变换。]"
+    },
+    {
+        "query": "向量组的线性相关与线性无关、极大线性无关组 和 向量组的秩 在定义上有何联系与区别？",
+        "baseline_chunks": [
+            [
+                "514",
+                "520",
+                "525"
+            ],
+            [
+                "515",
+                "520",
+                "525"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "826",
+                "835",
+                "844"
+            ]
+        ],
+        "answer_text": "### 原文依据：向量组的线性相关与线性无关的定义:[定义2 设 $V$ 是域 $F$ 上的线性空间，则\n| 研究的对象 | 线性相关 | 线性无关 |\n| :--- | :--- | :--- |\n| 向量组 $\\alpha_1, \\dots, \\alpha_s$ ($s \\ge 1$) | $F$ 中有不全为 $0$ 的元素 $k_1, \\dots, k_s$，使得 $k_1\\alpha_1 + \\dots + k_s\\alpha_s = 0$ | 从 $k_1\\alpha_1 + \\dots + k_s\\alpha_s = 0$ 可以推出 $k_1 = \\dots = k_s = 0$ |\n| $V$ 的非空有限子集 | 给这个子集的元素一种编号所得的向量组线性相关 | 给这个子集的元素一种编号所得的向量组线性无关 |\n| $V$ 的无限子集 $W$ | $W$ 有一个有限子集线性相关 | $W$ 的任一有限子集都线性无关 |\n空集（作为 $V$ 的子集）定义成是线性无关的。]\n极大线性无关组的定义:[定义3 在域 $F$ 上的线性空间 $V$ 中，向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 的一个部分组称为一个极大线性无关组，如果这个部分组本身是线性无关的，但是从这个向量组的其余向量（如果还存在）中任取一个添加进去，得到的新的部分组都线性相关。]\n向量组的秩的定义:[定义5 向量组的极大线性无关组所含向量的个数称为这个向量组的秩。把向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 的秩记作 $\\mathrm{rank}\\{\\alpha_1,\\dots ,\\alpha_s\\}$ 。]"
+    },
+    {
+        "query": "请给出群、子群和群的同构映射三者的定义？",
+        "baseline_chunks": [
+            [
+                "2121",
+                "2126",
+                "2128"
+            ]
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            [
+                "3126",
+                "3129",
+                "3131"
+            ]
+        ],
+        "answer_text": "### 原文依据：群的定义:[定义1 设 $G$ 是一个非空集合，如果在 $G$ 上定义了一种代数运算，叫作乘法，并且满足下列法则：\n$1^{\\circ}$ $a(bc) = (ab)c$ ， $\\forall a,b,c\\in G$ （结合律）， (1)\n$2^{\\circ}$ $G$ 中有一个元素 $e$ ，使得\n$$\ne a = a e = a, \\quad \\forall a \\in G, \\tag {2}\n$$\n$3^{\\circ}$ 对于 $G$ 中每一个元素 $a$ ，都有 $G$ 中一个元素 $b$ ，使得\n$$\na b = b a = e, \\tag {3}\n$$\n那么 $G$ 称为一个群。\n容易证明，群 $G$ 中满足(2)式的元素 $e$ 是唯一的，称 $e$ 是 $G$ 的单位元；\n对于 $a \\in G, G$ 中满足(3)式的元素 $b$ 是唯一的，称 $b$ 是 $a$ 的逆元，记作 $a^{-1}$ 。\n如果群 $G$ 的运算还满足交换律，即\n$$\na b = b a, \\quad \\forall a, b \\in G,\n$$\n那么称 $G$ 是交换群，或Abel群。]\n子群的定义:[定义2 如果群 $G$ 的非空子集 $H$ 对于 $G$ 的运算也成为一个群, 那么 $H$ 称为 $G$ 的子群, 记作 $H < G$ 。]\n群的同构映射的定义:[定义3 设 $G$ 和 $G'$ 是两个群，如果存在 $G$ 到 $G'$ 的一个双射 $\\sigma$ ，使得\n$$\n\\sigma (a b) = \\sigma (a) \\sigma (b), \\quad \\forall a, b \\in G, \\tag {4}\n$$\n那么称 $\\sigma$ 是 $G$ 到 $G^{\\prime}$ 的一个同构映射(简称为同构)；此时称 $G$ 同构于 $G^{\\prime}$ ，记作 $G\\cong G^{\\prime}$ 。]"
+    },
+    {
+        "query": "本原多项式是怎么定义的？",
+        "baseline_chunks": [
+            "230"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "404"
+        ],
+        "answer_text": "定义1 一个非零的整系数多项式 $g(x)$ ，如果它的各项系数的最大公因数只有 $\\pm 1$ ，那么称 $g(x)$ 是一个本原多项式。\n从前文知道，任何一个非零的有理系数多项式 $f(x)$ 都与一个本原多项式相伴 $\\left(\\frac{m}{d}f(x)\\right)$ 就是一个本原多项式。进一步可以证明：与 $f(x)$ 相伴的本原多项式在相差一个正负号下是唯一的。证明如下：\n设 $f(x) = rg(x) = sh(x)$ ，其中 $g(x), h(x)$ 都是本原多项式， $r, s \\in \\mathbf{Q}^*$ ，则 $g(x) = \\frac{s}{r} h(x)$ 。设 $\\frac{s}{r} = \\frac{q}{p}$ ，其中 $p, q \\in \\mathbf{Z}$ ，且 $(p, q) = 1$\n则 $pg(x) = qh(x)$ 。\n设\n则 $p\\sum_{i = 0}^{n}b_{i}x^{i} = q\\sum_{i = 0}^{n}c_{i}x^{i}$\n从而 $pb_{i} = qc_{i},i = 0,1,\\dots ,n,$\n于是 $q\\mid p b_{i},i = 0,1,\\dots ,n_{\\circ}$\n由于 $(q,p) = 1$ ，因此\n$$\nq \\mid b _ {i}, i = 0, 1, \\dots , n 。\n$$\n由于 $g(x)$ 本原，因此 $q = \\pm 1$ 。同理可证 $p = \\pm 1$ ，于是 $g(x) = \\pm h(x)$ 。\n从上述结论立即得到本原多项式的第一条性质："
+    },
+    {
+        "query": "整系数多项式的有理根需要满足什么整除条件？",
+        "baseline_chunks": [
+            "236"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "416"
+        ],
+        "answer_text": "定理1设 $f(x) = a_{n}x^{n} + a_{n - 1}x^{n - 1} + \\dots +a_{1}x + a_{0}$ 是一个次数 $n$ 大于0的整系数多项式，如果 $\\frac{q}{p}$ 是 $f(x)$ 的一个有理根，其中 $p,q$ 是互素的整数，那么 $p\\mid a_n,q\\mid a_0$ 。"
+    },
+    {
+        "query": "Eisenstein判别法的条件和结论是什么？",
+        "baseline_chunks": [
+            "240"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "420"
+        ],
+        "answer_text": "定理2（Eisenstein判别法）设\n$$\nf (x) = a _ {n} x ^ {n} + a _ {n - 1} x ^ {n - 1} + \\dots + a _ {1} x + a _ {0}\n$$\n是一个次数 $n$ 大于0的本原多项式。如果存在一个素数 $p$ ，使得\n$$\n\\begin{array}{l} 1 ^ {\\circ} p \\mid a _ {i}, i = 0, 1, \\dots , n - 1; \\\\ 2 ^ {\\circ} p \\nmid a _ {n}; \\\\ 3 ^ {\\circ} p ^ {2} \\uparrow a _ {0}, \\\\ \\end{array}\n$$\n那么 $f(x)$ 在 $\\mathbf{Q}$ 上不可约。\n注：定理2中的 $f(x)$ 是一个次数大于0的整系数多项式时，利用推论1，从 $f(x)$ 可约得出(4)式，因此在定理2中，把“ $f(x)$ 是本原多项式”换成“ $f(x)$ 是整系数多项式”仍然成立。\n利用定理2可以证明："
+    },
+    {
+        "query": "在 $K[x_1,x_2,\\dots,x_n]$ 中，两个非零多项式乘积的首项和零因子性质有什么结论？",
+        "baseline_chunks": [
+            "280"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "493"
+        ],
+        "answer_text": "定理1在 $K[x_1,x_2,\\dots ,x_n]$ 中，两个非零多项式的乘积的首项等于它们的首项的乘积，从而两个非零多项式的乘积仍是非零多项式，即 $K[x_{1},x_{2},\\dots ,x_{n}]$ 是无零因子环。"
+    },
+    {
+        "query": "$m$ 次齐次多项式是怎么定义的？",
+        "baseline_chunks": [
+            "282"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "496"
+        ],
+        "answer_text": "定义2 数域 $K$ 上的 $n$ 元多项式 $g(x_{1},x_{2},\\dots ,x_{n})$ 称为 $\\pmb{m}$ 次齐次多项式，如果它的每个系数不为0的单项式都是 $m$ 次的。\n由定义2得，零多项式可以看成是任意次数的齐次多项式。\n第6章6.1节讲的数域 $K$ 上的 $n$ 元二次型就是数域 $K$ 上的 $n$ 元二次齐次多项式。\n显然， $K[x_1, x_2, \\dots, x_n]$ 中两个齐次多项式的乘积仍是齐次多项式，它的次数等于这两个多项式的次数的和。\n对于任意一个 $n$ 元多项式 $f(x_{1},x_{2},\\dots ,x_{n})$ ，如果把 $f$ 中次数相同的单项式写在一起，那么 $f$ 可以唯一地表示成\n$$\nf \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right) = \\sum_ {i = 0} ^ {m} f _ {i} \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right), \\tag {6}\n$$\n其中 $m = \\deg f; f_{i}(x_{1}, x_{2}, \\dots, x_{n})$ 是 $i$ 次齐次多项式，称它为 $f(x_{1}, x_{2}, \\dots, x_{n})$ 的 $i$ 次齐次成分。\n利用（6）式可以证明下述结论："
+    },
+    {
+        "query": "$n$ 元多项式环中乘积次数公式是什么？",
+        "baseline_chunks": [
+            "283"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "497"
+        ],
+        "answer_text": "定理2 在 $K[x_1, x_2, \\dots, x_n]$ 中， $\\deg fg = \\deg f + \\deg g$ 。 (7)"
+    },
+    {
+        "query": "$n$ 元非零多项式诱导的多项式函数会不会是零函数？",
+        "baseline_chunks": [
+            "288"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "505"
+        ],
+        "answer_text": "定理4设 $h(x_{1},x_{2},\\dots ,x_{n})$ 是数域 $K$ 上的 $_n$ 元非零多项式，则它诱导的 $_n$ 元多项式函数 $h$ 不是零函数。"
+    },
+    {
+        "query": "数域 $K$ 上两个 $n$ 元多项式相等，与它们诱导的多项式函数相等之间有什么关系？",
+        "baseline_chunks": [
+            "290"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "508"
+        ],
+        "answer_text": "定理5设 $K$ 是数域，在 $K[x_1,x_2,\\dots ,x_n]$ 中，两个 $_n$ 元多项式 $f(x_{1},x_{2},\\dots ,x_{n})$ 与 $g(x_{1},x_{2},\\dots ,x_{n})$ 相等，当且仅当它们诱导的多项式函数 $f$ 与 $g$ 相等。"
+    },
+    {
+        "query": "子空间的维数公式是怎么表述的？",
+        "baseline_chunks": [
+            "616"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "987"
+        ],
+        "answer_text": "定理4（子空间的维数公式）设 $V_{1}, V_{2}$ 都是域 $F$ 上线性空间 $V$ 的有限维子空间，则 $V_{1} \\cap V_{2}, V_{1} + V_{2}$ 也是有限维的，并且\n$$\n\\dim V _ {1} + \\dim V _ {2} = \\dim \\left(V _ {1} + V _ {2}\\right) + \\dim \\left(V _ {1} \\cap V _ {2}\\right) 。 \\tag {12}\n$$"
+    },
+    {
+        "query": "两个子空间的和什么时候称为直和？",
+        "baseline_chunks": [
+            "619"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "992"
+        ],
+        "answer_text": "定义1 设 $V_{1}, V_{2}$ 都是域 $F$ 上线性空间 $V$ 的子空间，如果 $V_{1} + V_{2}$ 中每个向量 $\\alpha$ 都能唯一地表示成\n$$\n\\alpha = \\alpha_ {1} + \\alpha_ {2}, \\quad \\alpha_ {1} \\in V _ {1}, \\quad \\alpha_ {2} \\in V _ {2},\n$$\n那么和 $V_{1} + V_{2}$ 称为直和，记作 $V_{1} \\oplus V_{2}$ 。\n从图8-2可以看到， $V_{1}\\cap V_{2} = 0,V_{1} + V_{2}$ 是直和。这两者间有必然联系吗？"
+    },
+    {
+        "query": "两个子空间的和是直和有哪些等价条件？",
+        "baseline_chunks": [
+            "619"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "993"
+        ],
+        "answer_text": "定理5设 $V_{1},V_{2}$ 都是域 $F$ 上线性空间 $V$ 的子空间，则下列命题相互等价：\n（1）和 $V_{1} + V_{2}$ 是直和；\n（2）和 $V_{1} + V_{2}$ 中零向量的表法唯一；\n(3) $V_{1} \\cap V_{2} = 0$ 。"
+    },
+    {
+        "query": "多个子空间的和什么时候称为直和？",
+        "baseline_chunks": [
+            "626",
+            "627"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1007"
+        ],
+        "answer_text": "定义2设 $V_{1},V_{2},\\dots ,V_{s}$ 都是域 $F$ 上线性空间 $V$ 的子空间。如果和 $V_{1} + V_{2} + \\dots +$ $V_{s}$ 中每个向量 $\\alpha$ 都能唯一地表示成\n$$\n\\alpha = \\alpha_ {1} + \\alpha_ {2} + \\dots + \\alpha_ {s}, \\quad \\alpha_ {i} \\in V _ {i}, \\quad i = 1, 2, \\dots , s,\n$$\n那么和 $V_{1} + V_{2} + \\dots +V_{s}$ 称为直和，记作 $V_{1}\\oplus V_{2}\\oplus \\dots \\oplus V_{s}$ ，或 $\\bigoplus_{i = 1}^{s}V_{i}$ 。"
+    },
+    {
+        "query": "多个子空间的和是直和有哪些等价条件？",
+        "baseline_chunks": [
+            "627"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1008"
+        ],
+        "answer_text": "定理8设 $V_{1},V_{2},\\dots ,V_{s}$ 都是域 $F$ 上线性空间 $V$ 的子空间，则下列命题等价：\n（1）和 $V_{1} + V_{2} + \\dots +V_{s}$ 是直和；\n（2）和 $\\sum_{i = 1}^{s}V_{i}$ 中零向量的表法唯一；\n(3) $V_{i} \\cap (\\sum_{j \\neq i} V_{j}) = 0, i = 1,2,\\dots,s$ 。"
+    },
+    {
+        "query": "线性变换的特征值和特征向量是怎么定义的？",
+        "baseline_chunks": [
+            "951"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1465"
+        ],
+        "answer_text": "定义1设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 上的一个线性变换，如果 $V$ 中存在一个非零向量 $\\xi ,F$ 中存在一个元素 $\\lambda_0$ ，使得\n$$\n\\mathcal {A} \\xi = \\lambda_ {0} \\xi , \\tag {2}\n$$\n那么称 $\\lambda_0$ 是线性变换 $\\mathcal{A}$ 的一个特征值，称 $\\xi$ 是 $\\mathcal{A}$ 的属于特征值 $\\lambda_0$ 的一个特征向量。\n对于几何空间 $V$ ，如果 $\\xi$ 是线性变换 $\\mathcal{A}$ 的属于特征值 $\\lambda_0$ 的一个特征向量，那么 $\\mathcal{A}$ 对 $\\xi$ 的作用是把 $\\xi$ 拉伸（或压缩） $\\lambda_0$ 倍。"
+    },
+    {
+        "query": "线性变换可对角化与特征向量个数之间有什么充要条件？",
+        "baseline_chunks": [
+            "954"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1469"
+        ],
+        "answer_text": "定理1域 $F$ 上 $_n$ 维线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 可对角化当且仅当 $\\mathcal{A}$ 有 $_n$ 个线性无关的特征向量 $\\xi_1,\\xi_2,\\dots ,\\xi_n$ ，此时 $\\mathcal{A}$ 在基 $\\xi_{1},\\xi_{2},\\dots ,\\xi_{n}$ 下的矩阵为（空白处的元素为0）\n$$\n\\left( \\begin{array}{c c c c} \\lambda_ {1} & & & \\\\ & \\lambda_ {2} & & \\\\ & & \\ddots & \\\\ & & & \\lambda_ {n} \\end{array} \\right), \\tag {4}\n$$\n其中 $\\lambda_{i}$ 是 $\\xi_{i}$ 所属的特征值（即 $\\mathcal{A}\\xi_{i} = \\lambda_{i}\\xi_{i})$ ， $i = 1,2,\\dots ,n$ 。矩阵(4)称为 $\\mathcal{A}$ 的标准形。除了主对角线上元素的排列次序外， $\\mathcal{A}$ 的标准形是由 $\\mathcal{A}$ 唯一决定的。\n从定理1立即得到："
+    },
+    {
+        "query": "线性变换可对角化与不同特征值的特征子空间维数之和有什么关系？",
+        "baseline_chunks": [
+            "956"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1472"
+        ],
+        "answer_text": "推论2域 $F$ 上 $_n$ 维线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 可对角化当且仅当 $\\mathcal{A}$ 的属于不同特征值的特征子空间的维数之和等于 $n$ □\n根据8.2节例15可得，域 $F$ 上 $n$ 级矩阵 $\\mathbf{A}$ 可对角化当且仅当 $F^n$ 等于 $\\mathbf{A}$ 的属于不同特征值的特征子空间的直和，因此有："
+    },
+    {
+        "query": "什么是线性变换的不变子空间？",
+        "baseline_chunks": [
+            "1003"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1537"
+        ],
+        "answer_text": "定义1 设 $V$ 是域 $F$ 上的线性空间， $\\mathcal{A}$ 是 $V$ 上的一个线性变换， $V$ 的子空间 $W$ 如果具有下述性质：“对于任意 $\\alpha \\in W$ ，都有 $\\mathcal{A}\\alpha \\in W$ ”，那么称 $W$ 是 $\\mathcal{A}$ 的不变子空间，简称为 $\\mathcal{A}$ -子空间。\n显然， $V$ 和零子空间0是 $V$ 上任意一个线性变换 $\\mathcal{A}$ 的不变子空间，称它们是 $\\mathcal{A}$ 的平凡的不变子空间， $\\mathcal{A}$ 的其余的不变子空间称为 $\\mathcal{A}$ 的非平凡的不变子空间。"
+    },
+    {
+        "query": "复数域上两个矩阵的特征矩阵相抵有哪些等价判定？",
+        "baseline_chunks": [
+            "1268"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1907"
+        ],
+        "answer_text": "定理7 复数域上两个 $n$ 级矩阵的特征矩阵相抵的充分必要条件是它们有相同的不变因子，或者它们有相同的初等因子。\n今后我们把数域 $K$ 上 $n$ 级矩阵 $\\mathbf{A}$ 的特征矩阵 $\\lambda I - A$ 的不变因子就叫作 $\\mathbf{A}$ 的不变因子；把复矩阵 $\\mathbf{A}$ 的特征矩阵 $\\lambda I - A$ 的初等因子就叫作 $\\mathbf{A}$ 的初等因子。\n现在我们利用复矩阵 $\\mathbf{A}$ 的特征矩阵 $\\lambda I - A$ 的不变因子和初等因子来研究 $\\mathbf{A}$ 能够相似于什么样的最简单形式的矩阵。"
+    },
+    {
+        "query": "Jordan标准形的存在唯一性定理怎么表述？",
+        "baseline_chunks": [
+            "1272"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1913"
+        ],
+        "answer_text": "定理10 任意一个 $n$ 级复矩阵 $\\mathbf{A}$ 都与一个Jordan形矩阵相似，这个Jordan形矩阵除去其中Jordan块的排列次序外被 $\\mathbf{A}$ 唯一决定，称它为 $\\mathbf{A}$ 的Jordan标准形。"
+    },
+    {
+        "query": "复矩阵的最小多项式与最后一个不变因子有什么关系？",
+        "baseline_chunks": [
+            "1275"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1916"
+        ],
+        "answer_text": "推论7 $n$ 级复矩阵 $\\mathbf{A}$ 的最小多项式 $m(\\lambda)$ 等于 $\\mathbf{A}$ 的最后一个不变因子 $d_{n}(\\lambda)$ 。\n由于数域 $K$ 上的 $n$ 级矩阵 $\\mathbf{A}$ 可以看成是复矩阵，并且 $\\mathbf{A}$ 的最小多项式以及 $\\mathbf{A}$ 的不变因子都不随数域的扩大而改变，因此从推论7立即得到："
+    },
+    {
+        "query": "向量的零化多项式和最小多项式是怎么定义的？",
+        "baseline_chunks": [
+            "1361"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2040"
+        ],
+        "answer_text": "定义1 设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换。对于 $\\alpha \\in W$ 且 $\\alpha \\neq 0$ ，如果存在 $g(\\lambda) \\in F[\\lambda]$ ，使得 $g(C)\\alpha = 0$ ，那么称 $g(\\lambda)$ 是 $\\pmb{\\alpha}$ 的一个零化多项式； $\\alpha$ 的所有非零的零化多项式中，次数最低的首项系数为1的多项式称为 $\\pmb{\\alpha}$ 的最小多项式，记作 $m_{\\alpha}(\\lambda)$ 。\n由于 $C$ 的最小多项式 $m(\\lambda)$ 是 $W$ 中任一非零向量的零化多项式，因此 $W$ 中任一非零向量都有最小多项式。"
+    },
+    {
+        "query": "什么是多项式的友矩阵？",
+        "baseline_chunks": [
+            "1365"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2044"
+        ],
+        "answer_text": "定义3 域 $F$ 上的矩阵(8)称为多项式 $\\lambda^t + a_{t-1} \\lambda^{t-1} + \\dots + a_1 \\lambda + a_0$ 的友矩阵。\n从上面一段的论述和命题2立即得到："
+    },
+    {
+        "query": "正定的对称双线性函数是怎么定义的？",
+        "baseline_chunks": [
+            "1704"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2440"
+        ],
+        "answer_text": "定义1设 $f$ 是实线性空间 $V$ 上的对称双线性函数，如果对任意 $\\alpha \\in V$ ，有 $f(\\alpha ,\\alpha)\\geqslant 0$ ，等号成立当且仅当 $\\alpha = 0$ ，那么称 $f$ 是正定的。"
+    },
+    {
+        "query": "实线性空间上的内积是怎么定义的？",
+        "baseline_chunks": [
+            "1705"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2445"
+        ],
+        "answer_text": "定义2设 $V$ 是实数域上的一个线性空间， $V$ 上的一个正定的对称双线性函数 $f$ 称为 $V$ 上的一个内积。\n习惯上把内积 $f$ 在有序向量对 $(\\alpha, \\beta)$ 上的函数值 $f(\\alpha, \\beta)$ 简记成 $(\\alpha, \\beta)$ ，从而把内积 $f$ 记成（，），或者记成 $(\\alpha, \\beta)$ 。一般来说， $V$ 上有许多内积，为了区别，可以添写下标，例如写成（，） $_1$ ，（，） $_2$ 等。"
+    },
+    {
+        "query": "实内积空间中向量的长度是怎么定义的？",
+        "baseline_chunks": [
+            "1708"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2451"
+        ],
+        "answer_text": "定义4 非负实数 $\\sqrt{(\\alpha, \\alpha)}$ 称为向量 $\\alpha$ 的长度，记作 $|\\alpha|$ （或者 $\\|\\alpha\\|$ ）。\n根据内积的正定性，零向量的长度为0，非零向量的长度为正数。由定义4和定义2立即得到， $|k\\alpha | = \\sqrt{(k\\alpha,k\\alpha)} = \\sqrt{k^2(\\alpha,\\alpha)} = |k|\\sqrt{(\\alpha,\\alpha)} = |k||\\alpha |$ ，因此\n$$\n| k \\alpha | = | k | | \\alpha |, \\quad \\forall \\alpha \\in V, \\quad k \\in \\mathbf {R} 。 \\tag {5}\n$$\n长度为1的向量称为单位向量。如果 $\\alpha \\neq 0$ ，那么根据(5)式得， $\\frac{1}{|\\alpha|}\\alpha$ 是一个单位向量。把 $\\alpha$ 变成 $\\frac{1}{|\\alpha|}\\alpha$ 称为把 $\\alpha$ 单位化。\n为了在实内积空间中引进两个非零向量的夹角的概念，可以从解析几何中用内积求夹角的余弦的公式受到启发，但是首先要证明下述结论。"
+    },
+    {
+        "query": "实内积空间中的Cauchy-Schwarz不等式如何表述？",
+        "baseline_chunks": [
+            "1708",
+            "1709"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2452"
+        ],
+        "answer_text": "定理1 (Cauchy-6yHkoBckn-Schwarz不等式) 在实内积空间 $V$ 中，对于任意向量 $\\alpha, \\beta$ ，有\n$$\n\\mid (\\alpha , \\beta) \\mid \\leqslant \\mid \\alpha \\mid \\mid \\beta \\mid , \\tag {6}\n$$\n等号成立当且仅当 $\\alpha, \\beta$ 线性相关。"
+    },
+    {
+        "query": "实内积空间中两个非零向量的夹角是怎么定义的？",
+        "baseline_chunks": [
+            "1711"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2456"
+        ],
+        "answer_text": "定义5 实内积空间 $V$ 中，两个非零向量 $\\alpha$ 与 $\\beta$ 的夹角 $\\langle \\alpha, \\beta \\rangle$ 规定为\n$$\n\\langle \\alpha , \\beta \\rangle := \\operatorname {a r c} \\cos \\frac {(\\alpha , \\beta)}{| \\alpha | | \\beta |} 。 \\tag {10}\n$$\n由定义5立即得到\n$$\n0 \\leqslant \\langle \\alpha , \\beta \\rangle \\leqslant \\pi , \\tag {11}\n$$\n$$\n(\\alpha , \\beta) = 0 \\quad \\Longleftrightarrow \\quad \\langle \\alpha , \\beta \\rangle = \\frac {\\pi}{2} 。 \\tag {12}\n$$\n于是引出下述概念："
+    },
+    {
+        "query": "实内积空间中两个向量正交是什么意思？",
+        "baseline_chunks": [
+            "1711"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2457"
+        ],
+        "answer_text": "定义6 在实内积空间 $V$ 中，如果 $(\\alpha, \\beta) = 0$ ，那么称 $\\alpha$ 与 $\\beta$ 正交，记作 $\\alpha \\perp \\beta$ 。\n由定义6以及内积的正定性得出，只有零向量才与自己正交，从而若 $\\alpha$ 与 $V$ 中一切向量都正交，则 $\\alpha$ 一定是零向量，即内积是非退化的对称双线性函数（这从内积在一个基下的度量矩阵是正定矩阵也可看出来）。"
+    },
+    {
+        "query": "实内积空间中的三角形不等式是什么？",
+        "baseline_chunks": [
+            "1711",
+            "1712"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2458"
+        ],
+        "answer_text": "推论3 在实内积空间 $V$ 中，三角形不等式成立，即对于任意 $\\alpha, \\beta \\in V$ ，有\n$$\n\\mid \\alpha + \\beta \\mid \\leqslant \\mid \\alpha \\mid + \\mid \\beta \\mid 。 \\tag {13}\n$$"
+    },
+    {
+        "query": "距离和度量空间是怎么定义的？",
+        "baseline_chunks": [
+            "1713",
+            "1714"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2464"
+        ],
+        "answer_text": "定义7 设 $E$ 是一个非空集合, $d$ 是 $E \\times E$ 到 $\\mathbf{R}$ 的一个映射, 如果对任意 $x, y, z \\in E$ , 有\n（1） $d(x,y) = d(y,x)$ （对称性）；\n(2) $d(x, y) \\geqslant 0$ , 等号成立当且仅当 $x = y$ (正定性);\n(3) $d(x, z) \\leqslant d(x, y) + d(y, z)$ （三角形不等式），\n那么称 $d$ 是一个距离。如果集合 $E$ 定义了一个距离 $d$ ，那么称 $E$ 是一个度量空间。把 $d(x, y)$ 称为 $x$ 与 $y$ 之间的距离。"
+    },
+    {
+        "query": "实内积空间中由长度定义的距离为什么能成为度量？",
+        "baseline_chunks": [
+            "1714"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2465"
+        ],
+        "answer_text": "命题3 在实内积空间 $V$ 中，对于任意 $\\alpha, \\beta \\in V$ ，令\n$$\nd (\\alpha , \\beta) := | \\alpha - \\beta |, \\tag {17}\n$$\n则 $d$ 是一个距离，从而实内积空间 $V$ 对于这个距离 $d$ 成为一个度量空间。"
+    },
+    {
+        "query": "欧几里得空间中标准正交基有哪些等价刻画？",
+        "baseline_chunks": [
+            "1718"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2473"
+        ],
+        "answer_text": "命题5 在 $n$ 维欧几里得空间 $V$ 中，\n基 $\\eta_1, \\eta_2, \\dots, \\eta_n$ 是 $V$ 的一个标准正交基\n$\\Longleftrightarrow (\\eta_i,\\eta_j) = \\delta_{ij},$ $i,j = 1,2,\\dots ,n$\n$\\Longleftrightarrow$ 基 $\\eta_1, \\eta_2, \\dots, \\eta_n$ 的度量矩阵是 $I$\n$\\Longleftrightarrow$ 内积在基 $\\eta_1, \\eta_2, \\dots, \\eta_n$ 下的表达式为 $(\\alpha, \\beta) = x' y = x_1 y_1 + x_2 y_2 + \\dots + x_n y_n$ ，其中 $x = (x_1, x_2, \\dots, x_n)'$ ， $y = (y_1, y_2, \\dots, y_n)'$ 是 $\\alpha, \\beta$ 在基 $\\eta_1, \\eta_2, \\dots, \\eta_n$ 下的坐标。\n从命题5看到，采用标准正交基可以使内积的计算比较简捷。"
+    },
+    {
+        "query": "正交空间和正则正交空间是怎么定义的？",
+        "baseline_chunks": [
+            "2059",
+            "2067"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3049"
+        ],
+        "answer_text": "定义1 域 $F$ 上的线性空间 $V$ 如果指定了一个对称双线性函数 $f$ ，那么称 $f$ 是 $V$ 上的一个内积（或度量），称 $V$ 是一个正交空间。用 $(V, f)$ 表示指定的内积为 $f$ 的正交空间，如果 $f$ 是非退化的，那么 $(V, f)$ 称为正则的，否则称为非正则的。"
+    },
+    {
+        "query": "正交空间中两个向量正交是什么意思？",
+        "baseline_chunks": [
+            "2069"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3051"
+        ],
+        "answer_text": "定义2 在正交空间 $(V, f)$ 中，如果 $f(\\alpha, \\beta) = 0$ ，那么称 $\\alpha$ 与 $\\beta$ 正交，记作 $\\alpha \\perp \\beta$ 。\n由于 $f$ 是对称双线性函数，因此 $f(\\pmb {\\alpha},\\pmb {\\beta}) = 0$ 当且仅当 $f(\\pmb {\\beta},\\pmb {\\alpha}) = 0$ ，从而 $\\pmb {\\alpha}\\bot \\pmb{\\beta}$ 当且仅当 $\\pmb {\\beta}\\bot \\pmb{\\alpha}$ ，即两个向量正交是相互的。"
+    },
+    {
+        "query": "正交空间中的迷向向量、非迷向向量和迷向空间是怎么定义的？",
+        "baseline_chunks": [
+            "2069"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3052"
+        ],
+        "answer_text": "定义3 在正交空间 $(V, f)$ 中，一个非零向量 $\\alpha$ 称为迷向的(isotropic)，如果 $f(\\alpha, \\alpha) = 0$ ；否则 $\\alpha$ 称为非迷向的(anisotropic)。正交空间 $(V, f)$ 称为迷向的，如果 $V$ 包含了一个(非零的)迷向向量；否则称为非迷向的。如果 $V$ 中所有非零向量都是迷向的，那么称 $(V, f)$ 是全迷向的。"
+    },
+    {
+        "query": "正交空间中非空子集的正交补是怎么定义的？",
+        "baseline_chunks": [
+            "2071"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3056"
+        ],
+        "answer_text": "定义4设 $S$ 是正交空间 $(V,f)$ 的一个非空子集，集合 $\\{\\pmb {\\alpha}\\in V\\mid f(\\pmb {\\alpha},\\pmb {\\beta}) = 0,\\forall \\beta \\in S\\}$ 称为 $S$ 的正交补，记作 $S^{\\perp}$ 。\n容易看出 $S^{\\perp}$ 是 $V$ 的一个线性子空间。"
+    },
+    {
+        "query": "有限维正则正交空间中子空间与正交补的维数关系是什么？",
+        "baseline_chunks": [
+            "2072"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3057"
+        ],
+        "answer_text": "定理1设 $(V,f)$ 是域 $F$ 上有限维正则的正交空间， $W$ 是 $V$ 的一个子空间，则\n(1) $\\dim W + \\dim W^{\\perp} = \\dim V$ (11)\n(2) $(W^{\\perp})^{\\perp} = W$ 。 (12)\n证明 由于 $f$ 是非退化的对称双线性函数，因此根据10.1节的例8立即得到结论。"
+    },
+    {
+        "query": "正交空间中的正交基是怎么定义的？",
+        "baseline_chunks": [
+            "2072"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3058"
+        ],
+        "answer_text": "定义5 域 $F$ 上有限维正交空间 $(V, f)$ 的一个基 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{n}$ 称为正交基，如果 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{n}$ 两两正交。\n注意正交基的定义中，首先要求是基，然后要求基向量两两正交。这是因为在正交空间中两两正交的向量可能是线性相关的。例如，在 $(\\mathbf{R}^4,f)$ 中，设 $\\alpha = (1,1,0,0)^{\\prime}$ ，则 $\\alpha$ 与 $2\\alpha$ 是正交的，然后它们是线性相关的。"
+    },
+    {
+        "query": "正交空间中的标准正交基是怎么定义的？",
+        "baseline_chunks": [
+            "2073"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3060"
+        ],
+        "answer_text": "定义6域 $F$ 上 $_n$ 维正交空间 $(V,f)$ 的一个正交基 $\\eta_1,\\eta_2,\\dots ,\\eta_n$ 称为标准正交基（或正交规范基），如果\n$$\nf (\\eta_ {i}, \\eta_ {i}) = 0 \\text {或} \\pm 1, \\qquad i = 1, 2, \\dots , n 。 \\tag {13}\n$$\n当域 $F$ 取成实数域 $\\mathbf{R}$ 或复数域 $\\mathbf{C}$ 时， $n$ 维正交空间 $(V, f)$ 存在标准正交基。对于复数域 $\\mathbf{C}$ 上的 $n$ 维正交空间 $(V, f)$ ，可以使标准正交基中的每个向量 $\\eta_{i}$ 满足\n$$\nf (\\eta_ {i}, \\eta_ {i}) = 0 \\text {或} 1 。 \\tag {14}\n$$"
+    },
+    {
+        "query": "正则正交空间上的正交变换是怎么定义的？",
+        "baseline_chunks": [
+            "2081",
+            "2082"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3072"
+        ],
+        "answer_text": "定义9 设 $(V, f)$ 是域 $F$ 上 $n$ 维正则的正交空间， $V$ 上的一个线性变换 $\\mathcal{T}$ 如果保持向量的内积不变，即\n$$\nf (\\alpha , \\beta) = f \\left(\\mathcal {T} _ {\\alpha} ^ {\\prime}, \\mathcal {T} _ {\\beta} ^ {\\prime}\\right), \\quad \\forall \\alpha , \\beta \\in V, \\tag {20}\n$$\n那么称 $\\mathcal{T}$ 是 $V$ 上的一个正交变换。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例10 设数域 $K$ 上的 $n$ 级矩阵 $\\mathbf{A}$ 为 $$ \\mathbf {A} = \\left( \\begin{array}{c c c c c c c} k & c & 0 & 0 & \\dots & 0 & 0...",
+        "baseline_chunks": [
+            "26"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "43"
+        ],
+        "answer_text": "例10 设数域 $K$ 上的 $n$ 级矩阵 $\\mathbf{A}$ 为\n$$\n\\mathbf {A} = \\left( \\begin{array}{c c c c c c c} k & c & 0 & 0 & \\dots & 0 & 0 \\\\ 0 & k & c & 0 & \\dots & 0 & 0 \\\\ \\vdots & \\vdots & \\vdots & \\vdots & & \\vdots & \\vdots \\\\ 0 & 0 & 0 & 0 & \\dots & k & c \\\\ 0 & 0 & 0 & 0 & \\dots & 0 & k \\end{array} \\right),\n$$\n其中 $k, c \\in K^{*}$ , 说明 $\\mathbf{A}$ 可逆, 并且求 $\\mathbf{A}^{-1}$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例11 设 $A \\in M_n(K)$ ，并且设 $A$ 的特征多项式为 $$ \\left| \\lambda I - A \\right| = \\left(\\lambda - \\lambda_ {1}\\right) ^ {l _ {1}}...",
+        "baseline_chunks": [
+            "29"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "46"
+        ],
+        "answer_text": "例11 设 $A \\in M_n(K)$ ，并且设 $A$ 的特征多项式为\n$$\n\\left| \\lambda I - A \\right| = \\left(\\lambda - \\lambda_ {1}\\right) ^ {l _ {1}} \\left(\\lambda - \\lambda_ {2}\\right) ^ {l _ {2}} \\dots \\left(\\lambda - \\lambda_ {s}\\right) ^ {l _ {s}},\n$$\n其中 $\\lambda_1, \\lambda_2, \\dots, \\lambda_s$ 是两两不等的复数， $l_1 + l_2 + \\dots + l_s = n$ 。证明：对于 $k \\in K^*$ ，矩阵 $k\\mathbf{A}$ 的特征多项式为\n$$\n\\left| \\lambda I - k A \\right| = \\left(\\lambda - k \\lambda_ {1}\\right) ^ {l _ {1}} \\left(\\lambda - k \\lambda_ {2}\\right) ^ {l _ {2}} \\dots \\left(\\lambda - k \\lambda_ {s}\\right) ^ {l _ {s}},\n$$\n由此得出，如果 $\\lambda_{i}$ 是 $\\mathbf{A}$ 的 $l_{i}$ 重特征值，那么 $k\\lambda_{i}$ 是 $k\\mathbf{A}$ 的 $l_{i}$ 重特征值。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理1表明，数域 $K$ 上的一元多项式环 $K[x]$ 是具有除法算式的环",
+        "baseline_chunks": [
+            "43"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "71"
+        ],
+        "answer_text": "定理1表明，数域 $K$ 上的一元多项式环 $K[x]$ 是具有除法算式的环。除法算式是 $K[x]$ 中有关加法和乘法的第一个重要等式，它非常有用。\n利用整除的定义和带余除法立即得到："
+    },
+    {
+        "query": "请陈述教材中的这个引理：引理 设 $f(x), g(x) \\in K[x]$ ，如果在 $K[x]$ 中有下述等式成立： $$ f (x) = h (x) g (x) + r (x), \\tag {1} $$ 那么 $c(x)\\mid f(x)$ 且 $c(x)\\...",
+        "baseline_chunks": [
+            "70"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "120"
+        ],
+        "answer_text": "引理 设 $f(x), g(x) \\in K[x]$ ，如果在 $K[x]$ 中有下述等式成立：\n$$\nf (x) = h (x) g (x) + r (x), \\tag {1}\n$$\n那么 $c(x)\\mid f(x)$ 且 $c(x)\\mid g(x)\\Leftrightarrow c(x)\\mid g(x)$ 且 $c(x)\\mid r(x)$\n从而， $d(x)$ 是 $f(x)$ 与 $g(x)$ 的最大公因式当且仅当 $d(x)$ 是 $g(x)$ 与 $r(x)$ 的最大公因式。"
+    },
+    {
+        "query": "请陈述教材中的这个引理：引理的重要性在于：它与带余除法结合起来，把求被除式与除式的最大公因式转化为求除式与余式的最大公因式，从而指出了探索 $f(x)$ 与 $g(x)$ 的最大公因式是否存在及其求法的途径",
+        "baseline_chunks": [
+            "71"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "122"
+        ],
+        "answer_text": "引理的重要性在于：它与带余除法结合起来，把求被除式与除式的最大公因式转化为求除式与余式的最大公因式，从而指出了探索 $f(x)$ 与 $g(x)$ 的最大公因式是否存在及其求法的途径。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题1设 $f(x),g(x)\\in K[x],a,b\\in K^{*}$ ，则 $d(x)$ 是 $f(x)$ 与 $g(x)$ 的一个最大公因式当且仅当 $d(x)$ 是 $af(x)$ 与 $bg(x)$ 的一个最大公因式",
+        "baseline_chunks": [
+            "74"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "127"
+        ],
+        "answer_text": "命题1设 $f(x),g(x)\\in K[x],a,b\\in K^{*}$ ，则 $d(x)$ 是 $f(x)$ 与 $g(x)$ 的一个最大公因式当且仅当 $d(x)$ 是 $af(x)$ 与 $bg(x)$ 的一个最大公因式。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例4 证明：在 $K[x]$ 中，如果 $(f, g) = 1$ ，那么 (1) $(f, f + g) = 1, (g, f + g) = 1$ ",
+        "baseline_chunks": [
+            "96"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "172"
+        ],
+        "answer_text": "例4 证明：在 $K[x]$ 中，如果 $(f, g) = 1$ ，那么\n(1) $(f, f + g) = 1, (g, f + g) = 1$ ;\n(2) $(fg, f + g) = 1$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理2（Bezout定理）在 $K[x]$ 中， $x - a$ 是 $f(x)$ 的一次因式当且仅当 $a$ 是 $f(x)$ 在 $K$ 中的一个根",
+        "baseline_chunks": [
+            "146"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "262"
+        ],
+        "answer_text": "定理2（Bezout定理）在 $K[x]$ 中， $x - a$ 是 $f(x)$ 的一次因式当且仅当 $a$ 是 $f(x)$ 在 $K$ 中的一个根。\n于是， $K[x]$ 中的多项式 $f(x)$ 有一次因式的充分必要条件是它在 $K$ 中有根。如果 $x - a$ 是 $f(x)$ 的 $k$ 重因式 $(k \\geqslant 0)$ ，那么称 $a$ 是 $f(x)$ 的 $k$ 重根。当 $k \\geqslant 2$ 时， $a$ 称为重根；当 $k = 1$ 时， $a$ 称为单根；当 $k = 0$ 时， $a$ 不是根。\n对于 $K[x]$ 中的 $n$ 次 $(n > 0)$ 多项式 $f(x)$ ，设\n$$\nf (x) = a \\left(x - c _ {1}\\right) ^ {r _ {1}} \\left(x - c _ {2}\\right) ^ {r _ {2}} \\dots \\left(x - c _ {m}\\right) ^ {r _ {m}} p _ {m + 1} ^ {r _ {m + 1}} (x) \\dots p _ {s} ^ {r _ {s}} (x),\n$$\n其中， $c_{1}, c_{2}, \\dots, c_{m}$ 是 $K$ 中两两不等的数； $p_{m+1}(x), \\dots, p_{s}(x)$ 是次数大于 1 的首一不可约多项式，它们两两不等； $r_{i} \\geqslant 0, i = 1, 2, \\dots, s$ 。由于 $r_{1} + r_{2} + \\dots + r_{m} \\leqslant n$ ，因此有："
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理8 $\\mathbf{C}[\\lambda ]$ 上两个满秩 $n$ 级矩阵相抵的充分必要条件是它们有相同的初等因子",
+        "baseline_chunks": [
+            "157"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "279"
+        ],
+        "answer_text": "定理8 $\\mathbf{C}[\\lambda ]$ 上两个满秩 $n$ 级矩阵相抵的充分必要条件是它们有相同的初等因子。\n对于数域 $K$ 上的 $n$ 级矩阵 $\\mathbf{A}$ ，它的特征矩阵 $\\lambda I - A$ 是满秩的 $n$ 级 $\\lambda-$ 矩阵（因为 $|\\lambda I - A| \\neq 0$ ）。由于 $\\lambda I - A$ 的 $n$ 个不变因子的乘积等于 $|\\lambda I - A|$ ，因此如果 $|\\lambda I - A|$ 在 $K[\\lambda]$ 中的标准分解式是一次因式方幂的乘积，那么 $\\lambda I - A$ 的每个不变因子在 $K[\\lambda]$ 中的标准分解式也都是一次因式方幂的乘积。这时所有这些一次因式的方幂（相同的必须按出现的次数计算）都是 $\\lambda I - A$ 的初等因子。按照上面一段的讨论， $\\lambda I - A$ 的不变因子与初等因子互相唯一确定。因此与定理8一样，有下述结论："
+    },
+    {
+        "query": "请陈述教材中的这个定理：于是对于 $(c_{i}, c_{i+1})$ 内任意两点 $u_{1}, u_{2}$ ，有 $V_{u_{1}}(g) = V_{u_{2}}(g)$ ，即当 $u$ 跑遍 $(c_{i}, c_{i+1})$ 内每一点时， $V_{u...",
+        "baseline_chunks": [
+            "206"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "362"
+        ],
+        "answer_text": "于是对于 $(c_{i}, c_{i+1})$ 内任意两点 $u_{1}, u_{2}$ ，有 $V_{u_{1}}(g) = V_{u_{2}}(g)$ ，即当 $u$ 跑遍 $(c_{i}, c_{i+1})$ 内每一点时， $V_{u}(g)$ 的值保持不变， $i = 0, 1, \\dots, m$ 。\n也容易证明：当 $u$ 跑遍 $[a, c_{1})$ 的每一点时， $V_{u}(g)$ 的值保持不变。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例15 设 $f(x) = (x - a_{1})^{2}(x - a_{2})^{2}\\dots (x - a_{n})^{2} + 1$ ，其中 $a_1, a_2, \\dots, a_n$ 是两两不等的整数",
+        "baseline_chunks": [
+            "260"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "457"
+        ],
+        "answer_text": "例15 设 $f(x) = (x - a_{1})^{2}(x - a_{2})^{2}\\dots (x - a_{n})^{2} + 1$ ，其中 $a_1, a_2, \\dots, a_n$ 是两两不等的整数。证明 $f(x)$ 在 $\\mathbf{Q}$ 上不可约。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理6（唯一因式分解定理） $K[x_1, x_2, \\dots, x_n]$ 中每一个次数大于0的多项式 $f(x_1, x_2, \\dots, x_n)$ 都能唯一地分解成数域 $K$ 上有限多个不可约多项式的乘积，所谓唯一性如上所述",
+        "baseline_chunks": [
+            "299"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "519"
+        ],
+        "answer_text": "定理6（唯一因式分解定理） $K[x_1, x_2, \\dots, x_n]$ 中每一个次数大于0的多项式 $f(x_1, x_2, \\dots, x_n)$ 都能唯一地分解成数域 $K$ 上有限多个不可约多项式的乘积，所谓唯一性如上所述。\n由于 $K[x_1, x_2, \\dots, x_n]$ 中两个多项式是否有最大公因式尚未证明，因此还没有互素的 $n$ 元多项式的概念及其性质，从而不能用 $K[x]$ 中唯一因式分解定理中唯一性的证明方法，需要另辟途径。\n详见《近世代数》（丘维声著，北京大学出版社）第三章 §3.2 的定理6的唯一性的证明。\n从该书的定理6可得出推论4。\n从该书的推论4立即得出本书这一节的定理6。\n在 $n$ 元多项式 $f(x_{1},x_{2},\\dots ,x_{n})$ 的分解式中，可以把每一个不可约因式的首项系数提出来，使它们成为首项系数为1的多项式，再把相同的不可约因式的乘积写成乘幂的形式，于是 $f(x_{1},x_{2}\\dots ,x_{n})$ 的分解式成为\n$$\nf \\left(x _ {1}, \\dots , x _ {n}\\right) = a p _ {1} ^ {r _ {1}} \\left(x _ {1}, \\dots , x _ {n}\\right) \\dots p _ {m} ^ {r _ {m}} \\left(x _ {1}, \\dots , x _ {n}\\right) 。 \\tag {12}\n$$\n其中 $a$ 是 $f(x_{1},\\dots ,x_{n})$ 的首项系数；\n$p_1(x_1,\\dots ,x_n),\\dots ,p_m(x_1,\\dots ,x_n)$ 是两两不等的首项系数为1的不可约多项式；\n$r_1,\\dots ,r_m$ 是正整数。\n这种分解式(12)称为 $f(x_{1},x_{2}\\dots ,x_{n})$ 的标准分解式。\n现在设 $f(x_{1},\\dots ,x_{n}),g(x_{1},\\dots ,x_{n})$ 的标准分解式分别为"
+    },
+    {
+        "query": "请陈述教材中的这个定理：由于 $v(x_{1},\\dots ,x_{n})$ 是 $f$ 与 $g$ 的公共的不可约因式，因此根据 $K[x_1,x_2,\\dots ,x_n]$ 中唯一因式分解定理的唯一性得， $v(x_{1},\\dots ,x_{n})$ 必然...",
+        "baseline_chunks": [
+            "303"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "521"
+        ],
+        "answer_text": "由于 $v(x_{1},\\dots ,x_{n})$ 是 $f$ 与 $g$ 的公共的不可约因式，因此根据 $K[x_1,x_2,\\dots ,x_n]$ 中唯一因式分解定理的唯一性得， $v(x_{1},\\dots ,x_{n})$ 必然等于某个 $p_j(x_1,\\dots ,x_n)$ ，其中 $j\\in \\{1,2,\\dots ,l\\}$ ；\n并且 $v(x_{1},\\dots ,x_{n})$ 在 $c(x_1,\\dots ,x_n)$ 的标准分解式中的幂指数不超过 $u_{j}$ ，于是 $c(x_1,\\dots ,x_n)\\mid d(x_1,\\dots ,x_n)$ 。\n这证明了 $d(x_{1},\\dots ,x_{n})$ 是 $f(x_{1},\\dots ,x_{n})$ 与 $g(x_{1},\\dots ,x_{n})$ 的一个最大公因式，其首项系数为1，把它记作 $(f(x_{1},\\dots ,x_{n}),g(x_{1},\\dots ,x_{n}))$ 。\n这也肯定地回答了前面提出的 $K[x_1,\\dots ,x_n]$ 中任意两个多项式都存在最大公因式的问题。\n由于把 $n$ 元多项式分解成不可约因式的乘积没有统一的方法，因此求两个 $n$ 元多项式的最大公因式是不容易的。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例3设 $f(x_{1},x_{2},\\dots ,x_{n})$ 是数域 $K$ 上一个齐次多项式",
+        "baseline_chunks": [
+            "306"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "526"
+        ],
+        "answer_text": "例3设 $f(x_{1},x_{2},\\dots ,x_{n})$ 是数域 $K$ 上一个齐次多项式。证明：如果在 $K[x_1,x_2,\\dots ,$ （20 $x_{n}]$ 中有\n$$\nf \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right) = g \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right) h \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right),\n$$\n那么 $g(x_{1},x_{2},\\dots ,x_{n})$ 和 $h(x_{1},x_{2},\\dots ,x_{n})$ 都是齐次多项式。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：任取 $f(x,y_0)$ 与 $g(x,y_0)$ 的一个公共复根 $x_0$ ，都有 $(x_0,y_0)$ 是 $f(x,y)$ 与 $g(x,y)$ 在 $\\mathbf{C}^2$ 中的公共零点",
+        "baseline_chunks": [
+            "383"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "634"
+        ],
+        "answer_text": "任取 $f(x,y_0)$ 与 $g(x,y_0)$ 的一个公共复根 $x_0$ ，都有 $(x_0,y_0)$ 是 $f(x,y)$ 与 $g(x,y)$ 在 $\\mathbf{C}^2$ 中的公共零点。\n上述讨论给出了求数域 $K$ 上两个二元多项式 $f(x,y)$ 与 $g(x,y)$ 在 $\\mathbf{C}^2$ 中的公共零点的方法：第一步，计算 $R_{x}(f,g)$ ；\n第二步，求 $R_{x}(f,g)$ 的所有复根；\n第三步，对于 $R_{x}(f,g)$ 的每一个复根 $y_0$ ，求 $f(x,y_0)$ 与 $g(x,y_0)$ 的所有公共复根；\n第四步，写出 $f(x,y)$ 与 $g(x,y)$ 在 $\\mathbf{C}^2$ 中的所有公共零点。\n由于 $x$ 与 $y$ 的地位是对称的，因此也可以类似地定义 $R_{y}(f,g)$ ，先求 $R_{y}(f,g)$ 的所有复根，然后对于 $R_{y}(f,g)$ 的每一个复根 $x_0$ ，去求 $f(x_0,y)$ 与 $g(x_0,y)$ 的所有公共复根，最后就可以写出 $f(x,y)$ 与 $g(x,y)$ 在 $\\mathbf{C}^2$ 中的所有公共零点。\n上述方法也适用于解二元高次方程组：\n$$\n\\left\\{ \\begin{array}{l} f (x, y) = 0, \\\\ g (x, y) = 0. \\end{array} \\right. \\tag {11}\n$$\n解方程组(11)就是求 $f(x,y)$ 与 $g(x,y)$ 的公共零点。\n进一步可以用类似于上述方法求 $n$ 个 $n$ 元多项式在 $\\mathbf{C}^n$ 中的所有公共零点。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例7 设 $f(x), g_1(x), g_2(x) \\in K[x]$ ，证明： $$ \\operatorname {R e s} \\left(f, g _ {1} g _ {2}\\right) = \\operatorname {R e...",
+        "baseline_chunks": [
+            "408"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "658"
+        ],
+        "answer_text": "例7 设 $f(x), g_1(x), g_2(x) \\in K[x]$ ，证明：\n$$\n\\operatorname {R e s} \\left(f, g _ {1} g _ {2}\\right) = \\operatorname {R e s} \\left(f, g _ {1}\\right) \\operatorname {R e s} \\left(f, g _ {2}\\right) 。\n$$\n证明 设 $f(x)$ 的次数为 $n$ ，首项系数为 $a_0, n$ 个复根为 $c_1, c_2, \\dots, c_n; g_1(x), g_2(x)$ 的次数分别为 $m_1, m_2$ ，则\n$$\n\\begin{array}{l} \\operatorname {R e s} (f, g _ {1} g _ {2}) = a _ {0} ^ {m _ {1} + m _ {2}} \\prod_ {i = 1} ^ {n} g _ {1} g _ {2} (c _ {i}) = \\left[ a _ {0} ^ {m _ {1}} \\prod_ {i = 1} ^ {m} g _ {1} (c _ {i}) \\right] \\left[ a _ {0} ^ {m _ {2}} \\prod_ {i = 1} ^ {n} g _ {2} (c _ {i}) \\right] \\\\ = \\operatorname {R e s} (f, g _ {1}) \\operatorname {R e s} (f, g _ {2}). \\\\ \\end{array}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题5 设 $f(x) = a_{n}x^{n} + a_{n - 1}x^{n - 1} + \\dots +a_{1}x + a_{0}$ 是一个整系数多项式， $p$ 是一个素数， $p \\nmid a_n$ ",
+        "baseline_chunks": [
+            "433"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "695"
+        ],
+        "answer_text": "命题5 设 $f(x) = a_{n}x^{n} + a_{n - 1}x^{n - 1} + \\dots +a_{1}x + a_{0}$ 是一个整系数多项式， $p$ 是一个素数， $p \\nmid a_n$ 。把 $f(x)$ 的各项系数模 $p$ 变成 $\\mathbf{Z}_p$ 的元素，得到 $\\mathbf{Z}_p$ 上的一个多项式，记作 $\\widetilde{f}(x)$ ，即\n$$\n\\tilde {f} (x) = \\overline {{a _ {n}}} x ^ {n} + \\overline {{a _ {n - 1}}} x ^ {n - 1} + \\dots + \\overline {{a _ {1}}} x + \\overline {{a _ {0}}}, \\tag {29}\n$$\n如果 $\\widetilde{f} (x)$ 在 $\\mathbf{Z}_p$ 上不可约，那么 $f(x)$ 在Q上不可约。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例8设 $f(x) = 3x^{5} + 11x^{2} + 7\\in \\mathbf{Z}[x]$ ，判断 $f(x)$ 在 $\\mathbf{Q}$ 上是否不可约",
+        "baseline_chunks": [
+            "449"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "719"
+        ],
+        "answer_text": "例8设 $f(x) = 3x^{5} + 11x^{2} + 7\\in \\mathbf{Z}[x]$ ，判断 $f(x)$ 在 $\\mathbf{Q}$ 上是否不可约。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：对于 $0 \\leqslant l \\leqslant n-1$ ，根据7.6节例14， $\\xi^l$ 是一个本原 $\\frac{n}{(n,l)}$ 次单位根，因此每一个 $n$ 次单位根 $\\xi^l$ 一定是一个本原 $d$ 次单位...",
+        "baseline_chunks": [
+            "460"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "731"
+        ],
+        "answer_text": "对于 $0 \\leqslant l \\leqslant n-1$ ，根据7.6节例14， $\\xi^l$ 是一个本原 $\\frac{n}{(n,l)}$ 次单位根，因此每一个 $n$ 次单位根 $\\xi^l$ 一定是一个本原 $d$ 次单位根，其中 $d$ 是 $n$ 的正因数 $\\frac{n}{(n,l)}$ 。\n反之，对于 $n$ 的任一正因数 $d$ ，本原 $d$ 次单位根一定是 $n$ 次单位根，因此\n$$\nx ^ {n} - 1 = \\prod_ {d \\mid n} f _ {d} (x), \\tag {58}\n$$\n其中右边对 $n$ 的所有正因数 $d$ 求连乘积，于是\n$$\nx ^ {n} - 1 = \\left[ \\prod_ {\\substack {d \\mid n \\\\ d <   n}} f _ {d} (x) \\right] f _ {n} (x) 。 \\tag{59}\n$$\n据归纳假设， $\\prod_{\\substack{d|n\\\\ d <   n}}f_d(x)$ 是首一整系数多项式，记作 $g(x)$ 。\n（59）式表明：在 $\\mathbf{C}[x]$ 中， $g(x)\\mid x^n -1$ ，从而在 $\\mathbf{Q}[x]$ 中， $g(x)\\mid x^{n} - 1$ ，于是存在 $h(x)\\in \\mathbf{Q}[x]$ ，使得 $x^n -1 = g(x)h(x)$ 。\n此式也可看成是 $\\mathbf{C}[x]$ 中的除法算式。\n（59）式也是在 $\\mathbf{C}[x]$ 中的除法算式。\n由带余除法的唯一性得， $h(x) = f_n(x)$ ，因此， $f_{n}(x)\\in \\mathbf{Q}[x]$ 。\n设 $f_{n}(x) = r\\widetilde{f} (x)$ ，其中 $\\widetilde{f} (x)$ 是本原多项式，于是(59）式可写成 $x^n -1 = g(x)r\\widetilde{f} (x)$ 。\n由于 $x^n -1,g(x),\\widetilde{f} (x)$ 都是本原多项式，因此根据7.8节的性质2和性质1得， $r = \\pm 1$ ，由此得出， $f_{n}(x)$ 是首一整系数多项式。\n根据数学归纳法原理，对于一切正整数 $n$ ，命题为真。"
+    },
+    {
+        "query": "请说明教材中的这个定义：定义4 如果向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 的每一个向量都可以由向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 线性表出，那么称向量组 $\\alpha_{1},\\dots ,\\alph...",
+        "baseline_chunks": [
+            "522"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "836"
+        ],
+        "answer_text": "定义4 如果向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 的每一个向量都可以由向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 线性表出，那么称向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 可以由向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 线性表出。\n如果向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 与向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 可以互相线性表出，那么称这两个向量组等价，记作\n$$\n\\left\\{\\alpha_ {1}, \\dots , \\alpha_ {s} \\right\\} \\cong \\left\\{\\beta_ {1}, \\dots , \\beta_ {r} \\right\\} 。\n$$\n上一段的讨论表明：一个向量组与它的任意一个极大线性无关组等价。\n显然，每一个向量组与自身等价，即向量组的等价具有反身性。\n从向量组等价的定义立即看出，它具有对称性。\n容易证明：若向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 可以由向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 线性表出，且向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 可以由向量组 $\\gamma_{1},\\dots ,\\gamma_{t}$ 线性表出，则向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 可以由向量组 $\\gamma_{1},\\dots ,\\gamma_{t}$ 线性表出（理由：由已知条件得，任给 $i\\in \\{1,\\dots ,s\\}$ 有 $\\alpha_{i} = \\sum_{j = 1}^{r}k_{j}\\beta_{j}$ ，并且对于 $j\\in \\{1,\\dots ,r\\}$ 有 $\\beta_{j} = \\sum_{l = 1}^{t}b_{jl}\\gamma_{l}$ 。"
+    },
+    {
+        "query": "请说明教材中的这个定义：于是 $\\alpha_{i} = \\sum_{j = 1}^{r}k_{j}(\\sum_{l = 1}^{t}b_{jl}\\gamma_{l}) = \\sum_{l = 1}^{t}(\\sum_{j = 1}^{r}k_{j}b_{jl})...",
+        "baseline_chunks": [
+            "523"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "837"
+        ],
+        "answer_text": "于是 $\\alpha_{i} = \\sum_{j = 1}^{r}k_{j}(\\sum_{l = 1}^{t}b_{jl}\\gamma_{l}) = \\sum_{l = 1}^{t}(\\sum_{j = 1}^{r}k_{j}b_{jl})\\gamma_{l}$ ，因此向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 可以由向量组 $\\gamma_{1},\\dots ,\\gamma_{t}$ 线性表出），即向量组的线性表出具有传递性，从而向量组的等价也有传递性。\n因此向量组的等价是 $V$ 中向量组之间的一个等价关系。\n从向量组等价的对称性和传递性可以得出：一个向量组的任意两个极大线性无组等价。\n进一步想问：一个向量组的任意两个极大线性无关组所含向量的个数是否相等？为了解决这个问题，先放宽条件一般地考虑：如果一个向量组可以由另一个向量组线性表出，那么它们所含向量的个数之间有什么关系？从几何空间中的例子（参看本套教材上册3.3节）受到启发，猜想有下述结论："
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题7如果向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 可以由向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 线性表出，那么 $$ \\operatorname {r a n k} \\left\\{\\a...",
+        "baseline_chunks": [
+            "526"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "847"
+        ],
+        "answer_text": "命题7如果向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 可以由向量组 $\\beta_{1},\\dots ,\\beta_{r}$ 线性表出，那么\n$$\n\\operatorname {r a n k} \\left\\{\\alpha_ {1}, \\dots , \\alpha_ {s} \\right\\} \\leqslant \\operatorname {r a n k} \\left\\{\\beta_ {1}, \\dots , \\beta_ {r} \\right\\} 。\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：显然 $W$ 非空集，且 $W$ 对于 $V$ 的加法和纯量乘法都封闭，因此 $W$ 是 $V$ 的一个子空间",
+        "baseline_chunks": [
+            "605"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "976"
+        ],
+        "answer_text": "显然 $W$ 非空集，且 $W$ 对于 $V$ 的加法和纯量乘法都封闭，因此 $W$ 是 $V$ 的一个子空间。\n从上述论述知道， $W$ 就是包含 $\\alpha_{1}, \\dots, \\alpha_{s}$ 的最小的子空间，把 $W$ 称为由 $\\alpha_{1}, \\dots, \\alpha_{s}$ 生成（或张成）的线性子空间，记作 $\\langle \\alpha_{1}, \\dots, \\alpha_{s} \\rangle$ 或者 $L(\\alpha_{1}, \\dots, \\alpha_{s})$ ，即\n$$\n\\langle \\alpha_ {1}, \\dots , \\alpha_ {s} \\rangle = \\left\\{k _ {1} \\alpha_ {1} + \\dots + k _ {s} \\alpha_ {s} \\mid k _ {i} \\in F, i = 1, \\dots , s \\right\\} 。 \\tag {3}\n$$\n在有限维线性空间 $V$ 中，任何一个线性子空间 $U$ 都可以用上述方法得到，这是因为只要取 $U$ 的一个基 $\\alpha_{1},\\dots ,\\alpha_{m}$ ，则 $U = \\langle \\alpha_{1},\\dots ,\\alpha_{m}\\rangle$ 。\n对于 $V$ 中向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 生成的线性子空间 $\\langle \\alpha_1,\\dots ,\\alpha_s\\rangle$ ，根据线性表出的传递性，从(3)式可以看出，子空间 $\\langle \\alpha_1,\\dots ,\\alpha_s\\rangle$ 的每一个向量可以由向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 的一个极大线性无关组线性表出，因此向量组 $\\alpha_{1},\\dots ,\\alpha_{s}$ 的一个极大线性无关组就是 $\\langle \\alpha_{1},\\dots ,\\alpha_{s}\\rangle$ 的一个基，从而\n$$\n\\dim \\left\\langle \\alpha_ {1}, \\dots , \\alpha_ {s} \\right\\rangle = \\operatorname {r a n k} \\left\\{\\alpha_ {1}, \\dots , \\alpha_ {s} \\right\\} 。 \\tag {4}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理6 设 $V_{1}, V_{2}$ 都是域 $F$ 上线性空间 $V$ 的有限维子空间, 则下列命题等价: （1）和 $V_{1} + V_{2}$ 是直和",
+        "baseline_chunks": [
+            "621"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "995"
+        ],
+        "answer_text": "定理6 设 $V_{1}, V_{2}$ 都是域 $F$ 上线性空间 $V$ 的有限维子空间, 则下列命题等价:\n（1）和 $V_{1} + V_{2}$ 是直和；\n(4) $\\dim (V_1 + V_2) = \\dim V_1 + \\dim V_2$\n（5） $V_{1}$ 的一个基与 $V_{2}$ 的一个基合起来是 $V_{1} + V_{2}$ 的一个基。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例16 设 $A$ 是域 $F$ 上的一个 $n$ 级矩阵，在 $F[x]$ 中， $f(x) = f_{1}(x)f_{2}(x)$ ，用 $W, W_{1}, W_{2}$ 分别表示齐次线性方程组 $$ f (\\mathbf {A})...",
+        "baseline_chunks": [
+            "668"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1056"
+        ],
+        "answer_text": "例16 设 $A$ 是域 $F$ 上的一个 $n$ 级矩阵，在 $F[x]$ 中， $f(x) = f_{1}(x)f_{2}(x)$ ，用 $W, W_{1}, W_{2}$ 分别表示齐次线性方程组\n$$\nf (\\mathbf {A}) \\mathbf {x} = \\mathbf {0}, \\quad f _ {1} (\\mathbf {A}) \\mathbf {x} = \\mathbf {0}, \\quad f _ {2} (\\mathbf {A}) \\mathbf {x} = \\mathbf {0}\n$$\n的解空间。证明：如果 $(f_{1}(x), f_{2}(x)) = 1$ ，那么 $W = W_{1} \\oplus W_{2}$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例如，考虑三元实二次型 $$ \\boldsymbol {x} ^ {\\prime} \\boldsymbol {A} \\boldsymbol {x} = x _ {1} ^ {2} - x _ {2} ^ {2} - x _ {3} ^ {2...",
+        "baseline_chunks": [
+            "684"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1080"
+        ],
+        "answer_text": "例如，考虑三元实二次型\n$$\n\\boldsymbol {x} ^ {\\prime} \\boldsymbol {A} \\boldsymbol {x} = x _ {1} ^ {2} - x _ {2} ^ {2} - x _ {3} ^ {2},\n$$\n取 $\\pmb{\\alpha}_{1} = (2,1,0)^{\\prime},\\pmb{\\delta}_{1} = (-2,0,1)$ ，则 $\\pmb{\\alpha}_{1} + \\pmb{\\delta}_{1} = (0,1,1)^{\\prime}$\n$$\n\\boldsymbol {\\alpha} _ {1} ^ {\\prime} \\boldsymbol {A} \\boldsymbol {\\alpha} _ {1} = 3 > 0, \\quad \\boldsymbol {\\delta} _ {1} ^ {\\prime} \\boldsymbol {A} \\boldsymbol {\\delta} _ {1} = 3 > 0;\n$$\n$$\n\\left(\\boldsymbol {\\alpha} _ {1} + \\boldsymbol {\\delta} _ {1}\\right) ^ {\\prime} \\boldsymbol {A} \\left(\\boldsymbol {\\alpha} _ {1} + \\boldsymbol {\\delta} _ {1}\\right) = - 2 <   0 。\n$$\n这表明 $\\pmb{\\alpha}_{1} \\in U_{1}, \\pmb{\\delta}_{1} \\in U_{1}$ 但是 $\\pmb{\\alpha}_{1} + \\pmb{\\delta}_{1} \\notin U_{1}$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：于是有 $$ u (n) - t _ {1} u (n - 1) = t _ {2} [ u (n - 1) - t _ {1} u (n - 2) ], \\tag {28} $$ $$ u (n) - t _ {2} u (n - 1)...",
+        "baseline_chunks": [
+            "687"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1082"
+        ],
+        "answer_text": "于是有\n$$\nu (n) - t _ {1} u (n - 1) = t _ {2} [ u (n - 1) - t _ {1} u (n - 2) ], \\tag {28}\n$$\n$$\nu (n) - t _ {2} u (n - 1) = t _ {1} \\left[ u (n - 1) - t _ {2} u (n - 2) \\right] 。 \\tag {29}\n$$\n(28)式表明：数列 $\\{u(n) - t_1u(n - 1)\\}$ 是首项为 $u(1) - t_1u(0)$ ，公比为 $t_2$ 的等比数列，从而有\n$$\nu (n) - t _ {1} u (n - 1) = [ u (1) - t _ {1} u (0) ] t _ {2} ^ {n - 1} 。 \\tag {30}\n$$\n同理从（29）式得\n$$\nu (n) - t _ {2} u (n - 1) = [ u (1) - t _ {2} u (0) ] t _ {1} ^ {n - 1} 。 \\tag {31}\n$$\n联立（30）、（31）式解得\n$$\nu (n) = \\frac {u (1) - t _ {2} u (0)}{t _ {1} - t _ {2}} t _ {1} ^ {n} - \\frac {u (1) - t _ {1} u (0)}{t _ {1} - t _ {2}} t _ {2} ^ {n} 。 \\tag {32}\n$$\n由于\n$$\nt _ {i} ^ {n} = t _ {i} ^ {n - 2} t _ {i} ^ {2} = t _ {i} ^ {n - 2} (a t _ {i} + b) = a t _ {i} ^ {n - 1} + b t _ {i} ^ {n - 2},\n$$\n因此 $t_i^n \\in W, i = 1, 2$ 。\n设 $k_{1}t_{1}^{n} + k_{2}t_{2}^{n} = 0$ ，则\n$$\n\\left\\{ \\begin{array}{l} k _ {1} + k _ {2} = 0, \\\\ k _ {1} t _ {1} + k _ {2} t _ {2} = 0. \\end{array} \\right.\n$$\n由于\n$$\n\\left| \\begin{array}{l l} 1 & 1 \\\\ t _ {1} & t _ {2} \\end{array} \\right| = t _ {2} - t _ {1} \\neq 0,\n$$\n因此 $k_{1} = k_{2} = 0$ ，从而 $t_1^n,t_2^n$ 线性无关。"
+    },
+    {
+        "query": "请陈述教材中的这个性质：性质3 对于 $V$ 中任一向量组 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{s},F$ 中任意一组元素 $k_{1},k_{2},\\dots ,k_{s}$ ，有 $$ \\sigma \\left(k _...",
+        "baseline_chunks": [
+            "700"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1115"
+        ],
+        "answer_text": "性质3 对于 $V$ 中任一向量组 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{s},F$ 中任意一组元素 $k_{1},k_{2},\\dots ,k_{s}$ ，有\n$$\n\\sigma \\left(k _ {1} \\alpha_ {1} + k _ {2} \\alpha_ {2} + \\dots + k _ {s} \\alpha_ {s}\\right) = k _ {1} \\sigma \\left(\\alpha_ {1}\\right) + k _ {2} \\sigma \\left(\\alpha_ {2}\\right) + \\dots + k _ {s} \\sigma \\left(\\alpha_ {s}\\right) 。\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个性质：性质4 $V$ 中的向量组 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{s}$ 线性相关当且仅当 $\\sigma (\\alpha_1),\\sigma (\\alpha_2),\\dots ,\\sigma (\\al...",
+        "baseline_chunks": [
+            "701"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1117"
+        ],
+        "answer_text": "性质4 $V$ 中的向量组 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{s}$ 线性相关当且仅当 $\\sigma (\\alpha_1),\\sigma (\\alpha_2),\\dots ,\\sigma (\\alpha_s)$ 是 $V^{\\prime}$ 中线性相关的向量组。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理2设 $F$ 是任一有限域，则 $F$ 的元素个数是一个素数 $\\mathcal{P}$ 的方幂，其中 $\\mathcal{P}$ 是域 $F$ 的特征",
+        "baseline_chunks": [
+            "709"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1129"
+        ],
+        "answer_text": "定理2设 $F$ 是任一有限域，则 $F$ 的元素个数是一个素数 $\\mathcal{P}$ 的方幂，其中 $\\mathcal{P}$ 是域 $F$ 的特征。\n进一步可以证明：任给一个素数 $p$ ，任给一个正整数 $n$ ，记 $q = p^n$ ，则 $q$ 元有限域一定存在，并且任意两个 $q$ 元有限域都是同构的（证明可以参看丘维声的《抽象代数基础》，北京：高等教育出版社，2003，第181页定理7）。\n于是我们可以用 $F_{q}$ 表示 $q$ 元有限域，或者记作 $GF(q)$ 。\n有限域也称为伽罗瓦域（Galois fields），因为有限域是由伽罗瓦首先提出的。\n# * 三、线性空间的外直和\n设 $U$ 和 $W$ 是域 $F$ 上任意两个线性空间，考虑集合 $U$ 与 $W$ 的笛卡儿积 $U \\times W$ ，即\n$$\nU \\times W = \\left\\{\\left(\\alpha , \\beta\\right) \\mid \\alpha \\in U, \\beta \\in W \\right\\},\n$$\n在 $U \\times W$ 中规定加法运算和纯量乘法运算如下：\n$$\n\\left(\\alpha_ {1}, \\beta_ {1}\\right) + \\left(\\alpha_ {2}, \\beta_ {2}\\right) := \\left(\\alpha_ {1} + \\alpha_ {2}, \\beta_ {1} + \\beta_ {2}\\right),\n$$\n$$\nk (\\alpha , \\beta) := (k \\alpha , k \\beta),\n$$\n其中 $\\alpha_{1},\\alpha_{2},\\alpha \\in U;\\beta_{1},\\beta_{2},\\beta \\in W$ 。\n容易看出，这样定义的加法满足交换律和结合律， $(0,0)$ 是零元素， $(\\alpha ,\\beta)$ 有负元素 $(-\\alpha , - \\beta)$ ；\n这样定义的纯量乘法满足线性空间定义中关于纯量乘法的4条运算法则，因此 $U\\times W$ 成为域 $F$ 上的一个线性空间，称它是 $U$ 与 $W$ 的外直和，记作 $U\\dot{+} W$ 。\n设 $U$ 和 $W$ 分别是域 $F$ 上 $n$ 维、 $m$ 维线性空间， $U$ 中取一个基 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{n}$ ；"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：* 例11 设 $A, B$ 都是数域 $K$ 上的 $n$ 级对称矩阵",
+        "baseline_chunks": [
+            "745"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1162"
+        ],
+        "answer_text": "* 例11 设 $A, B$ 都是数域 $K$ 上的 $n$ 级对称矩阵。证明：如果存在 $K^n$ 到自身的一个同构映射 $\\sigma$ ，使得\n$$\n(\\sigma (\\boldsymbol {\\alpha})) ^ {\\prime} \\boldsymbol {B} (\\sigma (\\boldsymbol {\\alpha})) = \\boldsymbol {\\alpha} ^ {\\prime} \\boldsymbol {A} \\boldsymbol {\\alpha}, \\forall \\boldsymbol {\\alpha} \\in K ^ {n},\n$$\n那么 $A \\simeq B$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例13 设 $V_{1}, V_{2}$ 都是域 $F$ 上线性空间 $V$ 的子空间， $\\sigma$ 是 $V$ 到自身的一个同构映射，证明：如果 $V = V_{1} \\oplus V_{2}$ ，那么 $V = \\sigma(V_...",
+        "baseline_chunks": [
+            "739"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1166"
+        ],
+        "answer_text": "例13 设 $V_{1}, V_{2}$ 都是域 $F$ 上线性空间 $V$ 的子空间， $\\sigma$ 是 $V$ 到自身的一个同构映射，证明：如果 $V = V_{1} \\oplus V_{2}$ ，那么 $V = \\sigma(V_{1}) \\oplus \\sigma(V_{2})$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理1设 $V$ 和 $V^{\\prime}$ 都是域 $F$ 上的线性空间，且 $V$ 是有限维的",
+        "baseline_chunks": [
+            "793"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1246"
+        ],
+        "answer_text": "定理1设 $V$ 和 $V^{\\prime}$ 都是域 $F$ 上的线性空间，且 $V$ 是有限维的。 $V$ 中取一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n};V^{\\prime}$ 中任意取定 $_n$ 个向量 $\\gamma_1,\\gamma_2,\\dots ,\\gamma_n$ （它们中可以有相同的），令\n$$\n\\mathcal {A}: \\quad V \\longrightarrow V ^ {\\prime}\n$$\n$$\n\\alpha = \\sum_ {i = 1} ^ {n} a _ {i} \\alpha_ {i} \\longmapsto \\sum_ {i = 1} ^ {n} a _ {i} \\gamma_ {i}, \\tag {6}\n$$\n则 $\\mathcal{A}$ 是 $V$ 到 $V^{\\prime}$ 的一个线性映射，且 $\\mathcal{A}(\\alpha_i) = \\gamma_i,i = 1,2,\\dots ,n$ ；并且 $V$ 到 $V^{\\prime}$ 的满足 $\\mathcal{A}(\\alpha_i) =$ $\\gamma_{i}(i = 1,2,\\dots ,n)$ 的线性映射是唯一的。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：任取 $\\delta \\in (\\operatorname{Im} \\mathcal{A}) \\cap (\\operatorname{Im} \\mathcal{B})$ ，则存在 $\\alpha \\in \\operatorname{Im}...",
+        "baseline_chunks": [
+            "806"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1259"
+        ],
+        "answer_text": "任取 $\\delta \\in (\\operatorname{Im} \\mathcal{A}) \\cap (\\operatorname{Im} \\mathcal{B})$ ，则存在 $\\alpha \\in \\operatorname{Im} \\mathcal{A}, \\beta \\in \\operatorname{Im} \\mathcal{B}$ ，使得 $\\delta = \\mathcal{A}\\alpha, \\delta = \\mathcal{B}\\beta$ 。由于 $\\mathcal{A}^2 = \\mathcal{A}$ ，因此\n$$\n\\delta = \\mathcal {A} \\alpha = \\mathcal {A} ^ {2} \\alpha = \\mathcal {A} (\\mathcal {A} \\alpha) = \\mathcal {A} \\delta 。 \\tag {24}\n$$\n由于 $\\mathcal{AB} = O$ ，因此\n$$\n\\mathcal {A} \\delta = \\mathcal {A} (\\mathcal {B} \\beta) = (\\mathcal {A B}) \\beta = O _ {\\beta} = 0. \\tag {25}\n$$\n从（24）式和（25）式得， $\\delta = 0$ ，因此 $(\\operatorname {Im}\\mathcal{A})\\bigcap (\\operatorname {Im}\\mathcal{B}) = 0$ ，从而\n$$\nV = \\operatorname {I m} \\mathcal {A} \\oplus \\operatorname {I m} \\mathcal {B} 。 \\tag {26}\n$$\n当 $\\delta \\in \\operatorname{Im} \\mathcal{A}$ 时，从上面的讨论知道， $\\delta = \\mathcal{A} \\delta$ ；\n当 $\\delta \\in \\operatorname{Im} \\mathcal{B}$ 时，从上面的讨论知道， $\\mathcal{A} \\delta = 0$ ，根据本节定理2得， $\\mathcal{A} = \\mathcal{P}_U$ ，其中 $U = \\operatorname{Im} \\mathcal{A}$ 。\n同理， $\\mathcal{B} = \\mathcal{P}_W$ ，其中 $W = \\operatorname{Im} \\mathcal{B}$ 。\n这证明了下述命题："
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理1 设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 到 $V^{\\prime}$ 的一个线性映射，令 $$ \\sigma : \\quad V / \\operatorname {K e r} \\mathcal {A} \\...",
+        "baseline_chunks": [
+            "837"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1311"
+        ],
+        "answer_text": "定理1 设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 到 $V^{\\prime}$ 的一个线性映射，令\n$$\n\\sigma : \\quad V / \\operatorname {K e r} \\mathcal {A} \\longrightarrow \\operatorname {I m} \\mathcal {A}\n$$\n$$\n\\alpha + \\operatorname {K e r} \\mathcal {A} \\longmapsto \\mathcal {A} _ {\\alpha},\n$$\n则 $\\sigma$ 是 $V / \\mathrm{Ker}\\mathcal{A}$ 到 $\\operatorname {Im}\\mathcal{A}$ 的一个同构映射，从而\n$$\nV / \\operatorname {K e r} \\mathcal {A} \\cong \\operatorname {I m} \\mathcal {A} 。 \\tag {2}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理2 设 $V$ 和 $V'$ 都是域 $F$ 上的线性空间，且 $V$ 是有限维的",
+        "baseline_chunks": [
+            "838"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1313"
+        ],
+        "answer_text": "定理2 设 $V$ 和 $V'$ 都是域 $F$ 上的线性空间，且 $V$ 是有限维的。设 $\\mathcal{A}$ 是 $V$ 到 $V'$ 的一个线性映射，则 $\\operatorname{Ker} \\mathcal{A}$ 和 $\\operatorname{Im} \\mathcal{A}$ 都是有限维的，且\n$$\n\\dim (\\operatorname {K e r} \\mathcal {A}) + \\dim (\\operatorname {I m} \\mathcal {A}) = \\dim (V) 。 \\tag {3}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个推论：若有限维线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 满足 $\\operatorname{Ker} \\mathcal{A} \\cap \\operatorname{Im} \\mathcal{A} = 0$ ，则 $V = \\op...",
+        "baseline_chunks": [
+            "844"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1321"
+        ],
+        "answer_text": "若有限维线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 满足 $\\operatorname{Ker} \\mathcal{A} \\cap \\operatorname{Im} \\mathcal{A} = 0$ ，则 $V = \\operatorname{Ker} \\mathcal{A} \\oplus \\operatorname{Im} \\mathcal{A}$ 。\n理由如下：由于 $\\operatorname{Ker} \\mathcal{A} \\cap \\operatorname{Im} \\mathcal{A} = 0$ ，因此 $\\operatorname{Ker} \\mathcal{A} + \\operatorname{Im} \\mathcal{A}$ 是直和，从而\n$$\n\\dim (\\operatorname {K e r} \\mathcal {A} \\oplus \\operatorname {I m} \\mathcal {A}) = \\dim (\\operatorname {K e r} \\mathcal {A}) + \\dim (\\operatorname {I m} \\mathcal {A}) = \\dim V _ {\\circ}\n$$\n由于 $\\operatorname{Ker} \\mathcal{A} \\oplus \\operatorname{Im} \\mathcal{A}$ 是 $V$ 的子空间，因此\n$$\nV = \\operatorname {K e r} \\mathcal {A} \\oplus \\operatorname {I m} \\mathcal {A} _ {\\circ}\n$$\n可以利用线性空间 $V$ 上的幂等变换来研究线性空间 $V$ 的结构，即有下面的命题："
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题4设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 到 $V^{\\prime}$ 的一个线性映射，则 $\\mathcal{A}$ 是满射当且仅当 $\\operatorname {Coker}\\mathcal{A} = 0...",
+        "baseline_chunks": [
+            "849"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1332"
+        ],
+        "answer_text": "命题4设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 到 $V^{\\prime}$ 的一个线性映射，则 $\\mathcal{A}$ 是满射当且仅当 $\\operatorname {Coker}\\mathcal{A} = 0$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题1设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换，它在 $V$ 的一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的矩阵为 $\\mathbf{A}...",
+        "baseline_chunks": [
+            "882"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1378"
+        ],
+        "answer_text": "命题1设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换，它在 $V$ 的一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的矩阵为 $\\mathbf{A}$ ，则\n$$\n\\operatorname {r a n k} (\\mathcal {A}) = \\operatorname {r a n k} (\\mathbf {A}). \\tag {9}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理2设 $V$ 是域 $F$ 上 $_n$ 维线性空间， $V$ 上线性变换 $\\mathcal{A}$ 与它在 $V$ 的一个基下的矩阵 $\\mathbf{A}$ 的对应是代数 $\\operatorname {Hom}(V,V)$ 到...",
+        "baseline_chunks": [
+            "889"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1387"
+        ],
+        "answer_text": "定理2设 $V$ 是域 $F$ 上 $_n$ 维线性空间， $V$ 上线性变换 $\\mathcal{A}$ 与它在 $V$ 的一个基下的矩阵 $\\mathbf{A}$ 的对应是代数 $\\operatorname {Hom}(V,V)$ 到 $M_{n}(F)$ 的一个同构映射，从而代数 $\\mathrm{Hom}(V,V)$ 与 $M_{n}(F)$ 是同构的。\n由于线性变换 $\\mathcal{A}$ 与它在 $V$ 的一个基下的矩阵 $\\pmb{A}$ 的对应是代数同构映射，因此 $\\operatorname{Hom}(V, V)$ 与 $M_{n}(F)$ 的对应元素之间有关加法、纯量乘法、乘法运算的性质是一样的。\n例如，恒等变换 $I$ 对应于单位矩阵 $\\pmb{I}$ ；\n线性变换 $\\mathcal{A}$ 可逆当且仅当它在 $V$ 的一个基下的矩阵 $\\pmb{A}$ 可逆，且 $\\mathcal{A}^{-1}$ 在 $V$ 的这个基下的矩阵是 $\\pmb{A}^{-1}$ 。\n详细论证如下：\n$V$ 上的线性变换 $\\mathcal{A}$ 可逆\n$\\Longleftrightarrow$ 存在 $V$ 上的线性变换 $\\mathcal{B}$ , 使得 $\\mathcal{AB} = \\mathcal{BA} = I$\n$\\Longleftrightarrow$ 存在域 $F$ 上的 $n$ 级矩阵 $\\pmb{B}$ ，使得 $\\mathbf{AB} = \\mathbf{BA} = \\mathbf{I}$\n$\\Longleftrightarrow$ 矩阵 $\\mathbf{A}$ 可逆。\n从这个推导过程还可看出， $\\mathcal{A}^{-1} = \\mathcal{B}$ 当且仅当 $A^{-1} = B$ 。\n于是 $\\mathcal{A}^{-1}$ 在 $V$ 的这个基下的矩阵是 $A^{-1}$ 。\n又如， $\\mathcal{A}$ 是幂等变换当且仅当它在 $V$ 的一个基下的矩阵 $\\mathbf{A}$ 是幂等矩阵。\n详细论证如下：\n$V$ 上的线性变换 $\\mathcal{A}$ 是幂等变换\n$\\Longleftrightarrow \\mathcal{A}^2 = \\mathcal{A}$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理3设 $V$ 是域 $F$ 上的 $n$ 维线性空间， $V$ 上的一个线性变换 $\\mathcal{A}$ 在基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的矩阵为 $\\mathbf{A}$...",
+        "baseline_chunks": [
+            "894"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1392"
+        ],
+        "answer_text": "定理3设 $V$ 是域 $F$ 上的 $n$ 维线性空间， $V$ 上的一个线性变换 $\\mathcal{A}$ 在基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的矩阵为 $\\mathbf{A}$ ，在基 $\\eta_1,\\eta_2,\\dots ,\\eta_s$ 下的矩阵为 $\\pmb{B}$ ，从基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 到基 $\\eta_1,\\eta_2,\\dots ,\\eta_n$ 的过渡矩阵为 $\\boldsymbol{S}$ ，则\n$$\n\\boldsymbol {B} = \\boldsymbol {S} ^ {- 1} \\boldsymbol {A} \\boldsymbol {S} 。 \\tag {22}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题4设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 上的一个线性变换， $W = \\langle \\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{s}\\rangle$ 是 $V$ 的一个子空间，...",
+        "baseline_chunks": [
+            "1005"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1546"
+        ],
+        "answer_text": "命题4设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 上的一个线性变换， $W = \\langle \\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{s}\\rangle$ 是 $V$ 的一个子空间，则 $W$ 是 $\\mathcal{A}$ -子空间当且仅当 $\\mathcal{A}\\alpha_{i}\\in W,i = 1,2,\\dots ,s_{\\circ}$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：用 $A^n, A^{n-1}, \\cdots, A, I$ 依次从右边乘(18)式中的第1式，第2式，…，第 $n$ 式，第 $n+1$ 式，得 $$ \\left\\{ \\begin{array}{l} \\boldsymbol {B} _...",
+        "baseline_chunks": [
+            "1028"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1572"
+        ],
+        "answer_text": "用 $A^n, A^{n-1}, \\cdots, A, I$ 依次从右边乘(18)式中的第1式，第2式，…，第 $n$ 式，第 $n+1$ 式，得\n$$\n\\left\\{ \\begin{array}{l} \\boldsymbol {B} _ {n - 1} \\boldsymbol {A} ^ {n} = \\boldsymbol {A} ^ {n}, \\\\ \\boldsymbol {B} _ {n - 2} \\boldsymbol {A} ^ {n - 1} - \\boldsymbol {B} _ {n - 1} \\boldsymbol {A} ^ {n} = a _ {n - 1} \\boldsymbol {A} ^ {n - 1}, \\\\ \\vdots \\\\ \\boldsymbol {B} _ {0} \\boldsymbol {A} - \\boldsymbol {B} _ {1} \\boldsymbol {A} ^ {2} = a _ {1} \\boldsymbol {A}, \\\\ - \\boldsymbol {B} _ {0} \\boldsymbol {A} = a _ {0} \\boldsymbol {I} 。 \\end{array} \\right. \\tag {19}\n$$\n把(19)式中的 $n + 1$ 个式子一起加起来，左边为零矩阵，右边即为 $f(A)$ ，因此 $f(A) = 0$ ，从而 $\\mathbf{A}$ 的特征多项式 $f(\\lambda)$ 是 $\\mathbf{A}$ 的一个零化多项式。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例8设 $\\mathcal{A}$ 是特征不为2的域 $F$ 上的线性空间 $V$ 上的一个线性变换",
+        "baseline_chunks": [
+            "1047"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1597"
+        ],
+        "answer_text": "例8设 $\\mathcal{A}$ 是特征不为2的域 $F$ 上的线性空间 $V$ 上的一个线性变换。证明：如果 $\\mathcal{A}^2$ 有一个特征值 $\\lambda_0^2$ ，那么 $\\lambda_0$ 或 $-\\lambda_0$ 是 $\\mathcal{A}$ 的一个特征值。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理1设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 上的线性变换，如果 $V$ 能分解成 $\\mathcal{A}$ 的一些非平凡不变子空间的直和： $$ V = W _ {1} \\oplus W _ {2} \\oplu...",
+        "baseline_chunks": [
+            "1102"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1685"
+        ],
+        "answer_text": "定理1设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 上的线性变换，如果 $V$ 能分解成 $\\mathcal{A}$ 的一些非平凡不变子空间的直和：\n$$\nV = W _ {1} \\oplus W _ {2} \\oplus \\dots \\oplus W _ {s}, \\tag {6}\n$$\n那么 $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 为\n$$\nm (\\lambda) = \\left[ m _ {1} (\\lambda), m _ {2} (\\lambda), \\dots , m _ {s} (\\lambda) \\right], \\tag {7}\n$$\n其中 $m_j(\\lambda)$ 是 $W_{j}$ 上的线性变换 $\\mathcal{A}|W_{j}$ 的最小多项式， $j = 1,2,\\dots ,s$\n$\\left[m_{1}(\\lambda),m_{2}(\\lambda),\\dots ,m_{s}(\\lambda)\\right]$ 是 $m_{1}(\\lambda),m_{2}(\\lambda),\\dots ,m_{s}(\\lambda)$ 的最小公倍式。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例3 求下列数域 $K$ 上的4级矩阵 $\\mathbf{A}$ 和 $\\mathbf{B}$ 的最小多项式",
+        "baseline_chunks": [
+            "1127"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1720"
+        ],
+        "answer_text": "例3 求下列数域 $K$ 上的4级矩阵 $\\mathbf{A}$ 和 $\\mathbf{B}$ 的最小多项式； $\\mathbf{A}$ 与 $\\mathbf{B}$ 是否相似？\n$$\n\\mathbf {A} = \\left( \\begin{array}{c c c c} 3 & 1 & 0 & 0 \\\\ 0 & 3 & 0 & 0 \\\\ 0 & 0 & 5 & 0 \\\\ 0 & 0 & 0 & 5 \\end{array} \\right), \\qquad \\mathbf {B} = \\left( \\begin{array}{c c c c} 3 & 1 & 0 & 0 \\\\ 0 & 3 & 0 & 0 \\\\ 0 & 0 & 3 & 0 \\\\ 0 & 0 & 0 & 5 \\end{array} \\right) 。\n$$"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例16 设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换， $\\mathcal{A}$ 在 $V$ 的一个基 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{n}$...",
+        "baseline_chunks": [
+            "1154"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1755"
+        ],
+        "answer_text": "例16 设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换， $\\mathcal{A}$ 在 $V$ 的一个基 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{n}$ 下的矩阵 $A$ 为\n$$\n\\left( \\begin{array}{c c c c c} & & & & a _ {1} \\\\ & & & a _ {2} \\\\ & & \\ddots & \\\\ & a _ {n - 1} & & \\\\ a _ {n} & & & \\end{array} \\right),\n$$\n求 $\\mathcal{A}$ 可对角化的充分必要条件。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例17 设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 上的线性变换， $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 在 $F[\\lambda]$ 中的标准分解式为 $$ m (\\lambda) =...",
+        "baseline_chunks": [
+            "1156"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1758"
+        ],
+        "answer_text": "例17 设 $\\mathcal{A}$ 是域 $F$ 上线性空间 $V$ 上的线性变换， $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 在 $F[\\lambda]$ 中的标准分解式为\n$$\nm (\\lambda) = p _ {1} ^ {l _ {1}} (\\lambda) p _ {2} ^ {l _ {2}} (\\lambda) \\dots p _ {s} ^ {l _ {s}} (\\lambda), \\tag {27}\n$$\n其中 $p_1(\\lambda), p_2(\\lambda), \\dots, p_s(\\lambda)$ 是域 $F$ 上两两不等的首一不可约多项式。\n(1) 证明: $V = \\operatorname{Ker} p_{1}^{l_{1}}(\\mathcal{A}) \\oplus \\operatorname{Ker} p_{2}^{l_{2}}(\\mathcal{A}) \\oplus \\dots \\oplus \\operatorname{Ker} p_{s}^{l_{s}}(\\mathcal{A})$ ; (28)\n(2）证明： $\\mathcal{A}|W_j$ 的最小多项式 $m_{j}(\\lambda) = p_{j}^{l_{j}}(\\lambda)$ ，其中 $W_{j} = \\mathrm{Ker}p_{j}^{l_{j}}(\\mathcal{A}),j = 1,2,\\dots ,s;$\n(3) 令 $\\mathcal{B}_j = p_j(\\mathcal{A}|W_j)$ , 证明: $\\mathcal{B}_j$ 是 $W_j$ 上的幂零变换, 且其幂零指数为 $l_j$ , $j = 1, 2, \\dots, s$ 。"
+    },
+    {
+        "query": "由$\\eta$生成的$\\mathcal{B}$-强循环子空间是怎么定义的？",
+        "baseline_chunks": [
+            "1194"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1804"
+        ],
+        "answer_text": "定义1 设 $\\mathcal{B}$ 是域 $F$ 上 $r$ 维线性空间 $W$ 上的幂零指数为 $l$ 的幂零变换，对于 $\\eta \\in W$ ，存在一个正整数 $t (t \\leqslant l)$ 使得 $\\mathcal{B}^t\\eta = 0, \\mathcal{B}^{t-1}\\eta \\neq 0$ ，我们把子空间 $\\langle \\mathcal{B}^{t-1}\\eta, \\dots, \\mathcal{B}\\eta, \\eta \\rangle$ 称为由 $\\eta$ 生成的 $\\mathcal{B}$ -强循环子空间。\n根据9.6节的命题6， $\\mathcal{B}$ 在 $\\langle \\mathcal{B}^{t - 1}\\eta ,\\dots ,\\mathcal{B}\\eta ,\\eta \\rangle$ 上的限制在基 $\\mathcal{B}^{t - 1}\\eta ,\\dots ,\\mathcal{B}\\eta ,\\eta$ 下的矩阵是一个 $t$ 级Jordan块 $J_{t}(0)$ 。\n根据9.5节的例10，这个子空间不能分解成 $\\mathcal{B}$ 的非平凡不变子空间的直和，因此， $J_{t}(0)$ 就是 $\\mathcal{B}$ 在这个子空间上的限制的最简单形式的矩阵表示。\n由于 $\\mathcal{B}(\\mathcal{B}^{t - 1}\\eta) = \\mathcal{B}^t\\eta = 0 = 0(\\mathcal{B}^{t - 1}\\eta)$ ，因此 $\\mathcal{B}^{t - 1}\\eta$ 是 $\\mathcal{B}$ 的属于特征值0的一个特征向量。\n这表明 $\\mathcal{B}$ -强循环子空间 $\\langle \\mathcal{B}^{t - 1}\\eta ,\\dots ,\\mathcal{B}\\eta ,\\eta \\rangle$ 的第一个基向量 $\\mathcal{B}^{t - 1}\\eta$ 是 $\\mathcal{B}$ 的属于特征值0的一个特征向量。\n当 $t = 1$ 时，由 $\\eta$ 生成的 $\\mathcal{B}$ -强循环子空间为 $\\langle \\eta \\rangle$ 。\n由于 $\\mathcal{B}\\eta = 0 = 0\\eta$ ，因此 $\\eta$ 是 $\\mathcal{B}$ 的属于特征值0的一个特征向量。\n这表明 $\\mathcal{B}$ 的一个特征向量生成的子空间是 $\\mathcal{B}$ -强循环子空间。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例6设 $A,B$ 都是域 $F$ 上的 $_n$ 级矩阵",
+        "baseline_chunks": [
+            "1214"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1829"
+        ],
+        "answer_text": "例6设 $A,B$ 都是域 $F$ 上的 $_n$ 级矩阵。证明：如果 $AB + BA = A$ ，且 $\\pmb{B}$ 是幂零矩阵，那么 $A = 0$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个推论：推论8数域 $K$ 上 $_n$ 级矩阵 $\\mathbf{A}$ 的最小多项式 $m(\\lambda)$ 等于 $\\mathbf{A}$ 的最后一个不变因子 $d_{n}(\\lambda)$ ",
+        "baseline_chunks": [
+            "1275"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1917"
+        ],
+        "answer_text": "推论8数域 $K$ 上 $_n$ 级矩阵 $\\mathbf{A}$ 的最小多项式 $m(\\lambda)$ 等于 $\\mathbf{A}$ 的最后一个不变因子 $d_{n}(\\lambda)$ 。\n据(14)式，数域 $K$ 上 $n$ 级矩阵 $\\mathbf{A}$ 的特征多项式 $f(\\lambda) = D_{n}(\\lambda) = d_{1}(\\lambda)d_{2}(\\lambda)\\dots d_{n}(\\lambda)$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例1 求下列数域 $K$ 上的矩阵 $\\mathbf{A}$ 的Jordan标准形 $\\mathbf{J}$ (1) $\\left( \\begin{array}{rrr}2 & 3 & 2\\\\ 1 & 8 & 2\\\\ -2 & -14 &...",
+        "baseline_chunks": [
+            "1284"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1928"
+        ],
+        "answer_text": "例1 求下列数域 $K$ 上的矩阵 $\\mathbf{A}$ 的Jordan标准形 $\\mathbf{J}$\n(1) $\\left( \\begin{array}{rrr}2 & 3 & 2\\\\ 1 & 8 & 2\\\\ -2 & -14 & -3 \\end{array} \\right);$\n(2) $\\left( \\begin{array}{rrr}0 & 1 & 0\\\\ -4 & 4 & 0\\\\ -2 & 1 & 2 \\end{array} \\right);$\n(3) $\\left( \\begin{array}{rrr}1 & -3 & 3\\\\ -2 & -6 & 13\\\\ -1 & -4 & 8 \\end{array} \\right);$\n(4) $\\left( \\begin{array}{cccc}3 & -1 & 0 & 0\\\\ 1 & 1 & 0 & 0\\\\ 3 & 0 & 5 & -3\\\\ 4 & -1 & 3 & -1 \\end{array} \\right);$\n(5) $\\left( \\begin{array}{cccccc}1 & 1 & 1 & \\dots & 1 & 1\\\\ 0 & 1 & 1 & \\dots & 1 & 1\\\\ 0 & 0 & 1 & \\dots & 1 & 1\\\\ \\vdots & \\vdots & \\vdots & & \\vdots & \\vdots \\\\ 0 & 0 & 0 & \\dots & 1 & 1\\\\ 0 & 0 & 0 & \\dots & 0 & 1 \\end{array} \\right)_{n\\times n}$"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例10 设 $\\mathbf{A}$ 是域 $F$ 上的 $n$ 级矩阵， $\\operatorname{char} F = 2$ ",
+        "baseline_chunks": [
+            "1306"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "1963"
+        ],
+        "answer_text": "例10 设 $\\mathbf{A}$ 是域 $F$ 上的 $n$ 级矩阵， $\\operatorname{char} F = 2$ 。证明： $\\mathbf{A}$ 是对合矩阵且满足 $\\operatorname{rank}(\\mathbf{A} + \\mathbf{I}) + \\operatorname{rank}(\\mathbf{A} - \\mathbf{I}) = n$ 的充分必要条件是： $\\mathbf{A} \\sim \\operatorname{diag}\\left\\{\\left( \\begin{array}{cc}1 & 1\\\\ 0 & 1 \\end{array} \\right), \\left( \\begin{array}{cc}1 & 1\\\\ 0 & 1 \\end{array} \\right), \\dots, \\left( \\begin{array}{cc}1 & 1\\\\ 0 & 1 \\end{array} \\right)\\right\\}$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题1设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换",
+        "baseline_chunks": [
+            "1361"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2041"
+        ],
+        "answer_text": "命题1设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换。对于 $\\alpha \\in W$ 且 $\\alpha \\neq 0, g(\\lambda)$ 是 $\\alpha$ 的零化多项式当且仅当 $\\alpha$ 的最小多项式 $m_{\\alpha}(\\lambda) | g(\\lambda)$ 。\n证明。充分性。设 $m_{\\alpha}(\\lambda) \\mid g(\\lambda)$ ，则存在 $h(\\lambda) \\in F[\\lambda]$ 使得 $g(\\lambda) = h(\\lambda)m_{\\alpha}(\\lambda)$ 。于是 $g(C)\\alpha = h(C)m_{\\alpha}(C)\\alpha = 0$ ，从而 $g(\\lambda)$ 是 $\\alpha$ 的零化多项式。\n必要性。设 $g(\\lambda)$ 是 $\\alpha$ 的零化多项式。在 $F[\\lambda]$ 中作带余除法：\n$$\ng (\\lambda) = h (\\lambda) m _ {\\alpha} (\\lambda) + r (\\lambda), \\deg r (\\lambda) <   \\deg m _ {\\alpha} (\\lambda) 。\n$$\n$\\lambda$ 用 $C$ 代入，从上式得， $g(C)\\alpha = h(C)m_{\\alpha}(C)\\alpha + r(C)\\alpha$ 。于是 $r(C)\\alpha = 0$ ，从而 $r(\\lambda)$ 是 $\\alpha$ 的零化多项式。假如 $r(\\lambda) \\neq 0$ ，则与 $m_{\\alpha}(\\lambda)$ 是 $\\alpha$ 的次数最低的非零的零化多项式矛盾，因此 $r(\\lambda) = 0$ ，从而 $m_{\\alpha}(\\lambda) \\mid g(\\lambda)$ 。\n从命题1立即得到， $W$ 中任一非零向量 $\\alpha$ 的最小多项式 $m_{\\alpha}(\\lambda)$ 能够整除 $C$ 的最小多项式 $m(\\lambda)$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个引理：引理1设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换",
+        "baseline_chunks": [
+            "1366"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2046"
+        ],
+        "answer_text": "引理1设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换。\n对于 $\\alpha \\in W$ 且 $\\alpha \\neq 0$ ，如果 $\\alpha$ 的最小多项式 $m_{\\alpha}(\\lambda) = p^{h}(\\lambda)$ ，其中 $p(\\lambda)$ 是域 $F$ 上次数 $r > 1$ 的不可约多项式，那么 $\\langle \\alpha ,$ $C\\alpha ,\\dots ,C^{t - 1}\\alpha \\rangle$ 不能分解成 $C|\\langle \\alpha ,C\\alpha ,\\dots ,C^{t - 1}\\alpha \\rangle$ 的非平凡不变子空间的直和，其中\n$$\nt = \\deg m _ {a} (\\lambda) = h r _ {\\circ}\n$$\n证明 假如 $\\langle \\alpha, C\\alpha, \\dots, C^{t-1}\\alpha \\rangle$ 能分解成 $C| \\langle \\alpha, C\\alpha, \\dots, C^{t-1}\\alpha \\rangle$ 的非平凡不变子空间的直和：\n$$\n\\langle \\alpha , C \\alpha , \\dots , C ^ {t - 1} \\alpha \\rangle = U _ {1} \\oplus \\dots \\oplus U _ {q},\n$$\n其中 $q\\geqslant 2$ 。\n把 $C|\\langle \\alpha ,C\\alpha ,\\dots ,C^{t - 1}\\alpha \\rangle$ 在 $U_{j}$ 上的限制的最小多项式记作 $m_j(\\lambda),j = 1,\\dots ,q$\n由于 $C|\\langle \\alpha ,C\\alpha ,\\dots ,C^{t - 1}\\alpha \\rangle$ 的最小多项式等于 $m_{a}(\\lambda)$ ，因此 $m_{a}(\\lambda) = [m_{1}(\\lambda),\\dots ,m_{q}(\\lambda)]$ 。\n由此得出， $m_j(\\lambda)|m_\\alpha (\\lambda)$ 。\n又由于 $m_{\\alpha}(\\lambda) = p^{h}(\\lambda)$ ，且 $p(\\lambda)$ 不可约，因此 $m_j(\\lambda) = p^{k_j}(\\lambda)$ ，其中 $k_{j}\\leqslant h,j = 1,\\dots ,q$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个引理：不妨设 $k_{1}\\geqslant k_{2}\\geqslant \\dots \\geqslant k_{q}$ ，则 $m_{\\alpha}(\\lambda) = p^{k_1}(\\lambda)$ ，从而 $k_{1} = h$ ，于...",
+        "baseline_chunks": [
+            "1367"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2047"
+        ],
+        "answer_text": "不妨设 $k_{1}\\geqslant k_{2}\\geqslant \\dots \\geqslant k_{q}$ ，则 $m_{\\alpha}(\\lambda) = p^{k_1}(\\lambda)$ ，从而 $k_{1} = h$ ，于是 $m_{1}(\\lambda) =$ $m_{\\alpha}(\\lambda)$ 。\n把 $C|\\langle \\alpha ,C\\alpha ,\\dots ,C^{t - 1}\\alpha \\rangle$ 在 $U_{1}$ 上的限制的特征多项式记作 $f_{1}(\\lambda)$ ，则\n$$\nt = \\deg m _ {\\alpha} (\\lambda) = \\deg m _ {1} (\\lambda) \\leqslant \\deg f _ {1} (\\lambda) = \\dim U _ {1} <   t,\n$$\n矛盾。\n因此 $\\langle \\alpha, C\\alpha, \\dots, C^{t-1}\\alpha \\rangle$ 不能分解成 $C| \\langle \\alpha, C\\alpha, \\dots, C^{t-1}\\alpha \\rangle$ 的非平凡不变子空间的直和。\n由引理1立即得到："
+    },
+    {
+        "query": "请陈述教材中的这个推论：推论2设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换",
+        "baseline_chunks": [
+            "1368"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2048"
+        ],
+        "answer_text": "推论2设 $C$ 是域 $F$ 上有限维线性空间 $W$ 上的线性变换。对于 $\\alpha \\in W$ 且 $\\alpha \\neq 0$ ，如果 $\\alpha$ 的最小多项式 $m_{\\alpha}(\\lambda) = p^{h}(\\lambda)$ ，其中 $p(\\lambda)$ 是域 $F$ 上次数 $r > 1$ 的不可约多项式，那么 $m_{\\alpha}(\\lambda)$ 的友矩阵不能表示成分块对角矩阵。\n证明 假如 $m_{\\alpha}(\\lambda)$ 的友矩阵能表示成分块对角矩阵，根据9.5节的定理3和本节的推论1得， $\\langle \\alpha ,C\\alpha ,\\dots ,C^{t - 1}\\alpha \\rangle$ 能分解成 $C$ 在 $\\langle \\alpha ,C\\alpha ,\\dots ,C^{t - 1}\\alpha \\rangle$ 上的限制的非平凡不变子空间的直和，其中 $t = \\deg m_{\\alpha}(\\lambda) = hr$ 。这与引理1矛盾。因此 $m_{\\alpha}(\\lambda)$ 的友矩阵不能表示成分块对角矩阵。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：于是由（12）、（13）式得 $$ W = \\langle \\alpha , C _ {\\alpha}, \\dots , C ^ {r - 1} \\alpha \\rangle \\oplus \\langle \\xi_ {1}, C \\xi_...",
+        "baseline_chunks": [
+            "1374"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2053"
+        ],
+        "answer_text": "于是由（12）、（13）式得\n$$\nW = \\langle \\alpha , C _ {\\alpha}, \\dots , C ^ {r - 1} \\alpha \\rangle \\oplus \\langle \\xi_ {1}, C \\xi_ {1}, \\dots , C ^ {r - 1} \\xi_ {1} \\rangle \\oplus \\dots \\oplus \\langle \\xi_ {s}, C \\xi_ {s}, \\dots , C ^ {r - 1} \\xi_ {s} \\rangle 。 \\tag {14}\n$$\n由于 $C$ 的最小多项式 $m(\\lambda) = p(\\lambda)$ ，因此根据命题3和推论1得， $W$ 中任一非零向量可以生成 $r$ 维 $C$ - 循环子空间，从而（14）式表明 $W$ 分解成了 $s + 1$ 个 $r$ 维 $C$ - 循环子空间的直和，且 $s + 1 = \\frac{m - r}{r} + 1 = \\frac{m}{r}$ 。\n根据数学归纳法原理，对一切大于或等于 $r$ 的正整数 $m$ （ $r$ 是大于1的正整数），命题成立。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：从而 $p^{h_j - 1}(C)\\xi_j,\\dots ,C^{r - 1}p^{h_j - 1}(C)\\xi_j$ 可以由 $\\xi_{j},C\\xi_{j},\\dots ,C^{h_{j}r - 1}\\xi_{j}$ 线性表出",
+        "baseline_chunks": [
+            "1389"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2066"
+        ],
+        "answer_text": "从而 $p^{h_j - 1}(C)\\xi_j,\\dots ,C^{r - 1}p^{h_j - 1}(C)\\xi_j$ 可以由 $\\xi_{j},C\\xi_{j},\\dots ,C^{h_{j}r - 1}\\xi_{j}$ 线性表出。于是 $p^{h_j - 1}(C)\\xi_j,\\dots ,C^{r - 1}p^{h_j - 1}(C)\\xi_j\\in U$ ，因此\n$$\n\\sum_ {j = 1} ^ {s} \\left[ d _ {j 0} p ^ {h _ {j} - 1} (C) \\xi_ {j} + d _ {j 1} C p ^ {h _ {j} - 1} (C) \\xi_ {j} + \\dots + d _ {j, r - 1} C ^ {r - 1} p ^ {h _ {j} - 1} (C) \\xi_ {j} \\right] \\in U. \\tag {21}\n$$\n由于 $W_{0} \\cap U = 0$ ，因此从(20)和(21)式得\n$$\n\\sum_ {j = 1} ^ {s} \\left[ d _ {j 0} p ^ {h _ {j} - 1} (C) \\xi_ {j} + d _ {j 1} C p ^ {h _ {j} - 1} (C) \\xi_ {j} + \\dots + d _ {j, r - 1} C ^ {r - 1} p ^ {h _ {j} - 1} (C) \\xi_ {j} \\right] = 0. \\tag {22}\n$$\n同理，依次可得\n$$\n\\sum_ {j = 1} ^ {s} \\left[ d _ {j 0} p ^ {h _ {j} - 2} (C) \\xi_ {j} + d _ {j 1} C p ^ {h _ {j} - 2} (C) \\xi_ {j} + \\dots + d _ {j, r - 1} C ^ {r - 1} p ^ {h _ {j} - 2} (C) \\xi_ {j} \\right] = 0,\n$$\n$$\n\\dots \\qquad \\dots \\qquad \\dots\n$$\n$$\n\\sum_ {j = 1} ^ {s} \\left[ d _ {j 0} \\xi_ {j} + d _ {j 1} C \\xi_ {j} + \\dots + d _ {j, r - 1} C ^ {r - 1} \\xi_ {j} \\right] = 0 。 \\tag {23}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个推论：推论4设 $C$ 是域 $F$ 上 $m$ 维线性空间 $W$ 上的线性变换",
+        "baseline_chunks": [
+            "1402"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2076"
+        ],
+        "answer_text": "推论4设 $C$ 是域 $F$ 上 $m$ 维线性空间 $W$ 上的线性变换。如果 $C$ 的最小多项式 $m(\\lambda) = p^l (\\lambda)$ ，其中 $p(\\lambda)$ 是域 $F$ 上次数为 $r$ 的不可约多项式， $l > 1$ ，那么 $C$ 的有理标准形 $C$ 中一定有 $lr$ 级有理块。\n证明 根据定理2， $C$ 中 $lr$ 级有理块的个数 $N(lr) = \\frac{1}{r}\\mathrm{rank}(p^{l - 1}(C))$ 。假如 $\\mathrm{rank}(p^{l - 1}(C)) = 0$ ，则 $p^{l - 1}(C)W = 0$ ，从而 $p^{l - 1}(C) = O$ ，于是 $p^{l - 1}(\\lambda)$ 是 $C$ 的一个零化多项式，这与 $C$ 的最小多项式为 $p^l (\\lambda)$ 矛盾。因此 $\\mathrm{rank}(p^{l - 1}(C)) > 0$ ，从而 $N(lr) > 0$ ，即 $C$ 中一定有 $lr$ 级有理块。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理3设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换，如果 $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 在 $F[\\lambda ]$ 中的标准分解式为 $$ m (\\la...",
+        "baseline_chunks": [
+            "1404"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2078"
+        ],
+        "answer_text": "定理3设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换，如果 $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 在 $F[\\lambda ]$ 中的标准分解式为\n$$\nm (\\lambda) = p _ {1} ^ {l _ {1}} (\\lambda) p _ {2} ^ {l _ {2}} (\\lambda) \\dots p _ {s} ^ {l _ {s}} (\\lambda), \\tag {44}\n$$\n其中 $\\deg p_j(\\lambda) = r_j, j = 1,2,\\dots ,s$ ，那么 $V$ 中存在一个基，使得 $\\mathcal{A}$ 在此基下的矩阵 $C$ 是由有理块组成的分块对角矩阵；\n$C$ 中对应于 $p_j^{l_j}(\\lambda)$ 的有理块的总数 $N_{j}$ 为\n$$\nN _ {j} = \\frac {1}{r _ {j}} [ n - \\operatorname {r a n k} (p _ {j} (\\mathcal {A})) ], \\tag {45}\n$$\n其中 $hr_{j}$ 级有理块的个数 $N_{j}(hr_{j})$ 为\n$$\nN _ {j} \\left(h r _ {j}\\right) = \\frac {1}{r _ {j}} \\left[ \\operatorname {r a n k} \\left(p _ {j} ^ {h - 1} (\\mathcal {A})\\right) + \\operatorname {r a n k} \\left(p _ {j} ^ {h + 1} (\\mathcal {A})\\right) - 2 \\operatorname {r a n k} \\left(p _ {j} ^ {h} (\\mathcal {A})\\right) \\right], \\tag {46}\n$$\n其中 $1 \\leqslant h \\leqslant l_{j}, j = 1,2,\\dots,s$ 。\n这个分块对角矩阵 $C$ 称为 $\\mathcal{A}$ 的有理标准形，除去有理块的排列次序外， $\\mathcal{A}$ 的有理标准形是唯一的。\n证明 从 $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 的标准分解式得\n$$\nV = \\bigoplus_ {j = 1} ^ {s} \\operatorname {K e r} p _ {j} ^ {l _ {j}} (\\mathcal {A}) 。 \\tag {47}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理4设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换",
+        "baseline_chunks": [
+            "1411"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2084"
+        ],
+        "answer_text": "定理4设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的线性变换。\n如果 $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 在 $F[\\lambda]$ 中的标准分解式为\n$$\nm (\\lambda) = \\left(\\lambda - \\lambda_ {1}\\right) ^ {l _ {1}} \\dots \\left(\\lambda - \\lambda_ {s}\\right) ^ {l _ {s}} p _ {1} ^ {k _ {1}} (\\lambda) \\dots p _ {v} ^ {k _ {v}} (\\lambda), \\tag {55}\n$$\n其中 $\\deg p_j(\\lambda) = r_j > 1, j = 1, \\dots, v$ ，那么 $V$ 中存在一个基，使得 $\\mathcal{A}$ 在此基下的矩阵 $C$ 是由Jordan块和有理块组成的分块对角矩阵。\n$C$ 中主对角元为 $\\lambda_i$ 的Jordan块总数 $\\widetilde{N}_i = n - \\operatorname{rank}(\\mathcal{A} - \\lambda_i I)$ ，其中 $t$ 级Jordan块的个数 $\\widetilde{N}_i(t)$ 为\n$$\n\\tilde {N} _ {i} (t) = \\operatorname {r a n k} \\left(\\mathcal {A} - \\lambda_ {i} I\\right) ^ {t - 1} + \\operatorname {r a n k} \\left(\\mathcal {A} - \\lambda_ {i} I\\right) ^ {t + 1} - 2 \\operatorname {r a n k} \\left(\\mathcal {A} - \\lambda_ {i} I\\right) ^ {t}, \\tag {56}\n$$\n$1 \\leqslant t \\leqslant l_{i}, i = 1, \\dots, s; C$ 中对应于 $p_{j}^{k_{j}}(\\lambda)$ 的有理块的总数 $N_{j} = \\frac{1}{r_{j}} [n - \\mathrm{rank}(p_{j}(\\mathcal{A}))]$ , 其中 $hr_{j}$ 级有理块的个数 $N_{j}(hr_{j})$ 为"
+    },
+    {
+        "query": "请陈述教材中的这个推论：推论6 设 $\\mathbf{A}$ 是域 $F$ 上的 $n$ 级矩阵，如果 $\\mathbf{A}$ 的最小多项式 $m(\\lambda)$ 在 $F[\\lambda]$ 中的标准分解式为 $$ m (\\lambda) = \\left(...",
+        "baseline_chunks": [
+            "1410"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2088"
+        ],
+        "answer_text": "推论6 设 $\\mathbf{A}$ 是域 $F$ 上的 $n$ 级矩阵，如果 $\\mathbf{A}$ 的最小多项式 $m(\\lambda)$ 在 $F[\\lambda]$ 中的标准分解式为\n$$\nm (\\lambda) = \\left(\\lambda - \\lambda_ {1}\\right) ^ {l _ {1}} \\dots \\left(\\lambda - \\lambda_ {s}\\right) ^ {l _ {s}} p _ {1} ^ {k _ {1}} (\\lambda) \\dots p _ {v} ^ {k _ {v}} (\\lambda), \\tag {59}\n$$\n其中 $\\deg p_j(\\lambda) = r_j > 1, j = 1, \\dots, v$ ，那么 $\\mathbf{A}$ 相似于一个由Jordan块和有理块组成的分块对角矩阵 $C$ 。\n$C$ 中主对角元为 $\\lambda_i$ 的Jordan块的总数 $\\widetilde{\\mathbf{N}}_i = n - \\mathrm{rank}(\\mathbf{A} - \\lambda_i\\mathbf{I})$ ，其中 $t$ 级Jordan块的个数 $\\widetilde{\\mathbf{N}}_i(t)$ 为\n$$\n\\widetilde {\\boldsymbol {N}} _ {i} (t) = \\operatorname {r a n k} (\\boldsymbol {A} - \\lambda_ {i} \\boldsymbol {I}) ^ {t - 1} + \\operatorname {r a n k} (\\boldsymbol {A} - \\lambda_ {i} \\boldsymbol {I}) ^ {t + 1} - 2 \\operatorname {r a n k} (\\boldsymbol {A} - \\lambda_ {i} \\boldsymbol {I}) ^ {t}, \\tag {60}\n$$\n$1 \\leqslant t \\leqslant l_{i}, i = 1, \\dots, s; C$ 中对应于 $p_{j}^{k_{j}}(\\lambda)$ 的有理块总数 $N_{j} = \\frac{1}{r_{j}}[n - \\operatorname{rank}(p_{j}(\\mathbf{A}))]$ , 其中 $hr_{j}$ 级有理块的个数 $N_{j}(hr_{j})$ 为"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：由于 $G_j$ 是一个 $n_j$ 级有理块，因此根据习题9.6的第12题得， $\\mathrm{C}(G_j) = F[G_j]$ ，而且 $\\dim \\mathrm{C}(G_j) = n_j, j = 1,2,\\dots,s$ ，从...",
+        "baseline_chunks": [
+            "1448"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2123"
+        ],
+        "answer_text": "由于 $G_j$ 是一个 $n_j$ 级有理块，因此根据习题9.6的第12题得， $\\mathrm{C}(G_j) = F[G_j]$ ，而且 $\\dim \\mathrm{C}(G_j) = n_j, j = 1,2,\\dots,s$ ，从而\n$$\n\\boldsymbol {B} _ {j j} \\in F [ \\boldsymbol {G} _ {j} ], \\quad j = 1, 2, \\dots , s 。 \\tag {87}\n$$\n当 $i \\neq j$ 时，已知 $m_{i}(\\lambda)$ 与 $m_{j}(\\lambda)$ 互素，根据习题9.6的第9题得，矩阵方程 $\\mathbf{X}\\mathbf{G}_{j} = \\mathbf{G}_{i}\\mathbf{X}$ 只有零解，因此由（86）式得\n$$\n\\boldsymbol {B} _ {i j} = \\mathbf {0}, \\quad i \\neq j, \\tag {88}\n$$\n从而 $\\pmb{B} = \\mathrm{diag}\\{\\pmb{B}_{11},\\pmb{B}_{22},\\dots ,\\pmb{B}_{ss}\\}$ ，其中 $B_{jj}\\in F[G_j],j = 1,2,\\dots ,s$ 。\n因此 $\\mathrm{C}(\\mathbf{G}) = \\{\\mathbf{B} = \\mathrm{diag}\\{\\mathbf{B}_1,\\mathbf{B}_2,\\dots ,\\mathbf{B}_s\\} |\\mathbf{B}_j\\in F[\\mathbf{G}_j],j = 1,2,\\dots ,s\\}$\n与9.7节例16类似可证：\n$$\n\\mathrm {C} (\\mathbf {G}) \\cong F [ \\mathbf {G} _ {1} ] \\dotplus F [ \\mathbf {G} _ {2} ] \\dotplus \\dots \\dotplus F [ \\mathbf {G} _ {s} ],\n$$\n从而\n$$\n\\begin{array}{l} \\dim \\mathrm {C} (\\mathbf {G}) = \\dim F [ \\mathbf {G} _ {1} ] + \\dim F [ \\mathbf {G} _ {2} ] + \\dots + \\dim F [ \\mathbf {G} _ {s} ] \\\\ = n _ {1} + n _ {2} + \\dots + n _ {s} = n 。 \\\\ \\end{array}\n$$"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：容易验证下述8个矩阵 $$ \\begin{array}{l} \\left( \\begin{array}{c c} \\boldsymbol {I} & \\boldsymbol {0} \\\\ \\boldsymbol {0} & \\boldsym...",
+        "baseline_chunks": [
+            "1454"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2129"
+        ],
+        "answer_text": "容易验证下述8个矩阵\n$$\n\\begin{array}{l} \\left( \\begin{array}{c c} \\boldsymbol {I} & \\boldsymbol {0} \\\\ \\boldsymbol {0} & \\boldsymbol {0} \\end{array} \\right), \\left( \\begin{array}{c c} \\boldsymbol {H} & \\boldsymbol {0} \\\\ \\boldsymbol {0} & \\boldsymbol {0} \\end{array} \\right), \\left( \\begin{array}{c c} \\boldsymbol {0} & \\boldsymbol {I} \\\\ \\boldsymbol {0} & \\boldsymbol {0} \\end{array} \\right), \\left( \\begin{array}{c c} \\boldsymbol {0} & \\boldsymbol {H} \\\\ \\boldsymbol {0} & \\boldsymbol {0} \\end{array} \\right), \\\\ \\left( \\begin{array}{c c} \\mathbf {0} & \\mathbf {0} \\\\ \\mathbf {I} & \\mathbf {0} \\end{array} \\right), \\left( \\begin{array}{c c} \\mathbf {0} & \\mathbf {0} \\\\ \\mathbf {H} & \\mathbf {0} \\end{array} \\right), \\left( \\begin{array}{c c} \\mathbf {0} & \\mathbf {0} \\\\ \\mathbf {0} & \\mathbf {I} \\end{array} \\right), \\left( \\begin{array}{c c} \\mathbf {0} & \\mathbf {0} \\\\ \\mathbf {0} & \\mathbf {H} \\end{array} \\right) \\\\ \\end{array}\n$$\n线性无关，且它们都与 $\\pmb{G}$ 可交换，因此 $\\mathrm{C}(\\mathbf{G})$ 是由这8个矩阵生成的子空间，从而\n$$\n\\dim \\mathrm {C} (\\mathbf {G}) = 8 。\n$$\n点评：例7中的4级矩阵 $\\pmb{G}$ 是由两个相同的2级有理块组成的分块对角矩阵，我们证明了 $\\dim \\mathrm{C}(\\mathbf{G}) = 8$ ，它大于矩阵 $\\pmb{G}$ 的级数4。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例14 域 $F$ 上线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 是半单的当且仅当 $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 能分解成两两不等的不可约多项式的乘积，即 $$ m (\\lambda)...",
+        "baseline_chunks": [
+            "1482"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2153"
+        ],
+        "answer_text": "例14 域 $F$ 上线性空间 $V$ 上的线性变换 $\\mathcal{A}$ 是半单的当且仅当 $\\mathcal{A}$ 的最小多项式 $m(\\lambda)$ 能分解成两两不等的不可约多项式的乘积，即\n$$\nm (\\lambda) = p _ {1} (\\lambda) p _ {2} (\\lambda) \\dots p _ {s} (\\lambda),\n$$\n其中 $p_1(\\lambda), p_2(\\lambda), \\dots, p_s(\\lambda)$ 是域 $F$ 上两两不等的不可约多项式。\n证明 必要性。\n设 $\\mathcal{A}$ 是半单的，设\n$$\nm (\\lambda) = p _ {1} ^ {l _ {1}} (\\lambda) p _ {2} ^ {l _ {2}} (\\lambda) \\dots p _ {s} ^ {l _ {s}} (\\lambda),\n$$\n其中 $p_1(\\lambda), p_2(\\lambda), \\dots, p_s(\\lambda)$ 是域 $F$ 上两两不等的不可约多项式。\n令\n$$\ng (\\lambda) = p _ {1} (\\lambda) p _ {2} (\\lambda) \\dots p _ {s} (\\lambda),\n$$\n容易看出 $g(\\mathcal{A})$ 是幂零变换，根据例13得， $g(\\mathcal{A}) = O$ 。\n于是 $g(\\lambda)$ 是 $\\mathcal{A}$ 的一个零化多项式，从而 $m(\\lambda) \\mid g(\\lambda)$ 。\n又 $g(\\lambda) \\mid m(\\lambda)$ ，因此 $m(\\lambda) = g(\\lambda)$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例7设 $V$ 是域 $F$ 上的 $_n$ 维线性空间， $\\operatorname {char}F = 0$ ",
+        "baseline_chunks": [
+            "1512"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2196"
+        ],
+        "answer_text": "例7设 $V$ 是域 $F$ 上的 $_n$ 维线性空间， $\\operatorname {char}F = 0$ 。在 $V^{*}$ 中定义乘法运算如下：\n$$\n(f g) \\alpha = f (\\alpha) g (\\alpha), \\quad \\forall \\alpha \\in V _ {\\circ} \\tag {26}\n$$\n证明： $V^{*}$ 对于加法、纯量乘法和乘法成为域 $F$ 上的一个代数，并且 $V^{*}$ 没有非零的零因子，即如果 $fg = 0$ ，那么 $f = 0$ 或 $g = 0$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例11 设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的一个线性变换",
+        "baseline_chunks": [
+            "1522"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2207"
+        ],
+        "answer_text": "例11 设 $\\mathcal{A}$ 是域 $F$ 上 $n$ 维线性空间 $V$ 上的一个线性变换。\n（1）证明：对于 $f\\in V^{*}$ ，有 $f\\mathcal{A}\\in V^{*}$\n（2）定义 $V^{*}$ 到自身的一个映射 $\\mathcal{A}^*$ 为 $f\\longmapsto f\\mathcal{A}$ ，证明： $\\mathcal{A}^*$ 是 $V^{*}$ 上的一个线性变换；\n（3）设 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 是 $V$ 的一个基， $V^{*}$ 中相应的对偶基为 $f_{1},f_{2},\\dots ,f_{n},\\mathcal{A}$ 在基 $\\alpha_{1}$ $\\alpha_{2},\\dots ,\\alpha_{n}$ 下的矩阵为 $\\mathbf{A}$ 。证明： $\\mathcal{A}^*$ 在基 $f_{1},f_{2},\\dots ,f_{n}$ 下的矩阵为 $\\mathbf{A}'$ （把 $\\mathcal{A}^*$ 称为 $\\mathcal{A}$ 的转置映射或者 $\\mathcal{A}$ 的对偶映射）。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例15 设 $V$ 是域 $F$ 上的 $n$ 维线性空间, $\\operatorname{char} F = 0$ ",
+        "baseline_chunks": [
+            "1530"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2218"
+        ],
+        "answer_text": "例15 设 $V$ 是域 $F$ 上的 $n$ 维线性空间, $\\operatorname{char} F = 0$ 。设 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{s}$ 是 $V$ 中非零向量。证明: 存在 $f \\in V^{*}$ , 使得 $f(\\alpha_{i}) \\neq 0, i = 1, 2, \\dots, s$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：* 例17 设 $V$ 是域 $F$ 上 $n$ 维线性空间, $W_{1}, W_{2}$ 是 $V$ 的子空间, $W_{1}', W_{2}'$ 的含义同例16",
+        "baseline_chunks": [
+            "1533"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2223"
+        ],
+        "answer_text": "* 例17 设 $V$ 是域 $F$ 上 $n$ 维线性空间, $W_{1}, W_{2}$ 是 $V$ 的子空间, $W_{1}', W_{2}'$ 的含义同例16。证明:\n$$\n\\left(W _ {1} + W _ {2}\\right) ^ {\\prime} = W _ {1} ^ {\\prime} \\cap W _ {2} ^ {\\prime}, \\quad \\left(W _ {1} \\cap W _ {2}\\right) ^ {\\prime} = W _ {1} ^ {\\prime} + W _ {2} ^ {\\prime} 。\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理3的意义之一在于可简化计算对称双线性函数 $f$ 在任意一对向量上的函数值",
+        "baseline_chunks": [
+            "1584"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2290"
+        ],
+        "answer_text": "定理3的意义之一在于可简化计算对称双线性函数 $f$ 在任意一对向量上的函数值。由于一定存在 $V$ 的一个基 $\\eta_1, \\eta_2, \\dots, \\eta_n$ ，使得 $f$ 在此基下的度量矩阵为对角矩阵 $\\pmb{D} = \\mathrm{diag}\\{d_1, d_2, \\dots, d_n\\}$ ，从而 $\\forall \\alpha, \\beta \\in V$ 。设\n$$\n\\alpha = \\left(\\eta_ {1}, \\eta_ {2}, \\dots , \\eta_ {n}\\right) x, \\quad \\beta = \\left(\\eta_ {1}, \\eta_ {2}, \\dots , \\eta_ {n}\\right) y,\n$$\n其中 $x = (x_{1},x_{2},\\dots ,x_{n})^{\\prime},y = (y_{1},y_{2},\\dots ,y_{n})^{\\prime}$ ，则\n$$\nf (\\alpha , \\beta) = x ^ {\\prime} D y = d _ {1} x _ {1} y _ {1} + d _ {2} x _ {2} y _ {2} + \\dots + d _ {n} x _ {n} y _ {n} 。 \\tag {15}\n$$\n现在来讨论斜对称双线性函数 $f$ 的度量矩阵具有什么样的最简单形式。\n设 $f$ 是域 $F$ 上线性空间 $V$ 上的一个斜对称双线性函数, 则 $\\forall \\alpha \\in V$ , 有\n$$\nf (\\alpha , \\alpha) = - f (\\alpha , \\alpha),\n$$\n从而有 $2f(\\alpha, \\alpha) = 0$ 。当 $\\operatorname{char} F \\neq 2$ 时，得出： $\\forall \\alpha \\in V$ ，有 $f(\\alpha, \\alpha) = 0$ 。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理5 设 $V$ 是特征不为2的域 $F$ 上的一个线性空间， $q$ 是 $V$ 上的一个二次函数，则存在 $V$ 上唯一的对称双线性函数 $f$ ，使得 $$ f (\\alpha , \\alpha) = q (\\alpha), \\qu...",
+        "baseline_chunks": [
+            "1590"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2297"
+        ],
+        "answer_text": "定理5 设 $V$ 是特征不为2的域 $F$ 上的一个线性空间， $q$ 是 $V$ 上的一个二次函数，则存在 $V$ 上唯一的对称双线性函数 $f$ ，使得\n$$\nf (\\alpha , \\alpha) = q (\\alpha), \\quad \\forall \\alpha \\in V _ {\\circ} \\tag {27}\n$$"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理9设 $V$ 是域 $F$ 上 $n$ 维线性空间， $V$ 中取一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ ，它在 $V^{*}$ 中的对偶基为 $f_{1},f_{2},\\dots ,...",
+        "baseline_chunks": [
+            "1616"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2324"
+        ],
+        "answer_text": "定理9设 $V$ 是域 $F$ 上 $n$ 维线性空间， $V$ 中取一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ ，它在 $V^{*}$ 中的对偶基为 $f_{1},f_{2},\\dots ,f_{n}$ ，则 $\\{f_i\\otimes f_j|i,j = 1,2,\\dots ,n\\}$ 是 $T_{2}(V)$ 的一个基。\n设 $V$ 上的双线性函数 $f$ 在 $V$ 的基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的度量矩阵为 $\\mathbf{A} = (a_{ij})$ ，则 $f$ 在 $T_{2}(V)$ 的基 $f_{1}\\otimes f_{1}$ $f_{1}\\otimes f_{2},\\dots ,f_{1}\\otimes f_{n},\\dots ,f_{n}\\otimes f_{1},\\dots ,f_{n}\\otimes f_{n}$ 下的坐标为\n$$\n\\left(a _ {1 1}, a _ {1 2}, \\dots , a _ {1 n}, a _ {2 1}, \\dots , a _ {2 n}, \\dots , a _ {n 1}, \\dots , a _ {n n}\\right) ^ {\\prime}, \\tag {68}\n$$\n即 $f = \\sum_{i = 1}^{n}\\sum_{j = 1}^{n}a_{ij}(f_i\\otimes f_j)$ 。\n(69)\n设 $f$ 是域 $F$ 上线性空间 $V$ 上的一个双线性函数， $V^{*}$ 的子空间 $\\langle \\alpha_{L},\\beta_{R}|\\alpha ,\\beta \\in V\\rangle$ 称为 $f$ 的秩空间，它的维数称为 $f$ 的秩，记作 $\\operatorname {rank}f$ 。\n下面来求 $f$ 的秩，并且讨论它与 $f$ 的矩阵秩有什么关系。\n设 $\\xi_1, \\xi_2, \\dots, \\xi_r$ 是 $V$ 上的一组线性函数，如果 $V$ 上的双线性函数 $f$ 能表示成\n$$\nf = \\sum_ {i = 1} ^ {r} \\sum_ {j = 1} ^ {r} b _ {i j} \\xi_ {i} \\otimes \\xi_ {j}, \\tag {70}\n$$"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例22 设 $A, B$ 都是特征不为2的域 $F$ 上的 $n$ 级对称矩阵，证明：若存在 $\\lambda_0 \\in F$ ，使得 $A + \\lambda_0 B$ 可逆且 $(A + \\lambda_0 B)^{-1} B$ 可对...",
+        "baseline_chunks": [
+            "1694"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2421"
+        ],
+        "answer_text": "例22 设 $A, B$ 都是特征不为2的域 $F$ 上的 $n$ 级对称矩阵，证明：若存在 $\\lambda_0 \\in F$ ，使得 $A + \\lambda_0 B$ 可逆且 $(A + \\lambda_0 B)^{-1} B$ 可对角化，则 $A$ 与 $B$ 可一齐合同对角化；若存在 $\\lambda_0 \\in F$ ，使得 $A + \\lambda_0 B$ 可逆且 $(A + \\lambda_0 B)^{-1} B$ 不可对角化，则 $A$ 与 $B$ 不能一齐合同对角化。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例3 在实数域上的线性空间 $C[a,b]$ 中，令 $$ (f, g) := \\int_ {a} ^ {b} f (x) g (x) \\mathrm {d} x, \\tag {4} $$ 根据10.1节内容精华的例4， $(f,g)$ 是...",
+        "baseline_chunks": [
+            "1707"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2449"
+        ],
+        "answer_text": "例3 在实数域上的线性空间 $C[a,b]$ 中，令\n$$\n(f, g) := \\int_ {a} ^ {b} f (x) g (x) \\mathrm {d} x, \\tag {4}\n$$\n根据10.1节内容精华的例4， $(f,g)$ 是 $C[a,b]$ 上的一个双线性函数，显然它是对称的。又由于对任意 $f(x)\\in C[a,b]$ ，有\n$$\n(f, f) = \\int_ {a} ^ {b} [ f (x) ] ^ {2} d x \\geqslant 0,\n$$\n等号成立当且仅当 $f = 0$ ，因此 $(f, g)$ 是正定的，从而它是 $C[a, b]$ 上的一个内积， $C[a, b]$ 对于这个内积成为一个实内积空间。"
+    },
+    {
+        "query": "请陈述教材中的这个推论：推论1 对于任意两组实数 $a_1, a_2, \\dots, a_n$ 与 $b_1, b_2, \\dots, b_n$ ，有 $$ \\left| a _ {1} b _ {1} + a _ {2} b _ {2} + \\dots + a...",
+        "baseline_chunks": [
+            "1710"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2454"
+        ],
+        "answer_text": "推论1 对于任意两组实数 $a_1, a_2, \\dots, a_n$ 与 $b_1, b_2, \\dots, b_n$ ，有\n$$\n\\left| a _ {1} b _ {1} + a _ {2} b _ {2} + \\dots + a _ {n} b _ {n} \\right| \\leqslant \\sqrt {a _ {1} ^ {2} + a _ {2} ^ {2} + \\cdots + a _ {n} ^ {2}} \\sqrt {b _ {1} ^ {2} + b _ {2} ^ {2} + \\cdots + b _ {n} ^ {2}}, \\tag {8}\n$$\n等号成立当且仅当 $(a_{1}, a_{2}, \\dots, a_{n})$ 与 $(b_{1}, b_{2}, \\dots, b_{n})$ 线性相关，(8)式是Cauchy不等式。"
+    },
+    {
+        "query": "请说明教材中的这个定义：由于在欧几里得空间 $V$ 中指定了唯一的一个内积，因此把这个内积在 $V$ 的一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的度量矩阵也称为 $\\alpha_{1},\\alpha_{2},\\...",
+        "baseline_chunks": [
+            "1717"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2472"
+        ],
+        "answer_text": "由于在欧几里得空间 $V$ 中指定了唯一的一个内积，因此把这个内积在 $V$ 的一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的度量矩阵也称为 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 的度量矩阵。\n采用“度量矩阵”这个术语的原因是：若知道了内积在 $V$ 的一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的度量矩阵为 $\\mathbf{A}$ ，则可以计算 $V$ 中任意两个向量 $\\alpha$ 与 $\\beta$ 的内积 $(\\alpha ,\\beta) = x^{\\prime}Ay$ ，其中 $x,y$ 分别是 $\\alpha ,\\beta$ 在基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 下的坐标；\n而利用内积可以计算向量的长度、两个非零向量的夹角、两个向量之间的距离，以及判断两个向量是否垂直等，即利用内积可以解决度量问题，因此把 $\\mathbf{A}$ 称为“度量矩阵”。\n在 $n$ 维欧几里得空间 $V$ 中采用标准正交基有下列优点："
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题6设 $\\eta_1,\\eta_2,\\dots ,\\eta_n$ 是 $n$ 维欧几里得空间 $V$ 的一个标准正交基，则对于任意 $\\alpha \\in V$ ，有 $$ \\alpha = \\sum_ {i = 1} ^ {n} (\\...",
+        "baseline_chunks": [
+            "1719"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2474"
+        ],
+        "answer_text": "命题6设 $\\eta_1,\\eta_2,\\dots ,\\eta_n$ 是 $n$ 维欧几里得空间 $V$ 的一个标准正交基，则对于任意 $\\alpha \\in V$ ，有\n$$\n\\alpha = \\sum_ {i = 1} ^ {n} (\\alpha , \\eta_ {i}) \\eta_ {i}, \\tag {22}\n$$\n即 $\\alpha$ 在标准正交基 $\\eta_1, \\eta_2, \\dots, \\eta_n$ 下的坐标的第 $i$ 个分量等于 $(\\alpha, \\eta_i), i = 1, 2, \\dots, n$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例3 设 $V$ 是 $n$ 维实线性空间, $V$ 中取一个基 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{n}$ ",
+        "baseline_chunks": [
+            "1733"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2497"
+        ],
+        "answer_text": "例3 设 $V$ 是 $n$ 维实线性空间, $V$ 中取一个基 $\\alpha_{1}, \\alpha_{2}, \\dots, \\alpha_{n}$ 。对于 $V$ 中任意两个向量 $\\alpha = \\sum_{i=1}^{n} x_{i} \\alpha_{i}, \\beta = \\sum_{i=1}^{n} y_{i} \\alpha_{i}$ , 规定\n$$\n(\\alpha , \\beta) = x _ {1} y _ {1} + x _ {2} y _ {2} + \\dots + x _ {n} y _ {n}, \\tag {25}\n$$\n证明：（1）（，）是 $V$ 上的一个内积；\n（2）对于 $V$ 中任意一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ ，存在 $V$ 上唯一的一个内积（，），使得\n$$\n\\left(\\alpha_ {i}, \\alpha_ {j}\\right) = \\delta_ {i j}, \\quad i, j = 1, 2, \\dots , n 。\n$$"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例8设 $V$ 是一个 $n$ 维欧几里得空间， $V$ 中取一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ ",
+        "baseline_chunks": [
+            "1740"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2507"
+        ],
+        "answer_text": "例8设 $V$ 是一个 $n$ 维欧几里得空间， $V$ 中取一个基 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{n}$ 。设 $c_{1},c_{2},\\dots ,c_{n}$ 是任意给定的一组实数。证明： $V$ 中存在唯一的一个向量 $\\alpha$ ，使得\n$$\n(\\alpha , \\alpha_ {j}) = c _ {j}, \\quad j = 1, 2, \\dots , n 。\n$$"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例10 设 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{m}$ 是 $n$ 维欧几里得空间 $V$ 的一组向量",
+        "baseline_chunks": [
+            "1743"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2512"
+        ],
+        "answer_text": "例10 设 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{m}$ 是 $n$ 维欧几里得空间 $V$ 的一组向量。令\n$$\n\\mathbf {A} = \\left( \\begin{array}{c c c c} \\left(\\alpha_ {1}, \\alpha_ {1}\\right) & \\left(\\alpha_ {1}, \\alpha_ {2}\\right) & \\dots & \\left(\\alpha_ {1}, \\alpha_ {m}\\right) \\\\ \\left(\\alpha_ {2}, \\alpha_ {1}\\right) & \\left(\\alpha_ {2}, \\alpha_ {2}\\right) & \\dots & \\left(\\alpha_ {2}, \\alpha_ {m}\\right) \\\\ \\vdots & \\vdots & & \\vdots \\\\ \\left(\\alpha_ {m}, \\alpha_ {1}\\right) & \\left(\\alpha_ {m}, \\alpha_ {2}\\right) & \\dots & \\left(\\alpha_ {m}, \\alpha_ {m}\\right) \\end{array} \\right), \\tag {32}\n$$\n称 $\\mathbf{A}$ 是向量组 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{m}$ 的Gram矩阵，记作 $G(\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{m})$ ，把 $|\\mathbf{A}|$ 称为这个向量组的Gram行列式。证明： $\\left|G(\\alpha_1,\\alpha_2,\\dots ,\\alpha_m)\\right|\\geqslant 0$ ，等号成立当且仅当 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{m}$ 线性相关。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：由于 $$ \\operatorname {r a n k} \\left(\\boldsymbol {A} ^ {\\prime} \\boldsymbol {A}, \\boldsymbol {A} ^ {\\prime} \\boldsymbol {...",
+        "baseline_chunks": [
+            "1769"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2555"
+        ],
+        "answer_text": "由于\n$$\n\\operatorname {r a n k} \\left(\\boldsymbol {A} ^ {\\prime} \\boldsymbol {A}, \\boldsymbol {A} ^ {\\prime} \\boldsymbol {\\beta}\\right) = \\operatorname {r a n k} \\left[ \\boldsymbol {A} ^ {\\prime} (\\boldsymbol {A}, \\boldsymbol {\\beta}) \\right] \\leqslant \\operatorname {r a n k} \\left(\\boldsymbol {A} ^ {\\prime}\\right) = \\operatorname {r a n k} \\left(\\boldsymbol {A} ^ {\\prime} \\boldsymbol {A}\\right),\n$$\n$$\n\\operatorname {r a n k} \\left(A ^ {\\prime} A, A ^ {\\prime} \\boldsymbol {\\beta}\\right) \\geqslant \\operatorname {r a n k} \\left(A ^ {\\prime} A\\right),\n$$\n因此 $\\operatorname{rank}(\\mathbf{A}'\\mathbf{A}, \\mathbf{A}'\\boldsymbol{\\beta}) = \\operatorname{rank}(\\mathbf{A}'\\mathbf{A})$ ，从而线性方程组\n$$\n\\boldsymbol {A} ^ {\\prime} \\boldsymbol {A} \\boldsymbol {x} = \\boldsymbol {A} ^ {\\prime} \\boldsymbol {\\beta} \\tag {13}\n$$\n一定有解。这样我们就把求线性方程组 $Ax = \\beta$ 最小二乘解的问题归结为求线性方程组 $(A^{\\prime}A)x = A^{\\prime}\\beta$ 的解。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题10 $n$ 维欧几里得空间 $V$ 上的线性变换 $\\mathcal{A}$ 是对称变换当且仅当 $\\mathcal{A}$ 在 $V$ 的任意一个标准正交基下的矩阵是对称矩阵",
+        "baseline_chunks": [
+            "1809"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2640"
+        ],
+        "answer_text": "命题10 $n$ 维欧几里得空间 $V$ 上的线性变换 $\\mathcal{A}$ 是对称变换当且仅当 $\\mathcal{A}$ 在 $V$ 的任意一个标准正交基下的矩阵是对称矩阵。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例7设 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{m}$ 和 $\\beta_{1},\\beta_{2},\\dots ,\\beta_{m}$ 是 $n$ 维欧几里得空间 $V$ 的两个向量组",
+        "baseline_chunks": [
+            "1821"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2660"
+        ],
+        "answer_text": "例7设 $\\alpha_{1},\\alpha_{2},\\dots ,\\alpha_{m}$ 和 $\\beta_{1},\\beta_{2},\\dots ,\\beta_{m}$ 是 $n$ 维欧几里得空间 $V$ 的两个向量组。证明：存在 $V$ 上的一个正交变换 $\\mathcal{A}$ 使得 $\\mathcal{A}\\alpha_{i} = \\beta_{i}(i = 1,2,\\dots ,m)$ 的充分必要条件是 $(\\alpha_{i},\\alpha_{j}) = (\\beta_{i},\\beta_{j}),i,j = 1,2,\\dots ,m$ ，即\n$$\n\\mathbf {G} \\left(\\alpha_ {1}, \\alpha_ {2}, \\dots , \\alpha_ {m}\\right) = \\mathbf {G} \\left(\\beta_ {1}, \\beta_ {2}, \\dots , \\beta_ {m}\\right) 。 \\tag {9}\n$$"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例25 设 $\\mathcal{P}_1$ 和 $\\mathcal{P}_2$ 分别是实内积空间 $V$ 在子空间 $U_1$ 和 $U_2$ 上的正交投影，证明： $\\mathcal{P}_1 + \\mathcal{P}_2$ 是正交投影...",
+        "baseline_chunks": [
+            "1873"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2721"
+        ],
+        "answer_text": "例25 设 $\\mathcal{P}_1$ 和 $\\mathcal{P}_2$ 分别是实内积空间 $V$ 在子空间 $U_1$ 和 $U_2$ 上的正交投影，证明： $\\mathcal{P}_1 + \\mathcal{P}_2$ 是正交投影当且仅当 $U_1$ 和 $U_2$ 是互相正交的；且此时 $\\mathcal{P}_1 + \\mathcal{P}_2$ 是 $V$ 在 $U_1 \\oplus U_2$ 上的正交投影。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题6 $n$ 维酉空间 $V$ 上的线性变换 $\\mathcal{A}$ 是酉变换 $\\Longleftrightarrow \\mathcal{A}$ 把 $V$ 的标准正交基映成标准正交基 $\\Longleftrightarrow \\m...",
+        "baseline_chunks": [
+            "1913"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2810"
+        ],
+        "answer_text": "命题6 $n$ 维酉空间 $V$ 上的线性变换 $\\mathcal{A}$ 是酉变换\n$\\Longleftrightarrow \\mathcal{A}$ 把 $V$ 的标准正交基映成标准正交基\n$\\Longleftrightarrow \\mathcal{A}$ 在 $V$ 的标准正交基下的矩阵是酉矩阵。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题8 $n$ 维酉空间 $V$ 上的线性变换 $\\mathcal{A}$ 是Hermite变换当且仅当 $\\mathcal{A}$ 在 $V$ 的任意一个标准正交基下的矩阵 $\\mathbf{A}$ 满足 $$ \\boldsymbol {...",
+        "baseline_chunks": [
+            "1914"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2815"
+        ],
+        "answer_text": "命题8 $n$ 维酉空间 $V$ 上的线性变换 $\\mathcal{A}$ 是Hermite变换当且仅当 $\\mathcal{A}$ 在 $V$ 的任意一个标准正交基下的矩阵 $\\mathbf{A}$ 满足\n$$\n\\boldsymbol {A} ^ {*} = \\boldsymbol {A}, \\tag {27}\n$$\n满足 $A^{*} = A$ 的 $_n$ 级复矩阵 $\\mathbf{A}$ 称为Hermite矩阵或自伴矩阵。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理17 任一 $n$ 级Hermite矩阵都酉相似于一个实对角矩阵",
+        "baseline_chunks": [
+            "1935"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "2847"
+        ],
+        "answer_text": "定理17 任一 $n$ 级Hermite矩阵都酉相似于一个实对角矩阵。\n从上面看到，由于引进了正规变换和正规矩阵的概念，因此统一、简便地解决了酉矩阵和Hermite矩阵在酉相似下的标准形问题。"
+    },
+    {
+        "query": "请陈述教材中的这个定理：命题2 设 $\\operatorname{char} F \\neq 2$ ，若正交空间 $(V, f)$ 是全迷向的，则 $f = 0$ ",
+        "baseline_chunks": [
+            "2070"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3055"
+        ],
+        "answer_text": "命题2 设 $\\operatorname{char} F \\neq 2$ ，若正交空间 $(V, f)$ 是全迷向的，则 $f = 0$ 。\n证明 任取 $\\alpha, \\beta \\in V$ ，由于 $V$ 全迷向，因此\n$$\n0 = f (\\boldsymbol {\\alpha} + \\boldsymbol {\\beta}, \\boldsymbol {\\alpha} + \\boldsymbol {\\beta}) = f (\\boldsymbol {\\alpha}, \\boldsymbol {\\alpha}) + 2 f (\\boldsymbol {\\alpha}, \\boldsymbol {\\beta}) + f (\\boldsymbol {\\beta}, \\boldsymbol {\\beta}) = 2 f (\\boldsymbol {\\alpha}, \\boldsymbol {\\beta}) 。\n$$\n由于 $\\operatorname{char} F \\neq 2$ ，因此 $f(\\pmb{\\alpha}, \\pmb{\\beta}) = 0$ ，从而 $f = 0$ 。\n设 $(V, f)$ 是一个正交空间， $W$ 是 $V$ 的一个线性子空间，显然 $f|W$ 是 $W$ 上的一个对称双线性函数，从而 $(W, f|W)$ 也是一个正交空间，称它是 $(V, f)$ 的一个子空间。值得注意的是：即使 $(V, f)$ 是正则的，其子空间 $(W, f|W)$ 也有可能是非正则的。例如，在上述 $(\\mathbf{R}^4, f)$ 中，设 $\\alpha = (1, 1, 0, 0)'$ ，令 $W = \\langle \\alpha \\rangle$ ，则对任意 $k \\in \\mathbb{R}$ ，有\n$$\nf (\\boldsymbol {\\alpha}, k \\boldsymbol {\\alpha}) = k f (\\boldsymbol {\\alpha}, \\boldsymbol {\\alpha}) = 0,\n$$\n于是 $\\alpha \\in \\operatorname{rad} W$ ，从而 $f|W$ 是退化的，因此 $(W, f|W)$ 是非正则的。进一步，对任意 $k \\in \\mathbf{R}$ ，有\n$$\nf (k \\boldsymbol {\\alpha}, k \\boldsymbol {\\alpha}) = k ^ {2} f (\\boldsymbol {\\alpha}, \\boldsymbol {\\alpha}) = 0,\n$$\n因此 $(W, f|W)$ 是全迷向的。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例如， $\\mathbf{R}^2$ 中，对于 $\\pmb{\\alpha} = (x_{1}, x_{2})'$ ， $\\pmb{\\beta} = (y_{1}, y_{2})'$ ，规定 $$ f (\\boldsymbol {\\alpha...",
+        "baseline_chunks": [
+            "2086"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3079"
+        ],
+        "answer_text": "例如， $\\mathbf{R}^2$ 中，对于 $\\pmb{\\alpha} = (x_{1}, x_{2})'$ ， $\\pmb{\\beta} = (y_{1}, y_{2})'$ ，规定\n$$\nf (\\boldsymbol {\\alpha}, \\boldsymbol {\\beta}) := x _ {1} y _ {2} - x _ {2} y _ {1}, \\tag {25}\n$$\n显然， $f$ 是 $\\mathbf{R}^2$ 上的一个非退化斜对称双线性函数，于是 $(\\mathbf{R}^2, f)$ 成为一个辛空间，且是正则的。\n与正交空间一样，辛空间中有向量的正交、子空间的正交、非空子集的正交补、迷向向量、迷向子空间等概念，且任一非空子集的正交补是子空间。由于 $\\operatorname{char} F \\neq 2$ ，因此由斜对称双线性函数的定义立即得出： $f(\\alpha, \\alpha) = 0, \\forall \\alpha \\in V$ ，从而辛空间 $(V, f)$ 中每个非零向量都是迷向向量。因此辛空间是全迷向的。\n设 $W$ 是辛空间 $(V,f)$ 的一个子空间。若 $W\\subseteq W^{\\perp}$ ，则 $W$ 称为 $(V,f)$ 的迷向子空间；若 $W = W^{\\perp}$ ，则 $W$ 称为 $(V,f)$ 的拉格朗日子空间；若 $f|W$ 是非退化的（它等价于 $W\\cap W^{\\perp} = 0$ ），则称 $W$ 是 $(V,f)$ 的正则子空间。\n从10.1节的定理4立即得出："
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理12 设 $(V, f)$ 是域 $F$ 上的辛空间， $W$ 是 $V$ 的有限维非平凡子空间，则 $$ V = W \\oplus W ^ {\\perp} \\tag {29} $$ 的充分必要条件为 $W$ 是正则的子空间",
+        "baseline_chunks": [
+            "2089"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3084"
+        ],
+        "answer_text": "定理12 设 $(V, f)$ 是域 $F$ 上的辛空间， $W$ 是 $V$ 的有限维非平凡子空间，则\n$$\nV = W \\oplus W ^ {\\perp} \\tag {29}\n$$\n的充分必要条件为 $W$ 是正则的子空间。\n证明 根据10.1节的例9立即得到。\n从定理12和定理10立即得到："
+    },
+    {
+        "query": "请陈述教材中的这个推论：推论5 域 $F$ 上的 $n$ 级矩阵 $(n = 2r)\\pmb{B}$ 如果是辛矩阵，那么 $|\\pmb {B}| = 1$ 或-1",
+        "baseline_chunks": [
+            "2093"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3093"
+        ],
+        "answer_text": "推论5 域 $F$ 上的 $n$ 级矩阵 $(n = 2r)\\pmb{B}$ 如果是辛矩阵，那么 $|\\pmb {B}| = 1$ 或-1。\n证明设 $\\pmb{B}$ 是辛矩阵，则 $|\\pmb{B}'\\pmb{A}\\pmb{B}| = |\\pmb{A}|$ 。\n由于 $|\\mathbf{A}| = 1$ ，因此 $|\\pmb{B}|^2 = 1$ ，从而 $|\\pmb{B}| = \\pm 1$ 。\n下面我们将进一步证明辛矩阵的行列式一定等于1。\n设 $F_{1}$ 是 $F$ 的最小子域，考虑域 $F_{1}$ 上 $n^2$ 元多项式环 $F_{1}[x_{11}, x_{12}, \\dots, x_{1n}, \\dots, x_{n1}, x_{n2}, \\dots, x_{nn}]$ 上的斜对称矩阵 $\\pmb{G}$ ：\n$$\n\\mathbf {G} = \\left( \\begin{array}{c c c c c} 0 & x _ {1 2} & x _ {1 3} & \\dots & x _ {1 n} \\\\ - x _ {1 2} & 0 & x _ {2 3} & \\dots & x _ {2 n} \\\\ \\vdots & \\vdots & \\vdots & & \\vdots \\\\ - x _ {1 n} & - x _ {2 n} & - x _ {3 n} & \\dots & 0 \\end{array} \\right), \\tag {34}\n$$\n用 $E$ 表示 $n^2$ 元分式域，则 $\\pmb{G}$ 也可看成是域 $E$ 上的矩阵。\n由于 $\\operatorname{char} F \\neq 2$ ，因此 $\\operatorname{char} F_1 \\neq 2$ ，从而 $\\operatorname{char} E \\neq 2$ 。\n于是存在 $f(x_{12}, x_{13}, \\dots, x_{1n}, \\dots, x_{n-1,n}) \\in E$ ，使得\n$$\n\\det (\\mathbf {G}) = f ^ {2} \\left(x _ {1 2}, x _ {1 3}, \\dots , x _ {1 n}, \\dots , x _ {n - 1, n}\\right) 。 \\tag {35}\n$$\n设"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例2设 $(V,f)$ 是特征不为2的域 $F$ 上的 $n$ 维正交空间， $W$ 是它的一个正则子空间",
+        "baseline_chunks": [
+            "2103"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3102"
+        ],
+        "answer_text": "例2设 $(V,f)$ 是特征不为2的域 $F$ 上的 $n$ 维正交空间， $W$ 是它的一个正则子空间。证明：存在平行于 $W^{\\perp}$ 在 $W$ 上的投影 $\\mathcal{P}$ ，且 $\\operatorname{Im} \\mathcal{P} = W$ ， $\\operatorname{Ker} \\mathcal{P} = W^{\\perp}$ 。称 $\\mathcal{P}$ 是 $V$ 在 $W$ 上的正交投影。\n证明 由于 $W$ 是 $(V, f)$ 的一个正则子空间，因此根据定理3得 $V = W \\oplus W^{\\perp}$ ，从而存在平行于 $W^{\\perp}$ 在 $W$ 上的投影 $\\mathcal{P}$ 。根据9.2节推论2得， $\\operatorname{Im} \\mathcal{P} = W$ ， $\\operatorname{Ker} \\mathcal{P} = W^{\\perp}$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例4条件同例3，令 $$ \\mathcal {G} = \\mathcal {I} - 2 \\mathcal {P}, \\tag {46} $$ 证明： $\\mathcal{G}$ 是 $(V, f)$ 上的第二类正交变换，称 $\\mathc...",
+        "baseline_chunks": [
+            "2104"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3104"
+        ],
+        "answer_text": "例4条件同例3，令\n$$\n\\mathcal {G} = \\mathcal {I} - 2 \\mathcal {P}, \\tag {46}\n$$\n证明： $\\mathcal{G}$ 是 $(V, f)$ 上的第二类正交变换，称 $\\mathcal{G}$ 是关于超平面 $\\langle \\eta \\rangle^{\\perp}$ 的反射。\n证明 显然 $G$ 是 $V$ 上的一个线性变换。由于 $(\\langle \\eta \\rangle^{\\perp}, f| \\langle \\eta \\rangle^{\\perp})$ 是正交空间，因此在 $\\langle \\eta \\rangle^{\\perp}$ 中存在一个正交基 $\\eta_{2}, \\dots, \\eta_{n}$ ，从而 $\\eta, \\eta_{2}, \\dots, \\eta_{n}$ 是 $(V, f)$ 的一个正交基。\n$$\nG \\eta = I \\eta - 2 P \\eta = \\eta - 2 \\eta = - \\eta ,\n$$\n$$\nG \\eta_ {i} = I \\eta_ {i} - 2 P \\eta_ {i} = \\eta_ {i}, \\quad i = 2, 3, \\dots , n,\n$$\n于是 $\\mathcal{G}$ 在 $(V,f)$ 的正交基 $\\eta ,\\eta_{2},\\dots ,\\eta_{n}$ 下的矩阵 $\\pmb{G}$ 为\n$$\n\\mathbf {G} = \\operatorname {d i a g} \\{- 1, 1, \\dots , 1 \\} 。\n$$\n$f$ 在正交基 $\\eta, \\eta_2, \\dots, \\eta_n$ 下的度量矩阵 $A$ 为\n$$\n\\boldsymbol {A} = \\operatorname {d i a g} \\left\\{d _ {1}, d _ {2}, \\dots , d _ {n} \\right\\},\n$$\n其中 $d_{1} = f(\\eta ,\\eta),d_{i} = f(\\eta_{i},\\eta_{i}),i = 2,3,\\dots ,n$ 。由于\n$$\n\\mathbf {G} ^ {\\prime} \\mathbf {A} \\mathbf {G} = \\mathbf {G} \\mathbf {A} \\mathbf {G} = \\mathbf {A} \\mathbf {G} ^ {2} = \\mathbf {A} \\mathbf {I} = \\mathbf {A},\n$$\n因此 $\\mathcal{G}$ 是 $(V,f)$ 上的正交变换。由于 $|\\pmb {G}| = -1$ ，因此 $\\mathcal{G}$ 是第二类的。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：若 $f(\\gamma, \\gamma) = 0$ ，则 $f$ 在基 $\\alpha, \\gamma$ 下的度量矩阵 $\\mathbf{A}$ 为 $$ \\boldsymbol {A} = \\left( \\begin{array}{c c...",
+        "baseline_chunks": [
+            "2107"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3107"
+        ],
+        "answer_text": "若 $f(\\gamma, \\gamma) = 0$ ，则 $f$ 在基 $\\alpha, \\gamma$ 下的度量矩阵 $\\mathbf{A}$ 为\n$$\n\\boldsymbol {A} = \\left( \\begin{array}{c c} 0 & 1 \\\\ 1 & 0 \\end{array} \\right) \\circ\n$$\n若 $f(\\gamma, \\gamma) = c \\neq 0$ ，则令 $\\delta = \\gamma - \\frac{c}{2}\\alpha$ ，易知 $\\alpha, \\delta$ 是 $V$ 的一个基。\n由于\n$$\n\\begin{array}{l} f (\\alpha , \\delta) = f (\\alpha , \\gamma) - \\frac {c}{2} f (\\alpha , \\alpha) = 1, \\\\ f (\\delta , \\delta) = f (\\gamma , \\gamma) - \\frac {c}{2} f (\\gamma , \\alpha) - \\frac {c}{2} f (\\alpha , \\gamma) + \\frac {c}{2} \\cdot \\frac {c}{2} f (\\alpha , \\alpha) \\\\ = c - \\frac {c}{2} \\cdot 1 - \\frac {c}{2} \\cdot 1 = 0, \\\\ \\end{array}\n$$\n因此 $f$ 在基 $\\alpha, \\delta$ 下的度量矩阵为 $\\mathbf{A}$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例10 证明下列矩阵都是辛矩阵： (1) $\\mathbf{B} = \\mathrm{diag}\\left\\{\\left( \\begin{array}{cc}0 & 1\\\\ -1 & 0 \\end{array} \\right),\\dots...",
+        "baseline_chunks": [
+            "2113"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3112"
+        ],
+        "answer_text": "例10 证明下列矩阵都是辛矩阵：\n(1) $\\mathbf{B} = \\mathrm{diag}\\left\\{\\left( \\begin{array}{cc}0 & 1\\\\ -1 & 0 \\end{array} \\right),\\dots ,\\left( \\begin{array}{cc}0 & 1\\\\ -1 & 0 \\end{array} \\right)\\right\\}$ ，其中含 $2m$ 个2级子矩阵；\n(2) $\\left( \\begin{array}{cc} \\mathbf{0} & \\mathbf{I}_r \\\\ -\\mathbf{I}_r & \\mathbf{0} \\end{array} \\right)$ ;\n(3) $\\left( \\begin{array}{cc} \\mathbf{0} & -\\mathbf{I}_r \\\\ \\mathbf{I}_r & \\mathbf{0} \\end{array} \\right)$ ;\n(4) $\\left( \\begin{array}{cccc}0 & 0 & 0 & 1\\\\ 0 & 0 & -1 & 0\\\\ 0 & -1 & 0 & 0\\\\ 1 & 0 & 0 & 0 \\end{array} \\right)$\n证明 (1) 令\n$$\n\\boldsymbol {B} = \\left( \\begin{array}{c c} \\boldsymbol {B} _ {1 1} & \\boldsymbol {B} _ {1 2} \\\\ \\boldsymbol {B} _ {2 1} & \\boldsymbol {B} _ {2 2} \\end{array} \\right),\n$$\n其中 $\\pmb{B}_{ij}$ 是 $2m$ 级矩阵， $i,j = 1,2$ ，则 $\\pmb{B}_{11} = \\mathrm{diag}\\left\\{\\left( \\begin{array}{cc}0 & 1\\\\ -1 & 0 \\end{array} \\right),\\dots ,\\left( \\begin{array}{cc}0 & 1\\\\ -1 & 0 \\end{array} \\right)\\right\\}$ ，其中含 $m$ 个子矩阵， $\\pmb{B}_{12} = \\pmb{B}_{21} = \\pmb{0},\\pmb{B}_{22} = \\pmb{B}_{11}$ ，显然满足例9的(50)式中的第1、2个等式；\n关于第3个等式，由于"
+    },
+    {
+        "query": "请陈述教材中的这个定理：定理1群 $G$ 的非空子集 $H$ 是一个子群的充分必要条件是：由 $a,b\\in H$ ，可以推出 $ab^{-1}\\in H$ ",
+        "baseline_chunks": [
+            "2126"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3130"
+        ],
+        "answer_text": "定理1群 $G$ 的非空子集 $H$ 是一个子群的充分必要条件是：由 $a,b\\in H$ ，可以推出 $ab^{-1}\\in H$ 。\n证明 必要性是显然的，现在证明充分性。由于 $H$ 非空，因此 $H$ 含有一个元素 $a$ 。由已知条件得， $aa^{-1} \\in H$ ，即 $e \\in H$ ，显然 $e$ 也是 $H$ 的单位元。\n任取 $b \\in H$ ，由 $e, b \\in H$ 得到 $eb^{-1} \\in H$ ，即 $b^{-1} \\in H$ 。\n任取 $c, b \\in H$ ，由上述知 $b^{-1} \\in H$ ，从而 $c(b^{-1})^{-1} \\in H$ ，即 $cb \\in H$ ，这说明群 $G$ 的乘法限制到 $H$ 上是 $H$ 的运算，结合律是显然的。\n综上所述， $H$ 是一个群，从而 $H$ 是 $G$ 的一个子群。\n显然， $\\mathrm{SL}(n,F) <   \\mathrm{GL}(n,F);\\mathrm{O}(n) <   \\mathrm{GL}(n,\\mathbf{R});\\mathrm{SO}(n) <   \\mathrm{O}(n);\\mathrm{U}(n) <   \\mathrm{GL}(n,\\mathbf{C});$ $\\mathrm{SU}(n) <   \\mathrm{U}(n)$ 。设Char $F\\neq 2$ ，则\n$$\n\\mathrm {O} (A, F) <   \\operatorname {G L} (n, F), \\quad \\operatorname {S p} (2 r, F) <   \\operatorname {G L} (2 r, F),\n$$\n又有 $\\mathrm{O}(p,q) <   \\mathrm{GL}(p + q,\\mathbf{R})$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例1设 $\\mathbf{A},\\mathbf{B}$ 是特征不为2的域 $F$ 上两个合同的 $_n$ 级 可逆对称矩阵，证明： $\\mathrm{O}(A,F)\\cong \\mathrm{O}(B,F)$ 证明 由于 $n$ 级矩阵 $...",
+        "baseline_chunks": [
+            "2140"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3141"
+        ],
+        "answer_text": "例1设 $\\mathbf{A},\\mathbf{B}$ 是特征不为2的域 $F$ 上两个合同的 $_n$ 级\n可逆对称矩阵，证明： $\\mathrm{O}(A,F)\\cong \\mathrm{O}(B,F)$\n证明 由于 $n$ 级矩阵 $\\mathbf{A}$ 与 $\\mathbf{B}$ 合同，因此它们可以看成是域 $F$ 上 $n$ 维线性空间 $V$ 上的同一个双线性函数 $f$ 在 $V$ 的不同基下的度量矩阵。由于它们是可逆对称矩阵， $f$ 是非退化的对称双线性函数，因此 $(V, f)$ 是 $n$ 维正则的正交空间。由于 $\\mathrm{O}(V, f) \\cong \\mathrm{O}(A, F)$ ， $\\mathrm{O}(V, f) \\cong \\mathrm{O}(B, F)$ ，因此 $\\mathrm{O}(A, F) \\cong \\mathrm{O}(B, F)$ 。"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：例2 证明：群 $\\mathrm{U}(1) \\cong \\mathrm{SO}(2)$ ",
+        "baseline_chunks": [
+            "2140"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3142"
+        ],
+        "answer_text": "例2 证明：群 $\\mathrm{U}(1) \\cong \\mathrm{SO}(2)$ 。\n证明 根据10.5节例4得\n$$\nU (1) = \\left\\{e ^ {i \\theta} \\mid 0 \\leqslant \\theta <   2 \\pi \\right\\},\n$$\n从本套教材上册4.6节例7得\n$$\n\\mathrm {S O} (2) = \\left\\{\\left( \\begin{array}{c c} \\cos \\theta & - \\sin \\theta \\\\ \\sin \\theta & \\cos \\theta \\end{array} \\right) \\Bigg | 0 \\leqslant \\theta <   2 \\pi \\right\\} 。\n$$\n令 $\\sigma : \\mathrm{U}(1) \\longrightarrow \\mathrm{SO}(2)$\n$$\n\\mathrm {e} ^ {\\mathrm {i} \\theta} \\longmapsto \\left( \\begin{array}{c c} \\cos \\theta & - \\sin \\theta \\\\ \\sin \\theta & \\cos \\theta \\end{array} \\right),\n$$\n显然 $\\sigma$ 是映射，满射。\n假如 $\\sigma(\\mathrm{e}^{\\mathrm{i}\\theta_1}) = \\sigma(\\mathrm{e}^{\\mathrm{i}\\theta_2}), 0 \\leqslant \\theta_1, \\theta_2 < 2\\pi$ ，则 $\\cos \\theta_1 = \\cos \\theta_2$ ，且 $\\sin \\theta_1 = \\sin \\theta_2$ ，由此得出 $\\theta_1 = \\theta_2$ ，因此 $\\sigma$ 是单射，从而 $\\sigma$ 是双射。\n由于"
+    },
+    {
+        "query": "教材中的这个例题主要说明什么：由于 $\\mathrm{SO}(3) \\cong \\mathrm{SO}(V)$ ，因此 $\\mathrm{SO}(3)$ 的任一元素 $A$ 可以看成是绕某条直线的旋转",
+        "baseline_chunks": [
+            "2147"
+        ],
+        "expected_block_id": null,
+        "expected_chunks": [
+            "3148"
+        ],
+        "answer_text": "由于 $\\mathrm{SO}(3) \\cong \\mathrm{SO}(V)$ ，因此 $\\mathrm{SO}(3)$ 的任一元素 $A$ 可以看成是绕某条直线的旋转。\n这是 $\\mathrm{SO}(3)$ 的元素的几何意义。\n由于 $\\mathbf{A}$ 是正交变换 $\\mathcal{A}$ 在标准正交基 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 下的矩阵，因此\n$$\n\\mathcal {A} \\left(\\alpha_ {1}, \\alpha_ {2}, \\alpha_ {3}\\right) = \\left(\\alpha_ {1}, \\alpha_ {2}, \\alpha_ {3}\\right) \\mathbf {A}, \\tag {15}\n$$\n于是 $\\mathbf{A}$ 可看成是标准正交基 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 到标准正交基 $\\mathcal{A}\\alpha_{1},\\mathcal{A}\\alpha_{2},\\mathcal{A}\\alpha_{3}$ 的过渡矩阵。\n不妨把 $V$ 取成欧几里得空间 $\\mathbf{R}^3$ 。\n在 $\\mathbf{R}^3$ 中直角坐标系I到Ⅱ的坐标变换可以分3个阶段来完成（参看丘维声编著的《解析几何》（第3版）的第144页第12题），从而I到Ⅱ的过渡矩阵 $\\mathbf{A}$ 为\n$$\n\\begin{array}{l} \\boldsymbol {A} = \\left( \\begin{array}{c c c} \\cos \\varphi & - \\sin \\varphi & 0 \\\\ \\sin \\varphi & \\cos \\varphi & 0 \\\\ 0 & 0 & 1 \\end{array} \\right) \\left( \\begin{array}{c c c} 1 & 0 & 0 \\\\ 0 & \\cos \\theta & - \\sin \\theta \\\\ 0 & \\sin \\theta & \\cos \\theta \\end{array} \\right) \\left( \\begin{array}{c c c} \\cos \\psi & - \\sin \\psi & 0 \\\\ \\sin \\psi & \\cos \\psi & 0 \\\\ 0 & 0 & 1 \\end{array} \\right) \\\\ = \\boldsymbol {B} _ {\\varphi} \\boldsymbol {C} _ {\\theta} \\boldsymbol {B} _ {\\psi}, \\tag {16} \\\\ \\end{array}\n$$\n其中"
+    }
+]

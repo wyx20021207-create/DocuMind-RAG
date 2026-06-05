@@ -1,0 +1,25 @@
+[
+  {
+    "query": "数域 $K$ 上一元多项式的定义",
+    "baseline_chunks": [
+      "3"
+    ],
+    "expected_block_id": "group_0",
+    "expected_chunks": [
+      "4"
+    ],
+    "answer_text": "定义1 数域 $\\pmb{K}$ 上的一元多项式是指形如下述的表达式：\n$$\na _ {n} x ^ {n} + a _ {n - 1} x ^ {n - 1} + \\dots + a _ {1} x + a _ {0}, \\tag {1}\n$$\n其中 $x$ 是一个符号（它不属于 $K$ ）；\n$n$ 是非负整数；\n$a_{i} \\in K (i = 0,1,\\dots,n)$ ，称为系数；\n$a_{i} x^{i}$ 称为 $i$ 次项 $(i = 1,2,\\dots,n)$ ；\n规定 $x^{0} = 1$ ， $a_{0}$ 称为零次项或常数项。"
+  },
+  {
+    "query": "请帮我证明下述命题：设 $f(x), g(x) \\in K[x]$ ，则\n$$\n\\deg (f (x) \\pm g (x)) \\leqslant \\max  \\left\\{\\deg f (x), \\deg g (x) \\right\\}, \\tag {5}\n$$\n$$\n\\deg (f (x) g (x)) = \\deg f (x) + \\deg g (x) 。 \\tag {6}\n$$",
+    "baseline_chunks": [
+      "6",
+      "7"
+    ],
+    "expected_block_id": null,
+    "expected_chunks": [
+      "7"
+    ],
+    "answer_text": "证明 不妨设 $\\deg f(x) \\geqslant \\deg g(x)$ 。\n情形1 $g(x)\\neq 0$ ，则 $f(x)\\neq 0$\n设 $f(x)$ 的首项为 $a_{n}x^{n}$ , $g(x)$ 的首项为 $b_{m}x^{m}$ , 则 $f(x)$ , $g(x)$ 的次数分别为 $n, m$ 。\n当 $n > m$ 时， $f(x) \\pm g(x)$ 的首项为 $a_{n}x^{n}$ ，从而 $f(x) \\pm g(x)$ 的次数为 $n$ ；当 $n = m$ 时， $f(x) \\pm g(x)$ 的首项为 $(a_{n} \\pm b_{n})x^{n}$ ，从而 $\\deg [f(x) \\pm g(x)] \\leqslant n$ 。因此\n$$\n\\deg [ f (x) \\pm g (x) ] \\leqslant \\max  \\left\\{\\deg f (x), \\deg g (x) \\right\\} 。\n$$\n$f(x)g(x)$ 的首项为 $a_{n}b_{m}x^{n + m}$ ，因此\n$$\n\\deg [ f (x) g (x) ] = n + m = \\deg f (x) + \\deg g (x) 。\n$$\n情形2 $g(x) = 0$ ，则 $\\deg g(x) = -\\infty$ ，从而\n$$\n\\begin{array}{l} \\deg [ f (x) \\pm g (x) ] = \\deg f (x) = \\max  \\left\\{\\deg f (x), \\deg g (x) \\right\\}, \\\\ \\deg [ f (x) g (x) ] = \\deg 0 = - \\infty = (- \\infty) + \\deg f (x) = \\deg g (x) + \\deg f (x) 。 \\\\ \\end{array}\n$$"
+  }
+]

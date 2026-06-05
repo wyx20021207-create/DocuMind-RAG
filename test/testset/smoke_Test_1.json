@@ -1,0 +1,13 @@
+[
+  {
+    "query": "数域 $K$ 上一元多项式的定义",
+    "baseline_chunks": [
+      "3"
+    ],
+    "expected_block_id": "group_0",
+    "expected_chunks": [
+      "4"
+    ],
+    "answer_text": "定义1 数域 $\\pmb{K}$ 上的一元多项式是指形如下述的表达式：\n$$\na _ {n} x ^ {n} + a _ {n - 1} x ^ {n - 1} + \\dots + a _ {1} x + a _ {0}, \\tag {1}\n$$\n其中 $x$ 是一个符号（它不属于 $K$ ）；\n$n$ 是非负整数；\n$a_{i} \\in K (i = 0,1,\\dots,n)$ ，称为系数；\n$a_{i} x^{i}$ 称为 $i$ 次项 $(i = 1,2,\\dots,n)$ ；\n规定 $x^{0} = 1$ ， $a_{0}$ 称为零次项或常数项。"
+  }
+]

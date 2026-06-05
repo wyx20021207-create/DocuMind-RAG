@@ -1,0 +1,16 @@
+.venv/
+mathrag/
+.uv-cache/
+__pycache__/
+*.py[cod]
+
+.env
+
+model/
+qdrant_storage/
+Data/
+
+test/result/
+test/*_agent_eval.json
+*.log
+*.err.log

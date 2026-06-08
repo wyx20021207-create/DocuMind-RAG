@@ -52,7 +52,7 @@ def main():
     logger = logging.getLogger(__name__)
 
     print("=" * 60)
-    print("MathRAG Agent 评测工具 (v2.3)")
+    print("DocuMind-RAG Agent 评测工具 (v2.3)")
     print("评测系统: Original Model vs RAG-only vs Agentic RAG (PreRetrieve)")
     print("评测裁判: DeepSeek + GLM")
     print("=" * 60)

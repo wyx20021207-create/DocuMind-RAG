@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MathRAG Agent 示例脚本 (v2.2)
+DocuMind-RAG Agent 示例脚本 (v2.2)
 
 演示升级后的二元路由 (Chat/Math) + 三段式自适应流程 (Fast-Track / Self-Refine / RAG)。
 """
@@ -34,7 +34,7 @@ def check_dependencies():
 
 def run_agent_example():
     print("=" * 60)
-    print("MathRAG Agent v2.2 示例")
+    print("DocuMind-RAG Agent v2.2 示例")
     print("特性: 二元路由 + 三段式自适应 (Fast-Track/Self-Refine/RAG)")
     print("=" * 60)
 
@@ -104,7 +104,7 @@ def run_agent_example():
 
 
 def main():
-    print("MathRAG Agentic RAG 系统 v2.2")
+    print("DocuMind-RAG Agentic RAG 系统 v2.2")
     print("特性: 二元路由 + 三段式自适应 + 双轨检索 + 硬件级阈值过滤")
     print()
     response = input("是否运行示例？(y/n): ").strip().lower()

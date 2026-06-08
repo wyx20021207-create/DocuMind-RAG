@@ -1,4 +1,4 @@
-# MathRAG Agentic RAG 系统依赖
+# DocuMind-RAG Agentic RAG 系统依赖
 # 基础依赖（与原有系统相同）
 llama-index==0.14.20
 llama-index-vector-stores-qdrant==0.10.0

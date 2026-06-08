@@ -42,7 +42,7 @@ def resolve_test_path(test_file: str) -> str:
 def resolve_output_path(test_file: str) -> str:
     """自动推导输出路径: test/result/{filename}_agent_eval.json"""
     test_dir = os.path.dirname(test_file)
-    result_dir = os.path.join(test_dir, "..\\result\\v2.3")
+    result_dir = os.path.join(test_dir, "..\\result\\agent")
     test_name = os.path.splitext(os.path.basename(test_file))[0]
     return os.path.join(result_dir, f"{test_name}_agent_eval.json")
 
@@ -52,7 +52,7 @@ def main():
     logger = logging.getLogger(__name__)
 
     print("=" * 60)
-    print("DocuMind-RAG Agent 评测工具 (v2.3)")
+    print("DocuMind-RAG Agent 评测工具")
     print("评测系统: Original Model vs RAG-only vs Agentic RAG (PreRetrieve)")
     print("评测裁判: DeepSeek + GLM")
     print("=" * 60)

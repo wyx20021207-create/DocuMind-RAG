@@ -2,7 +2,7 @@
 """
 summary.py - Evaluate result summary
 
-Reads JSON result files from test/result/v2.3/ and computes per-metric averages
+Reads JSON result files from test/result/agent/ and computes per-metric averages
 and >=1 counts with loop-counter breakdown for Agent.
 
 Modes:
@@ -297,7 +297,7 @@ def process_file(filepath: str, mode: str = "strict"):
 
 
 def main():
-    result_dir = resolve_path("./test/result/v2.3")
+    result_dir = resolve_path("./test/result/agent")
     mode = "strict"
 
     args = [a for a in sys.argv[1:] if not a.startswith("--")]

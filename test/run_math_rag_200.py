@@ -13,7 +13,7 @@ from src.utils.config_loader import load_config
 def main():
     config = load_config()
     evaluator = MathEvaluator(config)
-    evaluator.run_task("math_rag_v23", config["test"]["task"]["math_rag_v23"])
+    evaluator.run_task("math_rag", config["test"]["task"]["math_rag"])
 
 
 if __name__ == "__main__":

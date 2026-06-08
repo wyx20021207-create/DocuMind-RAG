@@ -18,7 +18,7 @@ from src.utils.config_loader import load_config
 RESULT_FILES = {
     "original": "test/result/RAG/Test_200_gpt_judge_original.json",
     "baseline_hybrid": "test/result/RAG/Test_200_gpt_judge_baseline_hybrid.json",
-    "math_rag_v23": "test/result/RAG/Test_200_gpt_judge_math_rag_v23.json",
+    "math_rag": "test/result/RAG/Test_200_gpt_judge_math_rag.json",
 }
 
 PIPELINE_CACHE = {}
@@ -156,7 +156,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--field",
-        choices=["original", "baseline_hybrid", "math_rag_v23", "all"],
+        choices=["original", "baseline_hybrid", "math_rag", "all"],
         required=True,
     )
     parser.add_argument("--limit", type=int, default=None)
@@ -165,7 +165,7 @@ def main():
     args = parser.parse_args()
 
     ids = {int(x) for x in args.ids.split(",") if x.strip()} if args.ids else None
-    fields = ["original", "baseline_hybrid", "math_rag_v23"] if args.field == "all" else [args.field]
+    fields = ["original", "baseline_hybrid", "math_rag"] if args.field == "all" else [args.field]
     for field in fields:
         repair_field(field, limit=args.limit, ids=ids, force_judge=args.force_judge)
 

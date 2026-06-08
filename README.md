@@ -17,6 +17,23 @@
 - Agentic RAG：提供基于 LangGraph 的二元路由、自适应检索、自反思和 fallback 流程。
 - 实验评测：包含检索阶段 MAP/MRR/Recall 评测，以及生成阶段 LLM-as-a-Judge 评测。
 
+### 评测结果
+
+检索评测关注 Top-20 检索与 Top-3 rerank 后是否命中人工标注目标 chunk，指标包括 MAP、MRR 和 Recall。
+
+| 系统 | MAP | MRR | Recall |
+|---|---:|---:|---:|
+| Baseline Hybrid | 0.4416 | 0.5067 | 0.5331 |
+| DocuMind-RAG | 0.7288 | 0.7608 | 0.8133 |
+
+生成评测基于 200 条数学问答样本，采用 LLM-as-a-Judge，从 Correctness、Faithfulness、Answer Relevance 和 Context Relevance 四个维度评分。每项满分为 2 分。
+
+| 系统 | Correctness | Faithfulness | Answer Relevance | Context Relevance |
+|---|---:|---:|---:|---:|
+| Original | 0.8850 | 0.0000 | 1.6850 | 0.0000 |
+| Baseline Hybrid RAG | 1.3250 | 1.0000 | 1.7750 | 1.8800 |
+| DocuMind-RAG | 1.5700 | 1.2650 | 1.8700 | 1.9650 |
+
 ## 系统架构
 
 ```mermaid
@@ -63,7 +80,7 @@ flowchart LR
 │   ├── testset/             # 测试集
 │   ├── result/              # 评测结果，默认不上传
 │   ├── agentTest.py         # Agent 评测入口
-│   ├── run_math_rag_v23_200.py
+│   ├── run_math_rag_200.py
 │   └── summary.py           # 结果汇总脚本
 ├── RAG_main.py              # RAG 全流程示例
 ├── example_agent.py         # Agent 示例
@@ -238,24 +255,9 @@ Agent 当前包含：
 - Generate：基于上下文生成最终回答。
 - Fallback：教材中未找到可靠依据时返回兜底回答。
 
-## 评测
+## 评测运行
 
-### 检索性能评测
-
-检索评测关注 Top-20 检索与 Top-3 rerank 后是否命中人工标注目标 chunk，指标包括 MAP、MRR 和 Recall。
-
-可通过 `src.evaluation.score.Score` 进行扩展，相关配置位于 `configs/config.yaml` 的 `test` 与 `retriever` 部分。
-
-当前 200 条样本上的检索结果：
-
-| 系统 | MAP | MRR | Recall |
-|---|---:|---:|---:|
-| Baseline Hybrid | 0.4416 | 0.5067 | 0.5331 |
-| DocuMind-RAG | 0.7288 | 0.7608 | 0.8133 |
-
-### 生成阶段评测
-
-生成评测基于 200 条数学问答样本，采用 LLM-as-a-Judge，从 Correctness、Faithfulness、Answer Relevance 和 Context Relevance 四个维度评分。每项满分为 2 分。
+检索评测可通过 `src.evaluation.score.Score` 扩展，相关配置位于 `configs/config.yaml` 的 `test` 与 `retriever` 部分。
 
 运行全部生成评测：
 
@@ -263,19 +265,11 @@ Agent 当前包含：
 python test/test.py
 ```
 
-只运行 DocuMind-RAG v2.3：
+只运行 DocuMind-RAG：
 
 ```bash
-python test/run_math_rag_v23_200.py
+python test/run_math_rag_200.py
 ```
-
-当前 200 条样本上的生成评测结果：
-
-| 系统 | Correctness | Faithfulness | Answer Relevance | Context Relevance |
-|---|---:|---:|---:|---:|
-| Original | 0.8850 | 0.0000 | 1.6850 | 0.0000 |
-| Baseline Hybrid RAG | 1.3250 | 1.0000 | 1.7750 | 1.8800 |
-| DocuMind-RAG v2.3 RAG | 1.5700 | 1.2650 | 1.8700 | 1.9650 |
 
 ### Agent 评测
 
@@ -295,7 +289,7 @@ python test/summary.py --per-field
 Agent 评测结果默认输出到：
 
 ```text
-test/result/v2.3/
+test/result/agent/
 ```
 
 ## Baseline 与 DocuMind-RAG 对比

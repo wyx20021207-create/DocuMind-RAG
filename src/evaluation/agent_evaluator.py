@@ -229,7 +229,7 @@ class AgentEvaluator:
 
     def _compute_loop_counter(self, agent_result: Dict[str, Any]) -> int:
         """
-        计算 loop_counter 语义值 (v2.3):
+        计算 loop_counter 语义值:
           -2 = Fallback / 系统错误
           -1 = Fast-Track / Self-Refined
            0 = PreRetrieve 直接 RAG 生成

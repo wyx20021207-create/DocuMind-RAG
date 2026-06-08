@@ -127,7 +127,7 @@ generator:
   max_tokens: 1024
   max_context_chars: 800
 
-# Agentic RAG 配置 v2.3
+# Agentic RAG 配置
 agent:
   # 最大循环次数（RAG 重试）
   max_loop_count: 2
@@ -164,7 +164,7 @@ test:
       collection_name: "baseline_hybrid"
       block_aggregate: False
       hybrid: True
-    math_rag_v23:
+    math_rag:
       collection_name: "math_rag_hybrid"
       block_aggregate: True
       hybrid: True
